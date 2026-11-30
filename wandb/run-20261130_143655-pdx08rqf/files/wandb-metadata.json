@@ -1,0 +1,40 @@
+{
+  "os": "Windows-10-10.0.26320-SP0",
+  "python": "CPython 3.10.9",
+  "startedAt": "2026-11-30T18:36:55.135203Z",
+  "program": "C:\\Users\\vinay\\curriculum-gap-analyzer\\pipeline\\training\\finetune.py",
+  "codePath": "pipeline\\training\\finetune.py",
+  "codePathLocal": "pipeline\\training\\finetune.py",
+  "git": {
+    "remote": "https://github.com/VinayakMaharaj/curriculum-gap-analyzer.git",
+    "commit": "96da1a9e8cb645f6c054831852c902929e055739"
+  },
+  "email": "vinayakcpa@gmail.com",
+  "root": "C:\\Users\\vinay\\curriculum-gap-analyzer",
+  "host": "LAPTOP-2CNR99GT",
+  "executable": "C:\\Users\\vinay\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "1001754267648",
+      "used": "662073839616"
+    }
+  },
+  "memory": {
+    "total": "16541437952"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal": "6442450944",
+      "cudaCores": 3840,
+      "architecture": "Ampere",
+      "uuid": "GPU-534e4e31-e7f0-ae82-2b77-dd3fc790e6e2"
+    }
+  ],
+  "cudaVersion": "13.1",
+  "writerId": "j4ofjkktop8s52odyv1rn8wdbvzb4bh9"
+}
