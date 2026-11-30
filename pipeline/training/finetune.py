@@ -13,11 +13,10 @@ from dotenv import load_dotenv
 from transformers import (
     AutoTokenizer,
     AutoModelForCausalLM,
-    TrainingArguments,
     BitsAndBytesConfig,
 )
 from peft import LoraConfig, get_peft_model, TaskType, prepare_model_for_kbit_training
-from trl import SFTTrainer
+from trl import SFTTrainer, SFTConfig
 
 load_dotenv()
 
@@ -33,7 +32,7 @@ EPOCHS          = 3
 BATCH_SIZE      = 1
 GRAD_ACCUM      = 16
 LR              = 2e-4
-WARMUP_RATIO    = 0.05
+WARMUP_STEPS    = 5
 
 LORA_R          = 16
 LORA_ALPHA      = 32
@@ -125,13 +124,13 @@ def train():
     dataset = load_dataset()
     model, tokenizer = load_model_and_tokenizer()
 
-    training_args = TrainingArguments(
+    sft_config = SFTConfig(
         output_dir=OUTPUT_DIR,
         num_train_epochs=EPOCHS,
         per_device_train_batch_size=BATCH_SIZE,
         gradient_accumulation_steps=GRAD_ACCUM,
         learning_rate=LR,
-        warmup_ratio=WARMUP_RATIO,
+        warmup_steps=WARMUP_STEPS,
         lr_scheduler_type="cosine",
         fp16=True,
         logging_steps=10,
@@ -141,16 +140,16 @@ def train():
         run_name=WANDB_RUN_NAME,
         optim="paged_adamw_8bit",
         dataloader_pin_memory=False,
+        max_seq_length=MAX_SEQ_LEN,
+        dataset_text_field="text",
+        packing=False,
     )
 
     trainer = SFTTrainer(
         model=model,
-        args=training_args,
+        args=sft_config,
         train_dataset=dataset,
         processing_class=tokenizer,
-        max_seq_length=MAX_SEQ_LEN,
-        dataset_text_field="text",
-        packing=False,
     )
 
     print("Starting training...")
