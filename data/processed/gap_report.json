@@ -1,9 +1,56 @@
 {
   "course_title": "Introduction to Data Science",
-  "course_skills": [],
-  "job_skills": [],
-  "gap_skills": [],
+  "course_skills": [
+    "Python programming",
+    "Statistics",
+    "Data wrangling",
+    "Pandas",
+    "Data visualization",
+    "Matplotlib",
+    "Machine learning",
+    "Scikit-learn",
+    "Dataset analysis"
+  ],
+  "job_skills": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Scikit-learn",
+    "data pipelines",
+    "structured data",
+    "unstructured data",
+    "AWS",
+    "S3",
+    "Lambda",
+    "EC2",
+    "RDS",
+    "Glue",
+    "statistics",
+    "applied mathematics",
+    "algorithm interpretation",
+    "algorithm extension"
+  ],
+  "gap_skills": [
+    "algorithm extension",
+    "algorithm interpretation",
+    "applied mathematics",
+    "aws",
+    "data pipelines",
+    "ec2",
+    "glue",
+    "lambda",
+    "numpy",
+    "python",
+    "rds",
+    "s3",
+    "structured data",
+    "unstructured data"
+  ],
   "recommendations": [
-    "```json\n[\n  \"Complete a hands-on Python programming course focusing on pandas, NumPy, and data manipulation libraries commonly used in data science workflows\",\n  \"Build 2-3 portfolio projects that demonstrate end-to-end data analysis: data cleaning, exploratory analysis, visualization, and insights presentation using real datasets\",\n  \"Learn SQL and database fundamentals to query and manage data, as this is essential for accessing data in professional environments\",\n  \"Master data visualization tools like Tableau, Power BI, or advanced matplotlib/seaborn to communicate findings effectively to non-technical stakeholders\",\n  \"Develop statistical analysis and machine learning skills through applied courses, focusing on regression, classification, and model evaluation techniques\"\n]\n```"
+    "Complete a dedicated NumPy course or tutorial to master array operations and numerical computing, which are foundational for advanced data science work",
+    "Build 2-3 end-to-end data pipeline projects using Apache Airflow or AWS Glue that process both structured (CSV, databases) and unstructured data (text, images) to gain practical experience",
+    "Take an AWS certification course (AWS Certified Cloud Practitioner or Solutions Architect Associate) focusing on S3, EC2, Lambda, and RDS to understand cloud infrastructure for data science",
+    "Study algorithm interpretation and extension through Coursera's Machine Learning Specialization or similar, with emphasis on modifying scikit-learn algorithms for custom use cases",
+    "Practice applied mathematics fundamentals (linear algebra, calculus, probability) through Khan Academy or MIT OpenCourseWare to strengthen theoretical understanding for algorithm work"
   ]
 }
