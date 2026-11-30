@@ -12,7 +12,6 @@ from typing_extensions import TypedDict
 from dotenv import load_dotenv
 load_dotenv()
 
-# LangSmith tracing — set env vars before importing langchain
 os.environ.setdefault("LANGCHAIN_TRACING_V2", "true")
 os.environ.setdefault("LANGCHAIN_PROJECT", "curriculum-gap-analyzer")
 
@@ -20,7 +19,7 @@ from langchain_anthropic import ChatAnthropic
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain.schema import Document
+from langchain_core.documents import Document
 from langchain_core.messages import HumanMessage, AIMessage
 from langgraph.graph import StateGraph, END
 
@@ -161,14 +160,12 @@ def build_graph():
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    # Build vectorstore once
     print("Loading jobs and building vectorstore...")
     jobs = load_jobs()
     global vectorstore
     vectorstore = build_vectorstore(jobs)
     print(f"Vectorstore ready — {len(jobs)} jobs indexed.")
 
-    # W&B run
     run = wandb.init(
         project="curriculum-gap-analyzer",
         name="gap_analyzer_agent",
@@ -177,7 +174,6 @@ if __name__ == "__main__":
 
     graph = build_graph()
 
-    # Example input — swap for real course data
     initial_state: GapAnalyzerState = {
         "course_title":    "Introduction to Data Science",
         "course_text":     (
@@ -204,7 +200,6 @@ if __name__ == "__main__":
     for i, r in enumerate(result["recommendations"], 1):
         print(f"  {i}. {r}")
 
-    # Log to W&B
     wandb.log({
         "course_skills_count": len(result["course_skills"]),
         "job_skills_count":    len(result["job_skills"]),
@@ -212,7 +207,6 @@ if __name__ == "__main__":
         "gaps":                result["gap_skills"],
     })
 
-    # Save report
     report = {
         "course_title":    result["course_title"],
         "course_skills":   result["course_skills"],
