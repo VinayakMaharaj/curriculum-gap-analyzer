@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            xckw9mwqydgfcqtnzkbiesuxo4clt83a:
+                codePath: pipeline\nlp\log_to_wandb.py
+                codePathLocal: pipeline\nlp\log_to_wandb.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "1001754267648"
+                        used: "648070737920"
+                email: vinayakcpa@gmail.com
+                executable: C:\Users\vinay\AppData\Local\Programs\Python\Python310\python.exe
+                git:
+                    commit: 59458fd01b205c441620bc60a4fe4aae40c4ef22
+                    remote: https://github.com/VinayakMaharaj/curriculum-gap-analyzer.git
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-534e4e31-e7f0-ae82-2b77-dd3fc790e6e2
+                host: LAPTOP-2CNR99GT
+                memory:
+                    total: "16541437952"
+                os: Windows-10-10.0.26320-SP0
+                program: C:\Users\vinay\curriculum-gap-analyzer\pipeline\nlp\log_to_wandb.py
+                python: CPython 3.10.9
+                root: C:\Users\vinay\curriculum-gap-analyzer
+                startedAt: "2026-11-30T17:03:39.711554Z"
+                writerId: xckw9mwqydgfcqtnzkbiesuxo4clt83a
+        m: []
+        python_version: 3.10.9
+        t:
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+            "4": 3.10.9
+            "5": 0.27.0
+            "8":
+                - 3
+            "12": 0.27.0
+            "13": windows-amd64
+bertopic_embedding:
+    value: all-MiniLM-L6-v2
+llm_model:
+    value: claude-haiku-4-5
+methods:
+    value:
+        - skillner
+        - bertopic
+        - llm
+n_benchmark_jobs:
+    value: 100
+overlap_threshold:
+    value: 0.5
+scoring:
+    value: token_level_f1

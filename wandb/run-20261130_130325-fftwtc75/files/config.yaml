@@ -1,0 +1,64 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            6x7g5xwko6ot0ztmg2asg13rys4tjlja:
+                codePath: pipeline\nlp\log_to_wandb.py
+                codePathLocal: pipeline\nlp\log_to_wandb.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "1001754267648"
+                        used: "648070455296"
+                email: vinayakcpa@gmail.com
+                executable: C:\Users\vinay\AppData\Local\Programs\Python\Python310\python.exe
+                git:
+                    commit: 59458fd01b205c441620bc60a4fe4aae40c4ef22
+                    remote: https://github.com/VinayakMaharaj/curriculum-gap-analyzer.git
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-534e4e31-e7f0-ae82-2b77-dd3fc790e6e2
+                host: LAPTOP-2CNR99GT
+                memory:
+                    total: "16541437952"
+                os: Windows-10-10.0.26320-SP0
+                program: C:\Users\vinay\curriculum-gap-analyzer\pipeline\nlp\log_to_wandb.py
+                python: CPython 3.10.9
+                root: C:\Users\vinay\curriculum-gap-analyzer
+                startedAt: "2026-11-30T17:03:25.008080Z"
+                writerId: 6x7g5xwko6ot0ztmg2asg13rys4tjlja
+        m: []
+        python_version: 3.10.9
+        t:
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+            "4": 3.10.9
+            "5": 0.27.0
+            "8":
+                - 3
+            "12": 0.27.0
+            "13": windows-amd64
+corpus:
+    value: Caribbean + UK + Canada
+k_topics:
+    value: 17
+lda_iterations:
+    value: 400
+lda_passes:
+    value: 20
+method:
+    value: SkillNER + LDA
+min_skill_freq:
+    value: 2
+random_state:
+    value: 42

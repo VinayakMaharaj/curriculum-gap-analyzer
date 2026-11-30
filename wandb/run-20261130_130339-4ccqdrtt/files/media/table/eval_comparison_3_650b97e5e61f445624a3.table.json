@@ -1,0 +1,1 @@
+{"columns":["method","precision","recall","f1"],"data":[["skillner",0.5858,0.5217,0.5214],["bertopic",0.115,0.0868,0.0957],["llm",0.9349,0.9308,0.9315]]}
