@@ -26,7 +26,7 @@ from langgraph.graph import StateGraph, END
 import wandb
 
 # ── Config ────────────────────────────────────────────────────────────────────
-DATA_PATH   = "data/processed/jobs_processed.json"
+DATA_PATH   = "data/processed/benchmark_sample.json"
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 LLM_MODEL   = "claude-haiku-4-5"
 TOP_K       = 5
