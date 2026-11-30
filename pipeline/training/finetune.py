@@ -28,10 +28,10 @@ OUTPUT_DIR      = "models/llama3-skillextract"
 WANDB_PROJECT   = "curriculum-gap-analyzer"
 WANDB_RUN_NAME  = "qlora-llama3-3b"
 
-MAX_SEQ_LEN     = 512         # reduced from 1024 for 6GB VRAM
+MAX_SEQ_LEN     = 512
 EPOCHS          = 3
-BATCH_SIZE      = 1           # reduced from 2 for 6GB VRAM
-GRAD_ACCUM      = 16          # increased from 8; effective batch = 16 (same as before)
+BATCH_SIZE      = 1
+GRAD_ACCUM      = 16
 LR              = 2e-4
 WARMUP_RATIO    = 0.05
 
@@ -122,7 +122,7 @@ def train():
         },
     )
 
-    dataset  = load_dataset()
+    dataset = load_dataset()
     model, tokenizer = load_model_and_tokenizer()
 
     training_args = TrainingArguments(
@@ -147,7 +147,7 @@ def train():
         model=model,
         args=training_args,
         train_dataset=dataset,
-        tokenizer=tokenizer,
+        processing_class=tokenizer,
         max_seq_length=MAX_SEQ_LEN,
         dataset_text_field="text",
         packing=False,
