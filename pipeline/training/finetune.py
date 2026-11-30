@@ -140,7 +140,7 @@ def train():
         run_name=WANDB_RUN_NAME,
         optim="paged_adamw_8bit",
         dataloader_pin_memory=False,
-        max_seq_length=MAX_SEQ_LEN,
+        max_length=MAX_SEQ_LEN,
         dataset_text_field="text",
         packing=False,
     )
