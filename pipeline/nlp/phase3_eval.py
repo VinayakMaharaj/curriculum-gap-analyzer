@@ -97,18 +97,23 @@ def aggregate_scores(scores: list[dict]) -> dict:
 
 # ── Method 1: SkillNER ───────────────────────────────────────────────────────
 
-def load_skillner_preds(sample_ids: list[str]) -> dict[str, list[str]]:
+def load_skillner_preds(sample: list[dict]) -> dict[str, list[str]]:
     skills_path = PROCESSED / "skills_jobs.json"
     if not skills_path.exists():
         print("[ERROR] skills_jobs.json not found — run phase1_skillner.py first")
         return {}
 
     data = json.loads(skills_path.read_text(encoding="utf-8"))
-    preds = {}
+    skillner_by_id = {}
     for entry in data:
         eid = str(entry.get("id", ""))
-        if eid in sample_ids:
-            preds[eid] = entry.get("skills", [])
+        skillner_by_id[eid] = entry.get("skills", [])
+
+    preds = {}
+    for job in sample:
+        idx = job["_idx"]
+        orig_id = str(job.get("id") or job.get("job_id") or "")
+        preds[idx] = skillner_by_id.get(orig_id, [])
     return preds
 
 
@@ -119,13 +124,12 @@ def run_bertopic(sample: list[dict]) -> dict[str, list[str]]:
         from bertopic import BERTopic
         from sentence_transformers import SentenceTransformer
     except ImportError:
-        print("[ERROR] BERTopic not installed. Run:")
-        print("  pip install bertopic sentence-transformers")
+        print("[ERROR] BERTopic not installed. Run: pip install bertopic sentence-transformers")
         return {}
 
     print("  Fitting BERTopic on benchmark sample...")
     texts = [job.get("text", "")[:3000] for job in sample]
-    ids   = [str(job.get("id", i)) for i, job in enumerate(sample)]
+    ids   = [job["_idx"] for job in sample]
 
     embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
     topic_model = BERTopic(
@@ -138,8 +142,6 @@ def run_bertopic(sample: list[dict]) -> dict[str, list[str]]:
     topics, probs = topic_model.fit_transform(texts)
 
     preds = {}
-    topic_info = topic_model.get_topic_info()
-
     for i, (doc_id, topic_id) in enumerate(zip(ids, topics)):
         if topic_id == -1:
             if probs is not None and len(probs[i]) > 1:
@@ -194,7 +196,7 @@ def run_llm_extraction(sample: list[dict]) -> dict[str, list[str]]:
 
     print(f"  Running LLM extraction with {model}...")
     for i, job in enumerate(sample):
-        job_id = str(job.get("id", i))
+        job_id = job["_idx"]
         text   = job.get("text", "")[:3000]
 
         if i % 10 == 0:
@@ -244,7 +246,11 @@ def main():
     ground_truth = json.loads(gt_path.read_text(encoding="utf-8"))
     sample       = json.loads(sample_path.read_text(encoding="utf-8"))
 
-    gold = {str(entry["id"]): entry["gold_skills"] for entry in ground_truth}
+    # Positional index as canonical key — both files are in the same order
+    gold = {str(i): entry["gold_skills"] for i, entry in enumerate(ground_truth)}
+    for i, job in enumerate(sample):
+        job["_idx"] = str(i)
+
     sample_ids = set(gold.keys())
 
     print(f"Benchmark: {len(gold)} jobs\n")
@@ -253,7 +259,7 @@ def main():
 
     # 1. SkillNER
     print("=== Method 1: SkillNER ===")
-    skillner_preds = load_skillner_preds(sample_ids)
+    skillner_preds = load_skillner_preds(sample)
     skillner_scores = {}
     for jid in sample_ids:
         pred = skillner_preds.get(jid, [])
@@ -264,8 +270,7 @@ def main():
     print(f"  Precision: {agg['precision']:.3f}  Recall: {agg['recall']:.3f}  F1: {agg['f1']:.3f}\n")
 
     (PROCESSED / "phase3_skillner_preds.json").write_text(
-        json.dumps({jid: skillner_preds.get(jid, []) for jid in sample_ids}, indent=2),
-        encoding="utf-8"
+        json.dumps(skillner_preds, indent=2), encoding="utf-8"
     )
 
     # 2. BERTopic

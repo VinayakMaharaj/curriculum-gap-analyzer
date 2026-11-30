@@ -1,0 +1,2428 @@
+{
+  "n_jobs": 100,
+  "methods": {
+    "skillner": {
+      "precision": 0.5858,
+      "recall": 0.5217,
+      "f1": 0.5214
+    },
+    "bertopic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "llm": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "per_job": {
+    "skillner": {
+      "jobgether-machine-learning-engineer-gzkcb": {
+        "precision": 1.0,
+        "recall": 0.4118,
+        "f1": 0.5833,
+        "tp": 7,
+        "fp": 0,
+        "fn": 10
+      },
+      "242064": {
+        "precision": 0.3929,
+        "recall": 0.55,
+        "f1": 0.4583,
+        "tp": 11,
+        "fp": 17,
+        "fn": 9
+      },
+      "jobgether-senior-software-engineer-ai-ml-zlyut": {
+        "precision": 1.0,
+        "recall": 0.2857,
+        "f1": 0.4444,
+        "tp": 2,
+        "fp": 0,
+        "fn": 5
+      },
+      "57493133": {
+        "precision": 0.4,
+        "recall": 0.3333,
+        "f1": 0.3636,
+        "tp": 6,
+        "fp": 9,
+        "fn": 12
+      },
+      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 0,
+        "fn": 6
+      },
+      "fsra-ontario-senior-data-engineer-htbty": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "57482496": {
+        "precision": 0.4643,
+        "recall": 0.7647,
+        "f1": 0.5778,
+        "tp": 13,
+        "fp": 15,
+        "fn": 4
+      },
+      "56401356": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "57582298": {
+        "precision": 0.4054,
+        "recall": 0.6,
+        "f1": 0.4839,
+        "tp": 15,
+        "fp": 22,
+        "fn": 10
+      },
+      "57584832": {
+        "precision": 0.3913,
+        "recall": 0.6,
+        "f1": 0.4737,
+        "tp": 9,
+        "fp": 14,
+        "fn": 6
+      },
+      "57425043": {
+        "precision": 0.4167,
+        "recall": 0.625,
+        "f1": 0.5,
+        "tp": 10,
+        "fp": 14,
+        "fn": 6
+      },
+      "57570954": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "57538626": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
+        "fn": 9
+      },
+      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 0,
+        "fn": 2
+      },
+      "57246865": {
+        "precision": 0.3243,
+        "recall": 0.6,
+        "f1": 0.4211,
+        "tp": 12,
+        "fp": 25,
+        "fn": 8
+      },
+      "57600339": {
+        "precision": 0.8571,
+        "recall": 0.4615,
+        "f1": 0.6,
+        "tp": 6,
+        "fp": 1,
+        "fn": 7
+      },
+      "57543485": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
+        "fn": 9
+      },
+      "57523558": {
+        "precision": 0.48,
+        "recall": 0.6667,
+        "f1": 0.5581,
+        "tp": 12,
+        "fp": 13,
+        "fn": 6
+      },
+      "57546234": {
+        "precision": 0.7273,
+        "recall": 0.8,
+        "f1": 0.7619,
+        "tp": 8,
+        "fp": 3,
+        "fn": 2
+      },
+      "capital-one-principal-associate-ai-engineer-84l4d": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714,
+        "tp": 4,
+        "fp": 0,
+        "fn": 6
+      },
+      "57589921": {
+        "precision": 0.4167,
+        "recall": 0.25,
+        "f1": 0.3125,
+        "tp": 5,
+        "fp": 7,
+        "fn": 15
+      },
+      "57512813": {
+        "precision": 0.4194,
+        "recall": 0.5652,
+        "f1": 0.4815,
+        "tp": 13,
+        "fp": 18,
+        "fn": 10
+      },
+      "57482455": {
+        "precision": 0.5312,
+        "recall": 0.85,
+        "f1": 0.6538,
+        "tp": 17,
+        "fp": 15,
+        "fn": 3
+      },
+      "weekday-ai-senior-swe-python-typescript-xi24a": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 0,
+        "fn": 2
+      },
+      "docebo-data-engineer-i-a1vy2": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "57546568": {
+        "precision": 0.4444,
+        "recall": 0.5333,
+        "f1": 0.4848,
+        "tp": 8,
+        "fp": 10,
+        "fn": 7
+      },
+      "57551444": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "customer-io-senior-data-scientist-a1tck": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 4,
+        "fp": 0,
+        "fn": 4
+      },
+      "57556596": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
+        "fn": 9
+      },
+      "shift4-data-platform-engineer-6df6u": {
+        "precision": 0.9286,
+        "recall": 0.65,
+        "f1": 0.7647,
+        "tp": 13,
+        "fp": 1,
+        "fn": 7
+      },
+      "57582278": {
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 2,
+        "fp": 0,
+        "fn": 12
+      },
+      "vanguard-sr-data-engineer-specialist-gl2bn": {
+        "precision": 1.0,
+        "recall": 0.6154,
+        "f1": 0.7619,
+        "tp": 8,
+        "fp": 0,
+        "fn": 5
+      },
+      "57516753": {
+        "precision": 0.12,
+        "recall": 0.2,
+        "f1": 0.15,
+        "tp": 3,
+        "fp": 22,
+        "fn": 12
+      },
+      "citigroup-lead-data-scientist-vp-32ncf": {
+        "precision": 0.8667,
+        "recall": 0.7222,
+        "f1": 0.7879,
+        "tp": 13,
+        "fp": 2,
+        "fn": 5
+      },
+      "jobgether-senior-ii-software-engineer-ewb4b": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 7,
+        "fp": 0,
+        "fn": 7
+      },
+      "57580440": {
+        "precision": 0.4872,
+        "recall": 0.6786,
+        "f1": 0.5672,
+        "tp": 19,
+        "fp": 20,
+        "fn": 9
+      },
+      "jobgether-software-engineer-ai-integrations-d2gnt": {
+        "precision": 0.9,
+        "recall": 0.5294,
+        "f1": 0.6667,
+        "tp": 9,
+        "fp": 1,
+        "fn": 8
+      },
+      "57533818": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "resend-software-engineer-trust-safety-01j4a": {
+        "precision": 0.8889,
+        "recall": 0.7273,
+        "f1": 0.8,
+        "tp": 8,
+        "fp": 1,
+        "fn": 3
+      },
+      "57564303": {
+        "precision": 0.3182,
+        "recall": 0.5833,
+        "f1": 0.4118,
+        "tp": 14,
+        "fp": 30,
+        "fn": 10
+      },
+      "57449587": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 29
+      },
+      "57538100": {
+        "precision": 0.8667,
+        "recall": 0.7222,
+        "f1": 0.7879,
+        "tp": 13,
+        "fp": 2,
+        "fn": 5
+      },
+      "56401385": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57482107": {
+        "precision": 0.4615,
+        "recall": 0.7059,
+        "f1": 0.5581,
+        "tp": 12,
+        "fp": 14,
+        "fn": 5
+      },
+      "57459143": {
+        "precision": 0.5417,
+        "recall": 0.8125,
+        "f1": 0.65,
+        "tp": 13,
+        "fp": 11,
+        "fn": 3
+      },
+      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 1,
+        "fn": 3
+      },
+      "onesignal-staff-software-engineer-core-services-s33gi": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "57450583": {
+        "precision": 0.6923,
+        "recall": 0.6,
+        "f1": 0.6429,
+        "tp": 9,
+        "fp": 4,
+        "fn": 6
+      },
+      "57512432": {
+        "precision": 0.7143,
+        "recall": 0.7143,
+        "f1": 0.7143,
+        "tp": 10,
+        "fp": 4,
+        "fn": 4
+      },
+      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
+        "precision": 0.9231,
+        "recall": 0.7059,
+        "f1": 0.8,
+        "tp": 12,
+        "fp": 1,
+        "fn": 5
+      },
+      "57552030": {
+        "precision": 0.2222,
+        "recall": 0.2667,
+        "f1": 0.2424,
+        "tp": 4,
+        "fp": 14,
+        "fn": 11
+      },
+      "57583404": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "242086": {
+        "precision": 0.2941,
+        "recall": 0.5263,
+        "f1": 0.3774,
+        "tp": 10,
+        "fp": 24,
+        "fn": 9
+      },
+      "57533629": {
+        "precision": 0.325,
+        "recall": 0.7647,
+        "f1": 0.4561,
+        "tp": 13,
+        "fp": 27,
+        "fn": 4
+      },
+      "57495297": {
+        "precision": 0.2,
+        "recall": 0.2632,
+        "f1": 0.2273,
+        "tp": 5,
+        "fp": 20,
+        "fn": 14
+      },
+      "56396075": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57588077": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
+        "precision": 1.0,
+        "recall": 0.4615,
+        "f1": 0.6316,
+        "tp": 6,
+        "fp": 0,
+        "fn": 7
+      },
+      "57594037": {
+        "precision": 0.52,
+        "recall": 0.65,
+        "f1": 0.5778,
+        "tp": 13,
+        "fp": 12,
+        "fn": 7
+      },
+      "citigroup-lead-data-scientist-vp-xl9vk": {
+        "precision": 0.8333,
+        "recall": 0.7692,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 2,
+        "fn": 3
+      },
+      "57451546": {
+        "precision": 0.4444,
+        "recall": 0.5,
+        "f1": 0.4706,
+        "tp": 8,
+        "fp": 10,
+        "fn": 8
+      },
+      "doximity-senior-software-engineer-data-platform-wqvi1": {
+        "precision": 0.9091,
+        "recall": 0.7143,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 1,
+        "fn": 4
+      },
+      "57551452": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
+        "precision": 0.2703,
+        "recall": 0.625,
+        "f1": 0.3774,
+        "tp": 10,
+        "fp": 27,
+        "fn": 6
+      },
+      "workwhile-software-engineer-fullstack-tc1xv": {
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2
+      },
+      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "57551939": {
+        "precision": 0.4286,
+        "recall": 0.8333,
+        "f1": 0.566,
+        "tp": 15,
+        "fp": 20,
+        "fn": 3
+      },
+      "mercury-senior-data-scientist-cmdtb": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
+        "precision": 0.875,
+        "recall": 0.4375,
+        "f1": 0.5833,
+        "tp": 7,
+        "fp": 1,
+        "fn": 9
+      },
+      "241153": {
+        "precision": 0.3611,
+        "recall": 0.7222,
+        "f1": 0.4815,
+        "tp": 13,
+        "fp": 23,
+        "fn": 5
+      },
+      "57538126": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 7,
+        "fp": 0,
+        "fn": 7
+      },
+      "amazon-data-scientist-ade-analytics-6sbk3": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3
+      },
+      "cloudbeds-senior-software-engineer-j7f4o": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 10
+      },
+      "57459288": {
+        "precision": 0.3793,
+        "recall": 0.55,
+        "f1": 0.449,
+        "tp": 11,
+        "fp": 18,
+        "fn": 9
+      },
+      "57562691": {
+        "precision": 0.3514,
+        "recall": 0.7222,
+        "f1": 0.4727,
+        "tp": 13,
+        "fp": 24,
+        "fn": 5
+      },
+      "57559358": {
+        "precision": 0.2059,
+        "recall": 0.4375,
+        "f1": 0.28,
+        "tp": 7,
+        "fp": 27,
+        "fn": 9
+      },
+      "57584816": {
+        "precision": 0.4286,
+        "recall": 0.5294,
+        "f1": 0.4737,
+        "tp": 9,
+        "fp": 12,
+        "fn": 8
+      },
+      "57455495": {
+        "precision": 0.3684,
+        "recall": 0.7,
+        "f1": 0.4828,
+        "tp": 14,
+        "fp": 24,
+        "fn": 6
+      },
+      "57459250": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "island-senior-software-engineer-toronto-sa4ei": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57495876": {
+        "precision": 0.5882,
+        "recall": 0.6667,
+        "f1": 0.625,
+        "tp": 10,
+        "fp": 7,
+        "fn": 5
+      },
+      "57600349": {
+        "precision": 0.8571,
+        "recall": 0.4286,
+        "f1": 0.5714,
+        "tp": 6,
+        "fp": 1,
+        "fn": 8
+      },
+      "57570275": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "57540440": {
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333,
+        "tp": 4,
+        "fp": 4,
+        "fn": 12
+      },
+      "cogeco-chapter-lead-data-engineering-5m3at": {
+        "precision": 1.0,
+        "recall": 0.6923,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4
+      },
+      "57512427": {
+        "precision": 0.7143,
+        "recall": 0.625,
+        "f1": 0.6667,
+        "tp": 10,
+        "fp": 4,
+        "fn": 6
+      },
+      "57571378": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5455,
+        "tp": 12,
+        "fp": 8,
+        "fn": 12
+      },
+      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 0,
+        "fn": 5
+      },
+      "loopio-data-engineer-8dwx6": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692,
+        "tp": 15,
+        "fp": 0,
+        "fn": 9
+      },
+      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
+        "precision": 0.9167,
+        "recall": 0.6471,
+        "f1": 0.7586,
+        "tp": 11,
+        "fp": 1,
+        "fn": 6
+      },
+      "57495831": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "56396020": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "penn-entertainment-staff-data-engineer-89ab6": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3
+      },
+      "konrad-senior-data-engineer-j18lt": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692,
+        "tp": 5,
+        "fp": 0,
+        "fn": 3
+      },
+      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
+        "precision": 0.9333,
+        "recall": 0.6667,
+        "f1": 0.7778,
+        "tp": 14,
+        "fp": 1,
+        "fn": 7
+      },
+      "57570708": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57518901": {
+        "precision": 0.44,
+        "recall": 0.7333,
+        "f1": 0.55,
+        "tp": 11,
+        "fp": 14,
+        "fn": 4
+      },
+      "57504455": {
+        "precision": 0.5714,
+        "recall": 0.4706,
+        "f1": 0.5161,
+        "tp": 8,
+        "fp": 6,
+        "fn": 9
+      },
+      "57600395": {
+        "precision": 0.3333,
+        "recall": 0.5455,
+        "f1": 0.4138,
+        "tp": 6,
+        "fp": 12,
+        "fn": 5
+      }
+    },
+    "bertopic": {
+      "jobgether-machine-learning-engineer-gzkcb": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "242064": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "jobgether-senior-software-engineer-ai-ml-zlyut": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "57493133": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "fsra-ontario-senior-data-engineer-htbty": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57482496": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "56401356": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "57582298": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 25
+      },
+      "57584832": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57425043": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57570954": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57538626": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "57246865": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57600339": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57543485": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57523558": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57546234": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "capital-one-principal-associate-ai-engineer-84l4d": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57589921": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57512813": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "57482455": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "weekday-ai-senior-swe-python-typescript-xi24a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "docebo-data-engineer-i-a1vy2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "57546568": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57551444": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "customer-io-senior-data-scientist-a1tck": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "57556596": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "shift4-data-platform-engineer-6df6u": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57582278": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "vanguard-sr-data-engineer-specialist-gl2bn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57516753": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "citigroup-lead-data-scientist-vp-32ncf": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "jobgether-senior-ii-software-engineer-ewb4b": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57580440": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 28
+      },
+      "jobgether-software-engineer-ai-integrations-d2gnt": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57533818": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "resend-software-engineer-trust-safety-01j4a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57564303": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "57449587": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 29
+      },
+      "57538100": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "56401385": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57482107": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57459143": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "onesignal-staff-software-engineer-core-services-s33gi": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57450583": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57512432": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57552030": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57583404": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "242086": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "57533629": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57495297": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "56396075": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57588077": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57594037": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "citigroup-lead-data-scientist-vp-xl9vk": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57451546": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "doximity-senior-software-engineer-data-platform-wqvi1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57551452": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "workwhile-software-engineer-fullstack-tc1xv": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      "57551939": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "mercury-senior-data-scientist-cmdtb": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 6
+      },
+      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "241153": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57538126": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "amazon-data-scientist-ade-analytics-6sbk3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "cloudbeds-senior-software-engineer-j7f4o": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57459288": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57562691": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57559358": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57584816": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57455495": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57459250": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "island-senior-software-engineer-toronto-sa4ei": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57495876": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57600349": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57570275": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57540440": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "cogeco-chapter-lead-data-engineering-5m3at": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57512427": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57571378": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "loopio-data-engineer-8dwx6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57495831": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "56396020": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "penn-entertainment-staff-data-engineer-89ab6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "konrad-senior-data-engineer-j18lt": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 21
+      },
+      "57570708": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57518901": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57504455": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57600395": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      }
+    },
+    "llm": {
+      "jobgether-machine-learning-engineer-gzkcb": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "242064": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "jobgether-senior-software-engineer-ai-ml-zlyut": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "57493133": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "fsra-ontario-senior-data-engineer-htbty": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57482496": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "56401356": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "57582298": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 25
+      },
+      "57584832": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57425043": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57570954": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57538626": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "57246865": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57600339": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57543485": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57523558": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57546234": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "capital-one-principal-associate-ai-engineer-84l4d": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57589921": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57512813": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "57482455": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "weekday-ai-senior-swe-python-typescript-xi24a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "docebo-data-engineer-i-a1vy2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "57546568": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57551444": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "customer-io-senior-data-scientist-a1tck": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "57556596": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "shift4-data-platform-engineer-6df6u": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57582278": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "vanguard-sr-data-engineer-specialist-gl2bn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57516753": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "citigroup-lead-data-scientist-vp-32ncf": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "jobgether-senior-ii-software-engineer-ewb4b": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57580440": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 28
+      },
+      "jobgether-software-engineer-ai-integrations-d2gnt": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57533818": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "resend-software-engineer-trust-safety-01j4a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57564303": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "57449587": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 29
+      },
+      "57538100": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "56401385": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57482107": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57459143": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "onesignal-staff-software-engineer-core-services-s33gi": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "57450583": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57512432": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57552030": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57583404": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "242086": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "57533629": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57495297": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "56396075": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "57588077": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57594037": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "citigroup-lead-data-scientist-vp-xl9vk": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57451546": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "doximity-senior-software-engineer-data-platform-wqvi1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57551452": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "workwhile-software-engineer-fullstack-tc1xv": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      "57551939": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "mercury-senior-data-scientist-cmdtb": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 6
+      },
+      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "241153": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57538126": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "amazon-data-scientist-ade-analytics-6sbk3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "cloudbeds-senior-software-engineer-j7f4o": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57459288": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57562691": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "57559358": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57584816": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57455495": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "57459250": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "island-senior-software-engineer-toronto-sa4ei": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57495876": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57600349": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "57570275": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      },
+      "57540440": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "cogeco-chapter-lead-data-engineering-5m3at": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13
+      },
+      "57512427": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57571378": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "loopio-data-engineer-8dwx6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57495831": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "56396020": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "penn-entertainment-staff-data-engineer-89ab6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "konrad-senior-data-engineer-j18lt": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 21
+      },
+      "57570708": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "57518901": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "57504455": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "57600395": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11
+      }
+    }
+  }
+}
