@@ -7,267 +7,19 @@
       "f1": 0.5214
     },
     "bertopic": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0
+      "precision": 0.115,
+      "recall": 0.0868,
+      "f1": 0.0957
     },
     "llm": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0
+      "precision": 0.9349,
+      "recall": 0.9308,
+      "f1": 0.9315
     }
   },
   "per_job": {
     "skillner": {
-      "jobgether-machine-learning-engineer-gzkcb": {
-        "precision": 1.0,
-        "recall": 0.4118,
-        "f1": 0.5833,
-        "tp": 7,
-        "fp": 0,
-        "fn": 10
-      },
-      "242064": {
-        "precision": 0.3929,
-        "recall": 0.55,
-        "f1": 0.4583,
-        "tp": 11,
-        "fp": 17,
-        "fn": 9
-      },
-      "jobgether-senior-software-engineer-ai-ml-zlyut": {
-        "precision": 1.0,
-        "recall": 0.2857,
-        "f1": 0.4444,
-        "tp": 2,
-        "fp": 0,
-        "fn": 5
-      },
-      "57493133": {
-        "precision": 0.4,
-        "recall": 0.3333,
-        "f1": 0.3636,
-        "tp": 6,
-        "fp": 9,
-        "fn": 12
-      },
-      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
-        "precision": 1.0,
-        "recall": 0.5714,
-        "f1": 0.7273,
-        "tp": 8,
-        "fp": 0,
-        "fn": 6
-      },
-      "fsra-ontario-senior-data-engineer-htbty": {
-        "precision": 1.0,
-        "recall": 0.8,
-        "f1": 0.8889,
-        "tp": 8,
-        "fp": 0,
-        "fn": 2
-      },
-      "57482496": {
-        "precision": 0.4643,
-        "recall": 0.7647,
-        "f1": 0.5778,
-        "tp": 13,
-        "fp": 15,
-        "fn": 4
-      },
-      "56401356": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "57582298": {
-        "precision": 0.4054,
-        "recall": 0.6,
-        "f1": 0.4839,
-        "tp": 15,
-        "fp": 22,
-        "fn": 10
-      },
-      "57584832": {
-        "precision": 0.3913,
-        "recall": 0.6,
-        "f1": 0.4737,
-        "tp": 9,
-        "fp": 14,
-        "fn": 6
-      },
-      "57425043": {
-        "precision": 0.4167,
-        "recall": 0.625,
-        "f1": 0.5,
-        "tp": 10,
-        "fp": 14,
-        "fn": 6
-      },
-      "57570954": {
-        "precision": 0.2778,
-        "recall": 0.4545,
-        "f1": 0.3448,
-        "tp": 5,
-        "fp": 13,
-        "fn": 6
-      },
-      "57538626": {
-        "precision": 0.44,
-        "recall": 0.55,
-        "f1": 0.4889,
-        "tp": 11,
-        "fp": 14,
-        "fn": 9
-      },
-      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
-        "precision": 1.0,
-        "recall": 0.75,
-        "f1": 0.8571,
-        "tp": 6,
-        "fp": 0,
-        "fn": 2
-      },
-      "57246865": {
-        "precision": 0.3243,
-        "recall": 0.6,
-        "f1": 0.4211,
-        "tp": 12,
-        "fp": 25,
-        "fn": 8
-      },
-      "57600339": {
-        "precision": 0.8571,
-        "recall": 0.4615,
-        "f1": 0.6,
-        "tp": 6,
-        "fp": 1,
-        "fn": 7
-      },
-      "57543485": {
-        "precision": 0.44,
-        "recall": 0.55,
-        "f1": 0.4889,
-        "tp": 11,
-        "fp": 14,
-        "fn": 9
-      },
-      "57523558": {
-        "precision": 0.48,
-        "recall": 0.6667,
-        "f1": 0.5581,
-        "tp": 12,
-        "fp": 13,
-        "fn": 6
-      },
-      "57546234": {
-        "precision": 0.7273,
-        "recall": 0.8,
-        "f1": 0.7619,
-        "tp": 8,
-        "fp": 3,
-        "fn": 2
-      },
-      "capital-one-principal-associate-ai-engineer-84l4d": {
-        "precision": 1.0,
-        "recall": 0.4,
-        "f1": 0.5714,
-        "tp": 4,
-        "fp": 0,
-        "fn": 6
-      },
-      "57589921": {
-        "precision": 0.4167,
-        "recall": 0.25,
-        "f1": 0.3125,
-        "tp": 5,
-        "fp": 7,
-        "fn": 15
-      },
-      "57512813": {
-        "precision": 0.4194,
-        "recall": 0.5652,
-        "f1": 0.4815,
-        "tp": 13,
-        "fp": 18,
-        "fn": 10
-      },
-      "57482455": {
-        "precision": 0.5312,
-        "recall": 0.85,
-        "f1": 0.6538,
-        "tp": 17,
-        "fp": 15,
-        "fn": 3
-      },
-      "weekday-ai-senior-swe-python-typescript-xi24a": {
-        "precision": 1.0,
-        "recall": 0.7778,
-        "f1": 0.875,
-        "tp": 7,
-        "fp": 0,
-        "fn": 2
-      },
-      "docebo-data-engineer-i-a1vy2": {
-        "precision": 1.0,
-        "recall": 0.8889,
-        "f1": 0.9412,
-        "tp": 8,
-        "fp": 0,
-        "fn": 1
-      },
-      "57546568": {
-        "precision": 0.4444,
-        "recall": 0.5333,
-        "f1": 0.4848,
-        "tp": 8,
-        "fp": 10,
-        "fn": 7
-      },
-      "57551444": {
-        "precision": 0.2778,
-        "recall": 0.4545,
-        "f1": 0.3448,
-        "tp": 5,
-        "fp": 13,
-        "fn": 6
-      },
-      "customer-io-senior-data-scientist-a1tck": {
-        "precision": 1.0,
-        "recall": 0.5,
-        "f1": 0.6667,
-        "tp": 4,
-        "fp": 0,
-        "fn": 4
-      },
-      "57556596": {
-        "precision": 0.44,
-        "recall": 0.55,
-        "f1": 0.4889,
-        "tp": 11,
-        "fp": 14,
-        "fn": 9
-      },
-      "shift4-data-platform-engineer-6df6u": {
-        "precision": 0.9286,
-        "recall": 0.65,
-        "f1": 0.7647,
-        "tp": 13,
-        "fp": 1,
-        "fn": 7
-      },
-      "57582278": {
-        "precision": 1.0,
-        "recall": 0.1429,
-        "f1": 0.25,
-        "tp": 2,
-        "fp": 0,
-        "fn": 12
-      },
-      "vanguard-sr-data-engineer-specialist-gl2bn": {
+      "98": {
         "precision": 1.0,
         "recall": 0.6154,
         "f1": 0.7619,
@@ -275,63 +27,15 @@
         "fp": 0,
         "fn": 5
       },
-      "57516753": {
-        "precision": 0.12,
-        "recall": 0.2,
-        "f1": 0.15,
-        "tp": 3,
-        "fp": 22,
-        "fn": 12
-      },
-      "citigroup-lead-data-scientist-vp-32ncf": {
-        "precision": 0.8667,
-        "recall": 0.7222,
-        "f1": 0.7879,
-        "tp": 13,
-        "fp": 2,
-        "fn": 5
-      },
-      "jobgether-senior-ii-software-engineer-ewb4b": {
-        "precision": 1.0,
-        "recall": 0.8889,
-        "f1": 0.9412,
-        "tp": 8,
-        "fp": 0,
-        "fn": 1
-      },
-      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
-        "precision": 1.0,
-        "recall": 0.5,
-        "f1": 0.6667,
-        "tp": 7,
-        "fp": 0,
-        "fn": 7
-      },
-      "57580440": {
-        "precision": 0.4872,
-        "recall": 0.6786,
-        "f1": 0.5672,
-        "tp": 19,
-        "fp": 20,
+      "90": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
         "fn": 9
       },
-      "jobgether-software-engineer-ai-integrations-d2gnt": {
-        "precision": 0.9,
-        "recall": 0.5294,
-        "f1": 0.6667,
-        "tp": 9,
-        "fp": 1,
-        "fn": 8
-      },
-      "57533818": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "resend-software-engineer-trust-safety-01j4a": {
+      "20": {
         "precision": 0.8889,
         "recall": 0.7273,
         "f1": 0.8,
@@ -339,63 +43,15 @@
         "fp": 1,
         "fn": 3
       },
-      "57564303": {
-        "precision": 0.3182,
-        "recall": 0.5833,
-        "f1": 0.4118,
-        "tp": 14,
-        "fp": 30,
-        "fn": 10
+      "86": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
       },
-      "57449587": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 29
-      },
-      "57538100": {
-        "precision": 0.8667,
-        "recall": 0.7222,
-        "f1": 0.7879,
-        "tp": 13,
-        "fp": 2,
-        "fn": 5
-      },
-      "56401385": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57482107": {
-        "precision": 0.4615,
-        "recall": 0.7059,
-        "f1": 0.5581,
-        "tp": 12,
-        "fp": 14,
-        "fn": 5
-      },
-      "57459143": {
-        "precision": 0.5417,
-        "recall": 0.8125,
-        "f1": 0.65,
-        "tp": 13,
-        "fp": 11,
-        "fn": 3
-      },
-      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
-        "precision": 0.9,
-        "recall": 0.75,
-        "f1": 0.8182,
-        "tp": 9,
-        "fp": 1,
-        "fn": 3
-      },
-      "onesignal-staff-software-engineer-core-services-s33gi": {
+      "19": {
         "precision": 1.0,
         "recall": 0.7,
         "f1": 0.8235,
@@ -403,231 +59,7 @@
         "fp": 0,
         "fn": 3
       },
-      "57450583": {
-        "precision": 0.6923,
-        "recall": 0.6,
-        "f1": 0.6429,
-        "tp": 9,
-        "fp": 4,
-        "fn": 6
-      },
-      "57512432": {
-        "precision": 0.7143,
-        "recall": 0.7143,
-        "f1": 0.7143,
-        "tp": 10,
-        "fp": 4,
-        "fn": 4
-      },
-      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
-        "precision": 0.9231,
-        "recall": 0.7059,
-        "f1": 0.8,
-        "tp": 12,
-        "fp": 1,
-        "fn": 5
-      },
-      "57552030": {
-        "precision": 0.2222,
-        "recall": 0.2667,
-        "f1": 0.2424,
-        "tp": 4,
-        "fp": 14,
-        "fn": 11
-      },
-      "57583404": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "242086": {
-        "precision": 0.2941,
-        "recall": 0.5263,
-        "f1": 0.3774,
-        "tp": 10,
-        "fp": 24,
-        "fn": 9
-      },
-      "57533629": {
-        "precision": 0.325,
-        "recall": 0.7647,
-        "f1": 0.4561,
-        "tp": 13,
-        "fp": 27,
-        "fn": 4
-      },
-      "57495297": {
-        "precision": 0.2,
-        "recall": 0.2632,
-        "f1": 0.2273,
-        "tp": 5,
-        "fp": 20,
-        "fn": 14
-      },
-      "56396075": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57588077": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
-        "precision": 1.0,
-        "recall": 0.4615,
-        "f1": 0.6316,
-        "tp": 6,
-        "fp": 0,
-        "fn": 7
-      },
-      "57594037": {
-        "precision": 0.52,
-        "recall": 0.65,
-        "f1": 0.5778,
-        "tp": 13,
-        "fp": 12,
-        "fn": 7
-      },
-      "citigroup-lead-data-scientist-vp-xl9vk": {
-        "precision": 0.8333,
-        "recall": 0.7692,
-        "f1": 0.8,
-        "tp": 10,
-        "fp": 2,
-        "fn": 3
-      },
-      "57451546": {
-        "precision": 0.4444,
-        "recall": 0.5,
-        "f1": 0.4706,
-        "tp": 8,
-        "fp": 10,
-        "fn": 8
-      },
-      "doximity-senior-software-engineer-data-platform-wqvi1": {
-        "precision": 0.9091,
-        "recall": 0.7143,
-        "f1": 0.8,
-        "tp": 10,
-        "fp": 1,
-        "fn": 4
-      },
-      "57551452": {
-        "precision": 0.2778,
-        "recall": 0.4545,
-        "f1": 0.3448,
-        "tp": 5,
-        "fp": 13,
-        "fn": 6
-      },
-      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
-        "precision": 0.2703,
-        "recall": 0.625,
-        "f1": 0.3774,
-        "tp": 10,
-        "fp": 27,
-        "fn": 6
-      },
-      "workwhile-software-engineer-fullstack-tc1xv": {
-        "precision": 1.0,
-        "recall": 0.7143,
-        "f1": 0.8333,
-        "tp": 5,
-        "fp": 0,
-        "fn": 2
-      },
-      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
-        "tp": 5,
-        "fp": 0,
-        "fn": 0
-      },
-      "57551939": {
-        "precision": 0.4286,
-        "recall": 0.8333,
-        "f1": 0.566,
-        "tp": 15,
-        "fp": 20,
-        "fn": 3
-      },
-      "mercury-senior-data-scientist-cmdtb": {
-        "precision": 1.0,
-        "recall": 0.5,
-        "f1": 0.6667,
-        "tp": 3,
-        "fp": 0,
-        "fn": 3
-      },
-      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
-        "precision": 0.875,
-        "recall": 0.4375,
-        "f1": 0.5833,
-        "tp": 7,
-        "fp": 1,
-        "fn": 9
-      },
-      "241153": {
-        "precision": 0.3611,
-        "recall": 0.7222,
-        "f1": 0.4815,
-        "tp": 13,
-        "fp": 23,
-        "fn": 5
-      },
-      "57538126": {
-        "precision": 1.0,
-        "recall": 0.5,
-        "f1": 0.6667,
-        "tp": 7,
-        "fp": 0,
-        "fn": 7
-      },
-      "amazon-data-scientist-ade-analytics-6sbk3": {
-        "precision": 1.0,
-        "recall": 0.75,
-        "f1": 0.8571,
-        "tp": 9,
-        "fp": 0,
-        "fn": 3
-      },
-      "cloudbeds-senior-software-engineer-j7f4o": {
-        "precision": 1.0,
-        "recall": 0.3333,
-        "f1": 0.5,
-        "tp": 5,
-        "fp": 0,
-        "fn": 10
-      },
-      "57459288": {
-        "precision": 0.3793,
-        "recall": 0.55,
-        "f1": 0.449,
-        "tp": 11,
-        "fp": 18,
-        "fn": 9
-      },
-      "57562691": {
-        "precision": 0.3514,
-        "recall": 0.7222,
-        "f1": 0.4727,
-        "tp": 13,
-        "fp": 24,
-        "fn": 5
-      },
-      "57559358": {
+      "84": {
         "precision": 0.2059,
         "recall": 0.4375,
         "f1": 0.28,
@@ -635,127 +67,39 @@
         "fp": 27,
         "fn": 9
       },
-      "57584816": {
-        "precision": 0.4286,
-        "recall": 0.5294,
-        "f1": 0.4737,
-        "tp": 9,
-        "fp": 12,
-        "fn": 8
+      "15": {
+        "precision": 0.5312,
+        "recall": 0.85,
+        "f1": 0.6538,
+        "tp": 17,
+        "fp": 15,
+        "fn": 3
       },
-      "57455495": {
-        "precision": 0.3684,
-        "recall": 0.7,
-        "f1": 0.4828,
-        "tp": 14,
-        "fp": 24,
-        "fn": 6
-      },
-      "57459250": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "island-senior-software-engineer-toronto-sa4ei": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57495876": {
-        "precision": 0.5882,
-        "recall": 0.6667,
-        "f1": 0.625,
-        "tp": 10,
-        "fp": 7,
-        "fn": 5
-      },
-      "57600349": {
-        "precision": 0.8571,
-        "recall": 0.4286,
+      "69": {
+        "precision": 1.0,
+        "recall": 0.4,
         "f1": 0.5714,
-        "tp": 6,
-        "fp": 1,
-        "fn": 8
-      },
-      "57570275": {
-        "precision": 0.2778,
-        "recall": 0.4545,
-        "f1": 0.3448,
-        "tp": 5,
-        "fp": 13,
-        "fn": 6
-      },
-      "57540440": {
-        "precision": 0.5,
-        "recall": 0.25,
-        "f1": 0.3333,
         "tp": 4,
-        "fp": 4,
-        "fn": 12
-      },
-      "cogeco-chapter-lead-data-engineering-5m3at": {
-        "precision": 1.0,
-        "recall": 0.6923,
-        "f1": 0.8182,
-        "tp": 9,
         "fp": 0,
-        "fn": 4
-      },
-      "57512427": {
-        "precision": 0.7143,
-        "recall": 0.625,
-        "f1": 0.6667,
-        "tp": 10,
-        "fp": 4,
         "fn": 6
       },
-      "57571378": {
-        "precision": 0.6,
-        "recall": 0.5,
-        "f1": 0.5455,
-        "tp": 12,
-        "fp": 8,
-        "fn": 12
-      },
-      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
+      "38": {
         "precision": 1.0,
-        "recall": 0.6667,
-        "f1": 0.8,
-        "tp": 10,
+        "recall": 0.2857,
+        "f1": 0.4444,
+        "tp": 2,
         "fp": 0,
         "fn": 5
       },
-      "loopio-data-engineer-8dwx6": {
-        "precision": 1.0,
-        "recall": 0.625,
-        "f1": 0.7692,
-        "tp": 15,
-        "fp": 0,
-        "fn": 9
-      },
-      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
-        "precision": 0.9167,
-        "recall": 0.6471,
-        "f1": 0.7586,
-        "tp": 11,
+      "72": {
+        "precision": 0.9231,
+        "recall": 0.7059,
+        "f1": 0.8,
+        "tp": 12,
         "fp": 1,
-        "fn": 6
+        "fn": 5
       },
-      "57495831": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "56396020": {
+      "74": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -763,39 +107,7 @@
         "fp": 0,
         "fn": 12
       },
-      "penn-entertainment-staff-data-engineer-89ab6": {
-        "precision": 1.0,
-        "recall": 0.75,
-        "f1": 0.8571,
-        "tp": 9,
-        "fp": 0,
-        "fn": 3
-      },
-      "konrad-senior-data-engineer-j18lt": {
-        "precision": 1.0,
-        "recall": 0.625,
-        "f1": 0.7692,
-        "tp": 5,
-        "fp": 0,
-        "fn": 3
-      },
-      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
-        "precision": 0.9333,
-        "recall": 0.6667,
-        "f1": 0.7778,
-        "tp": 14,
-        "fp": 1,
-        "fn": 7
-      },
-      "57570708": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "57518901": {
+      "24": {
         "precision": 0.44,
         "recall": 0.7333,
         "f1": 0.55,
@@ -803,7 +115,295 @@
         "fp": 14,
         "fn": 4
       },
-      "57504455": {
+      "59": {
+        "precision": 0.5417,
+        "recall": 0.8125,
+        "f1": 0.65,
+        "tp": 13,
+        "fp": 11,
+        "fn": 3
+      },
+      "80": {
+        "precision": 0.9167,
+        "recall": 0.6471,
+        "f1": 0.7586,
+        "tp": 11,
+        "fp": 1,
+        "fn": 6
+      },
+      "45": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "79": {
+        "precision": 0.4444,
+        "recall": 0.5,
+        "f1": 0.4706,
+        "tp": 8,
+        "fp": 10,
+        "fn": 8
+      },
+      "39": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "54": {
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 0,
+        "fn": 6
+      },
+      "77": {
+        "precision": 0.2,
+        "recall": 0.2632,
+        "f1": 0.2273,
+        "tp": 5,
+        "fp": 20,
+        "fn": 14
+      },
+      "40": {
+        "precision": 0.4643,
+        "recall": 0.7647,
+        "f1": 0.5778,
+        "tp": 13,
+        "fp": 15,
+        "fn": 4
+      },
+      "92": {
+        "precision": 0.9,
+        "recall": 0.5294,
+        "f1": 0.6667,
+        "tp": 9,
+        "fp": 1,
+        "fn": 8
+      },
+      "58": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "88": {
+        "precision": 0.4286,
+        "recall": 0.8333,
+        "f1": 0.566,
+        "tp": 15,
+        "fp": 20,
+        "fn": 3
+      },
+      "26": {
+        "precision": 0.4872,
+        "recall": 0.6786,
+        "f1": 0.5672,
+        "tp": 19,
+        "fp": 20,
+        "fn": 9
+      },
+      "81": {
+        "precision": 0.3684,
+        "recall": 0.7,
+        "f1": 0.4828,
+        "tp": 14,
+        "fp": 24,
+        "fn": 6
+      },
+      "71": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
+        "fn": 9
+      },
+      "37": {
+        "precision": 0.8571,
+        "recall": 0.4615,
+        "f1": 0.6,
+        "tp": 6,
+        "fp": 1,
+        "fn": 7
+      },
+      "22": {
+        "precision": 0.8667,
+        "recall": 0.7222,
+        "f1": 0.7879,
+        "tp": 13,
+        "fp": 2,
+        "fn": 5
+      },
+      "28": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "17": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "31": {
+        "precision": 0.4,
+        "recall": 0.3333,
+        "f1": 0.3636,
+        "tp": 6,
+        "fp": 9,
+        "fn": 12
+      },
+      "3": {
+        "precision": 0.3913,
+        "recall": 0.6,
+        "f1": 0.4737,
+        "tp": 9,
+        "fp": 14,
+        "fn": 6
+      },
+      "9": {
+        "precision": 0.9091,
+        "recall": 0.7143,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 1,
+        "fn": 4
+      },
+      "35": {
+        "precision": 0.3611,
+        "recall": 0.7222,
+        "f1": 0.4815,
+        "tp": 13,
+        "fp": 23,
+        "fn": 5
+      },
+      "49": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 29
+      },
+      "50": {
+        "precision": 0.3243,
+        "recall": 0.6,
+        "f1": 0.4211,
+        "tp": 12,
+        "fp": 25,
+        "fn": 8
+      },
+      "82": {
+        "precision": 0.4167,
+        "recall": 0.625,
+        "f1": 0.5,
+        "tp": 10,
+        "fp": 14,
+        "fn": 6
+      },
+      "95": {
+        "precision": 1.0,
+        "recall": 0.4615,
+        "f1": 0.6316,
+        "tp": 6,
+        "fp": 0,
+        "fn": 7
+      },
+      "89": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 7,
+        "fp": 0,
+        "fn": 7
+      },
+      "8": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "46": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 10
+      },
+      "5": {
+        "precision": 0.9286,
+        "recall": 0.65,
+        "f1": 0.7647,
+        "tp": 13,
+        "fp": 1,
+        "fn": 7
+      },
+      "65": {
+        "precision": 0.6923,
+        "recall": 0.6,
+        "f1": 0.6429,
+        "tp": 9,
+        "fp": 4,
+        "fn": 6
+      },
+      "66": {
+        "precision": 0.48,
+        "recall": 0.6667,
+        "f1": 0.5581,
+        "tp": 12,
+        "fp": 13,
+        "fn": 6
+      },
+      "96": {
+        "precision": 0.5882,
+        "recall": 0.6667,
+        "f1": 0.625,
+        "tp": 10,
+        "fp": 7,
+        "fn": 5
+      },
+      "99": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "76": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "43": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 1,
+        "fn": 3
+      },
+      "21": {
         "precision": 0.5714,
         "recall": 0.4706,
         "f1": 0.5161,
@@ -811,1617 +411,2017 @@
         "fp": 6,
         "fn": 9
       },
-      "57600395": {
+      "55": {
+        "precision": 0.4054,
+        "recall": 0.6,
+        "f1": 0.4839,
+        "tp": 15,
+        "fp": 22,
+        "fn": 10
+      },
+      "27": {
+        "precision": 0.2222,
+        "recall": 0.2667,
+        "f1": 0.2424,
+        "tp": 4,
+        "fp": 14,
+        "fn": 11
+      },
+      "10": {
+        "precision": 0.3514,
+        "recall": 0.7222,
+        "f1": 0.4727,
+        "tp": 13,
+        "fp": 24,
+        "fn": 5
+      },
+      "97": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "4": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 0,
+        "fn": 2
+      },
+      "62": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "34": {
         "precision": 0.3333,
         "recall": 0.5455,
         "f1": 0.4138,
         "tp": 6,
         "fp": 12,
         "fn": 5
+      },
+      "42": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "67": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692,
+        "tp": 5,
+        "fp": 0,
+        "fn": 3
+      },
+      "33": {
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2
+      },
+      "6": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3
+      },
+      "48": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 4,
+        "fp": 0,
+        "fn": 4
+      },
+      "51": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 7,
+        "fp": 0,
+        "fn": 7
+      },
+      "78": {
+        "precision": 0.4444,
+        "recall": 0.5333,
+        "f1": 0.4848,
+        "tp": 8,
+        "fp": 10,
+        "fn": 7
+      },
+      "85": {
+        "precision": 0.9333,
+        "recall": 0.6667,
+        "f1": 0.7778,
+        "tp": 14,
+        "fp": 1,
+        "fn": 7
+      },
+      "29": {
+        "precision": 0.4615,
+        "recall": 0.7059,
+        "f1": 0.5581,
+        "tp": 12,
+        "fp": 14,
+        "fn": 5
+      },
+      "32": {
+        "precision": 0.325,
+        "recall": 0.7647,
+        "f1": 0.4561,
+        "tp": 13,
+        "fp": 27,
+        "fn": 4
+      },
+      "57": {
+        "precision": 0.7143,
+        "recall": 0.7143,
+        "f1": 0.7143,
+        "tp": 10,
+        "fp": 4,
+        "fn": 4
+      },
+      "75": {
+        "precision": 0.8333,
+        "recall": 0.7692,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 2,
+        "fn": 3
+      },
+      "0": {
+        "precision": 0.2778,
+        "recall": 0.4545,
+        "f1": 0.3448,
+        "tp": 5,
+        "fp": 13,
+        "fn": 6
+      },
+      "13": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "tp": 10,
+        "fp": 0,
+        "fn": 5
+      },
+      "87": {
+        "precision": 0.3182,
+        "recall": 0.5833,
+        "f1": 0.4118,
+        "tp": 14,
+        "fp": 30,
+        "fn": 10
+      },
+      "56": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "68": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5455,
+        "tp": 12,
+        "fp": 8,
+        "fn": 12
+      },
+      "30": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 0,
+        "fn": 2
+      },
+      "23": {
+        "precision": 0.2941,
+        "recall": 0.5263,
+        "f1": 0.3774,
+        "tp": 10,
+        "fp": 24,
+        "fn": 9
+      },
+      "94": {
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 2,
+        "fp": 0,
+        "fn": 12
+      },
+      "61": {
+        "precision": 0.12,
+        "recall": 0.2,
+        "f1": 0.15,
+        "tp": 3,
+        "fp": 22,
+        "fn": 12
+      },
+      "16": {
+        "precision": 0.2703,
+        "recall": 0.625,
+        "f1": 0.3774,
+        "tp": 10,
+        "fp": 27,
+        "fn": 6
+      },
+      "7": {
+        "precision": 1.0,
+        "recall": 0.4118,
+        "f1": 0.5833,
+        "tp": 7,
+        "fp": 0,
+        "fn": 10
+      },
+      "52": {
+        "precision": 0.875,
+        "recall": 0.4375,
+        "f1": 0.5833,
+        "tp": 7,
+        "fp": 1,
+        "fn": 9
+      },
+      "53": {
+        "precision": 0.8571,
+        "recall": 0.4286,
+        "f1": 0.5714,
+        "tp": 6,
+        "fp": 1,
+        "fn": 8
+      },
+      "44": {
+        "precision": 0.4167,
+        "recall": 0.25,
+        "f1": 0.3125,
+        "tp": 5,
+        "fp": 7,
+        "fn": 15
+      },
+      "93": {
+        "precision": 0.7143,
+        "recall": 0.625,
+        "f1": 0.6667,
+        "tp": 10,
+        "fp": 4,
+        "fn": 6
+      },
+      "64": {
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333,
+        "tp": 4,
+        "fp": 4,
+        "fn": 12
+      },
+      "14": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "83": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "47": {
+        "precision": 0.3793,
+        "recall": 0.55,
+        "f1": 0.449,
+        "tp": 11,
+        "fp": 18,
+        "fn": 9
+      },
+      "18": {
+        "precision": 1.0,
+        "recall": 0.6923,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4
+      },
+      "41": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      },
+      "25": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692,
+        "tp": 15,
+        "fp": 0,
+        "fn": 9
+      },
+      "73": {
+        "precision": 0.52,
+        "recall": 0.65,
+        "f1": 0.5778,
+        "tp": 13,
+        "fp": 12,
+        "fn": 7
+      },
+      "11": {
+        "precision": 0.4286,
+        "recall": 0.5294,
+        "f1": 0.4737,
+        "tp": 9,
+        "fp": 12,
+        "fn": 8
+      },
+      "2": {
+        "precision": 0.3929,
+        "recall": 0.55,
+        "f1": 0.4583,
+        "tp": 11,
+        "fp": 17,
+        "fn": 9
+      },
+      "12": {
+        "precision": 0.4194,
+        "recall": 0.5652,
+        "f1": 0.4815,
+        "tp": 13,
+        "fp": 18,
+        "fn": 10
+      },
+      "70": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3
+      },
+      "60": {
+        "precision": 0.8667,
+        "recall": 0.7222,
+        "f1": 0.7879,
+        "tp": 13,
+        "fp": 2,
+        "fn": 5
+      },
+      "63": {
+        "precision": 0.44,
+        "recall": 0.55,
+        "f1": 0.4889,
+        "tp": 11,
+        "fp": 14,
+        "fn": 9
+      },
+      "36": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19
+      },
+      "91": {
+        "precision": 0.7273,
+        "recall": 0.8,
+        "f1": 0.7619,
+        "tp": 8,
+        "fp": 3,
+        "fn": 2
       }
     },
     "bertopic": {
-      "jobgether-machine-learning-engineer-gzkcb": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
+      "98": {
+        "precision": 0.1,
+        "recall": 0.0769,
+        "f1": 0.087,
+        "tp": 1,
+        "fp": 9,
+        "fn": 12
       },
-      "242064": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
+      "90": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
       },
-      "jobgether-senior-software-engineer-ai-ml-zlyut": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 7
-      },
-      "57493133": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "fsra-ontario-senior-data-engineer-htbty": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "20": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
         "fn": 10
       },
-      "57482496": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
+      "86": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
+        "fn": 10
       },
-      "56401356": {
+      "19": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
         "tp": 0,
-        "fp": 0,
-        "fn": 9
+        "fp": 10,
+        "fn": 10
       },
-      "57582298": {
+      "84": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
         "tp": 0,
-        "fp": 0,
-        "fn": 25
-      },
-      "57584832": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57425043": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+        "fp": 10,
         "fn": 16
       },
-      "57570954": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
+      "15": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
       },
-      "57538626": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "69": {
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "tp": 2,
+        "fp": 8,
         "fn": 8
       },
-      "57246865": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57600339": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57543485": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57523558": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "57546234": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "capital-one-principal-associate-ai-engineer-84l4d": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "57589921": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57512813": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 23
-      },
-      "57482455": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "weekday-ai-senior-swe-python-typescript-xi24a": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "docebo-data-engineer-i-a1vy2": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "57546568": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57551444": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "customer-io-senior-data-scientist-a1tck": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 8
-      },
-      "57556596": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "shift4-data-platform-engineer-6df6u": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57582278": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "vanguard-sr-data-engineer-specialist-gl2bn": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57516753": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "citigroup-lead-data-scientist-vp-32ncf": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "jobgether-senior-ii-software-engineer-ewb4b": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "57580440": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 28
-      },
-      "jobgether-software-engineer-ai-integrations-d2gnt": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57533818": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "resend-software-engineer-trust-safety-01j4a": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "57564303": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
-      },
-      "57449587": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 29
-      },
-      "57538100": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "56401385": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57482107": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57459143": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "onesignal-staff-software-engineer-core-services-s33gi": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "57450583": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57512432": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57552030": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57583404": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "242086": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "57533629": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57495297": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "56396075": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57588077": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57594037": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "citigroup-lead-data-scientist-vp-xl9vk": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57451546": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "doximity-senior-software-engineer-data-platform-wqvi1": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "57551452": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "workwhile-software-engineer-fullstack-tc1xv": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 7
-      },
-      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "38": {
+        "precision": 0.2,
+        "recall": 0.2857,
+        "f1": 0.2353,
+        "tp": 2,
+        "fp": 8,
         "fn": 5
       },
-      "57551939": {
+      "72": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
         "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "mercury-senior-data-scientist-cmdtb": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 6
-      },
-      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "241153": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "57538126": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "amazon-data-scientist-ade-analytics-6sbk3": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "cloudbeds-senior-software-engineer-j7f4o": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57459288": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57562691": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "57559358": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "57584816": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+        "fp": 10,
         "fn": 17
       },
-      "57455495": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57459250": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "island-senior-software-engineer-toronto-sa4ei": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57495876": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57600349": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "57570275": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "74": {
+        "precision": 0.1,
+        "recall": 0.0833,
+        "f1": 0.0909,
+        "tp": 1,
+        "fp": 9,
         "fn": 11
       },
-      "57540440": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "cogeco-chapter-lead-data-engineering-5m3at": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57512427": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "57571378": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
-      },
-      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "loopio-data-engineer-8dwx6": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
-      },
-      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57495831": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "24": {
+        "precision": 0.1,
+        "recall": 0.0667,
+        "f1": 0.08,
+        "tp": 1,
+        "fp": 9,
         "fn": 14
       },
-      "56396020": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
+      "59": {
+        "precision": 0.1,
+        "recall": 0.0625,
+        "f1": 0.0769,
+        "tp": 1,
+        "fp": 9,
+        "fn": 15
       },
-      "penn-entertainment-staff-data-engineer-89ab6": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
+      "80": {
+        "precision": 0.2,
+        "recall": 0.1176,
+        "f1": 0.1481,
+        "tp": 2,
+        "fp": 8,
+        "fn": 15
       },
-      "konrad-senior-data-engineer-j18lt": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "45": {
+        "precision": 0.1,
+        "recall": 0.1111,
+        "f1": 0.1053,
+        "tp": 1,
+        "fp": 9,
         "fn": 8
       },
-      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 21
-      },
-      "57570708": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "57518901": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "79": {
+        "precision": 0.1,
+        "recall": 0.0625,
+        "f1": 0.0769,
+        "tp": 1,
+        "fp": 9,
         "fn": 15
       },
-      "57504455": {
+      "39": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
+        "fn": 10
+      },
+      "54": {
+        "precision": 0.1,
+        "recall": 0.0714,
+        "f1": 0.0833,
+        "tp": 1,
+        "fp": 9,
+        "fn": 13
+      },
+      "77": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
         "tp": 0,
-        "fp": 0,
+        "fp": 10,
+        "fn": 19
+      },
+      "40": {
+        "precision": 0.1,
+        "recall": 0.0588,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 9,
+        "fn": 16
+      },
+      "92": {
+        "precision": 0.1,
+        "recall": 0.0588,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 9,
+        "fn": 16
+      },
+      "58": {
+        "precision": 0.2,
+        "recall": 0.1333,
+        "f1": 0.16,
+        "tp": 2,
+        "fp": 8,
+        "fn": 13
+      },
+      "88": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 18
+      },
+      "26": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 28
+      },
+      "81": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "71": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "37": {
+        "precision": 0.1,
+        "recall": 0.0769,
+        "f1": 0.087,
+        "tp": 1,
+        "fp": 9,
+        "fn": 12
+      },
+      "22": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
         "fn": 17
       },
-      "57600395": {
+      "28": {
+        "precision": 0.1,
+        "recall": 0.0625,
+        "f1": 0.0769,
+        "tp": 1,
+        "fp": 9,
+        "fn": 15
+      },
+      "17": {
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "tp": 2,
+        "fp": 8,
+        "fn": 3
+      },
+      "31": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
+        "fn": 17
+      },
+      "3": {
+        "precision": 0.1,
+        "recall": 0.0667,
+        "f1": 0.08,
+        "tp": 1,
+        "fp": 9,
+        "fn": 14
+      },
+      "9": {
+        "precision": 0.2,
+        "recall": 0.1429,
+        "f1": 0.1667,
+        "tp": 2,
+        "fp": 8,
+        "fn": 12
+      },
+      "35": {
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
         "tp": 0,
-        "fp": 0,
+        "fp": 10,
+        "fn": 18
+      },
+      "49": {
+        "precision": 0.1,
+        "recall": 0.0345,
+        "f1": 0.0513,
+        "tp": 1,
+        "fp": 9,
+        "fn": 28
+      },
+      "50": {
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "tp": 2,
+        "fp": 8,
+        "fn": 18
+      },
+      "82": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 16
+      },
+      "95": {
+        "precision": 0.2,
+        "recall": 0.1538,
+        "f1": 0.1739,
+        "tp": 2,
+        "fp": 8,
         "fn": 11
+      },
+      "89": {
+        "precision": 0.2,
+        "recall": 0.1429,
+        "f1": 0.1667,
+        "tp": 2,
+        "fp": 8,
+        "fn": 12
+      },
+      "8": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
+        "fn": 17
+      },
+      "46": {
+        "precision": 0.2,
+        "recall": 0.1333,
+        "f1": 0.16,
+        "tp": 2,
+        "fp": 8,
+        "fn": 13
+      },
+      "5": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "65": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 15
+      },
+      "66": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
+        "fn": 17
+      },
+      "96": {
+        "precision": 0.1,
+        "recall": 0.0667,
+        "f1": 0.08,
+        "tp": 1,
+        "fp": 9,
+        "fn": 14
+      },
+      "99": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
+        "fn": 10
+      },
+      "76": {
+        "precision": 0.1,
+        "recall": 0.1111,
+        "f1": 0.1053,
+        "tp": 1,
+        "fp": 9,
+        "fn": 8
+      },
+      "43": {
+        "precision": 0.2,
+        "recall": 0.1667,
+        "f1": 0.1818,
+        "tp": 2,
+        "fp": 8,
+        "fn": 10
+      },
+      "21": {
+        "precision": 0.1,
+        "recall": 0.0588,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 9,
+        "fn": 16
+      },
+      "55": {
+        "precision": 0.1,
+        "recall": 0.04,
+        "f1": 0.0571,
+        "tp": 1,
+        "fp": 9,
+        "fn": 24
+      },
+      "27": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 15
+      },
+      "10": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
+        "fn": 17
+      },
+      "97": {
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "tp": 2,
+        "fp": 8,
+        "fn": 18
+      },
+      "4": {
+        "precision": 0.2,
+        "recall": 0.2222,
+        "f1": 0.2105,
+        "tp": 2,
+        "fp": 8,
+        "fn": 7
+      },
+      "62": {
+        "precision": 0.1,
+        "recall": 0.0833,
+        "f1": 0.0909,
+        "tp": 1,
+        "fp": 9,
+        "fn": 11
+      },
+      "34": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
+        "fn": 10
+      },
+      "42": {
+        "precision": 0.1,
+        "recall": 0.1111,
+        "f1": 0.1053,
+        "tp": 1,
+        "fp": 9,
+        "fn": 8
+      },
+      "67": {
+        "precision": 0.1,
+        "recall": 0.125,
+        "f1": 0.1111,
+        "tp": 1,
+        "fp": 9,
+        "fn": 7
+      },
+      "33": {
+        "precision": 0.1,
+        "recall": 0.1429,
+        "f1": 0.1176,
+        "tp": 1,
+        "fp": 9,
+        "fn": 6
+      },
+      "6": {
+        "precision": 0.1,
+        "recall": 0.0833,
+        "f1": 0.0909,
+        "tp": 1,
+        "fp": 9,
+        "fn": 11
+      },
+      "48": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.2222,
+        "tp": 2,
+        "fp": 8,
+        "fn": 6
+      },
+      "51": {
+        "precision": 0.1,
+        "recall": 0.0714,
+        "f1": 0.0833,
+        "tp": 1,
+        "fp": 9,
+        "fn": 13
+      },
+      "78": {
+        "precision": 0.1,
+        "recall": 0.0667,
+        "f1": 0.08,
+        "tp": 1,
+        "fp": 9,
+        "fn": 14
+      },
+      "85": {
+        "precision": 0.2,
+        "recall": 0.0952,
+        "f1": 0.129,
+        "tp": 2,
+        "fp": 8,
+        "fn": 19
+      },
+      "29": {
+        "precision": 0.1,
+        "recall": 0.0588,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 9,
+        "fn": 16
+      },
+      "32": {
+        "precision": 0.2,
+        "recall": 0.1176,
+        "f1": 0.1481,
+        "tp": 2,
+        "fp": 8,
+        "fn": 15
+      },
+      "57": {
+        "precision": 0.2,
+        "recall": 0.1429,
+        "f1": 0.1667,
+        "tp": 2,
+        "fp": 8,
+        "fn": 12
+      },
+      "75": {
+        "precision": 0.2,
+        "recall": 0.1538,
+        "f1": 0.1739,
+        "tp": 2,
+        "fp": 8,
+        "fn": 11
+      },
+      "0": {
+        "precision": 0.1,
+        "recall": 0.0909,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 9,
+        "fn": 10
+      },
+      "13": {
+        "precision": 0.1,
+        "recall": 0.0667,
+        "f1": 0.08,
+        "tp": 1,
+        "fp": 9,
+        "fn": 14
+      },
+      "87": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 24
+      },
+      "56": {
+        "precision": 0.1,
+        "recall": 0.0714,
+        "f1": 0.0833,
+        "tp": 1,
+        "fp": 9,
+        "fn": 13
+      },
+      "1": {
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "tp": 1,
+        "fp": 9,
+        "fn": 9
+      },
+      "68": {
+        "precision": 0.1,
+        "recall": 0.0417,
+        "f1": 0.0588,
+        "tp": 1,
+        "fp": 9,
+        "fn": 23
+      },
+      "30": {
+        "precision": 0.1,
+        "recall": 0.125,
+        "f1": 0.1111,
+        "tp": 1,
+        "fp": 9,
+        "fn": 7
+      },
+      "23": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 19
+      },
+      "94": {
+        "precision": 0.1,
+        "recall": 0.0714,
+        "f1": 0.0833,
+        "tp": 1,
+        "fp": 9,
+        "fn": 13
+      },
+      "61": {
+        "precision": 0.2,
+        "recall": 0.1333,
+        "f1": 0.16,
+        "tp": 2,
+        "fp": 8,
+        "fn": 13
+      },
+      "16": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 16
+      },
+      "7": {
+        "precision": 0.2,
+        "recall": 0.1176,
+        "f1": 0.1481,
+        "tp": 2,
+        "fp": 8,
+        "fn": 15
+      },
+      "52": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.1538,
+        "tp": 2,
+        "fp": 8,
+        "fn": 14
+      },
+      "53": {
+        "precision": 0.1,
+        "recall": 0.0714,
+        "f1": 0.0833,
+        "tp": 1,
+        "fp": 9,
+        "fn": 13
+      },
+      "44": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "93": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.1538,
+        "tp": 2,
+        "fp": 8,
+        "fn": 14
+      },
+      "64": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.1538,
+        "tp": 2,
+        "fp": 8,
+        "fn": 14
+      },
+      "14": {
+        "precision": 0.1,
+        "recall": 0.0556,
+        "f1": 0.0714,
+        "tp": 1,
+        "fp": 9,
+        "fn": 17
+      },
+      "83": {
+        "precision": 0.2,
+        "recall": 0.3333,
+        "f1": 0.25,
+        "tp": 2,
+        "fp": 8,
+        "fn": 4
+      },
+      "47": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "18": {
+        "precision": 0.1,
+        "recall": 0.0769,
+        "f1": 0.087,
+        "tp": 1,
+        "fp": 9,
+        "fn": 12
+      },
+      "41": {
+        "precision": 0.1,
+        "recall": 0.0833,
+        "f1": 0.0909,
+        "tp": 1,
+        "fp": 9,
+        "fn": 11
+      },
+      "25": {
+        "precision": 0.2,
+        "recall": 0.0833,
+        "f1": 0.1176,
+        "tp": 2,
+        "fp": 8,
+        "fn": 22
+      },
+      "73": {
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "tp": 2,
+        "fp": 8,
+        "fn": 18
+      },
+      "11": {
+        "precision": 0.1,
+        "recall": 0.0588,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 9,
+        "fn": 16
+      },
+      "2": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "12": {
+        "precision": 0.1,
+        "recall": 0.0435,
+        "f1": 0.0606,
+        "tp": 1,
+        "fp": 9,
+        "fn": 22
+      },
+      "70": {
+        "precision": 0.2,
+        "recall": 0.1667,
+        "f1": 0.1818,
+        "tp": 2,
+        "fp": 8,
+        "fn": 10
+      },
+      "60": {
+        "precision": 0.2,
+        "recall": 0.1111,
+        "f1": 0.1429,
+        "tp": 2,
+        "fp": 8,
+        "fn": 16
+      },
+      "63": {
+        "precision": 0.1,
+        "recall": 0.05,
+        "f1": 0.0667,
+        "tp": 1,
+        "fp": 9,
+        "fn": 19
+      },
+      "36": {
+        "precision": 0.1,
+        "recall": 0.0526,
+        "f1": 0.069,
+        "tp": 1,
+        "fp": 9,
+        "fn": 18
+      },
+      "91": {
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "tp": 1,
+        "fp": 9,
+        "fn": 9
       }
     },
     "llm": {
-      "jobgether-machine-learning-engineer-gzkcb": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "242064": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "jobgether-senior-software-engineer-ai-ml-zlyut": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 7
-      },
-      "57493133": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "amazon-business-intelligence-engineer-ii-talent-acquisition-analytics-knonl": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "fsra-ontario-senior-data-engineer-htbty": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "57482496": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "56401356": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "57582298": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 25
-      },
-      "57584832": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57425043": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "57570954": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "57538626": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "overstory-staff-machine-learning-engineer-wildfire-hk3bw": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 8
-      },
-      "57246865": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57600339": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57543485": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57523558": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "57546234": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "capital-one-principal-associate-ai-engineer-84l4d": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "57589921": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57512813": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 23
-      },
-      "57482455": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "weekday-ai-senior-swe-python-typescript-xi24a": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "docebo-data-engineer-i-a1vy2": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "57546568": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57551444": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "customer-io-senior-data-scientist-a1tck": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 8
-      },
-      "57556596": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "shift4-data-platform-engineer-6df6u": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "57582278": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "vanguard-sr-data-engineer-specialist-gl2bn": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57516753": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "citigroup-lead-data-scientist-vp-32ncf": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "jobgether-senior-ii-software-engineer-ewb4b": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 9
-      },
-      "cerebras-systems-senior-software-engineer-ml-api-ai-inference-0vsn0": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "57580440": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 28
-      },
-      "jobgether-software-engineer-ai-integrations-d2gnt": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57533818": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "resend-software-engineer-trust-safety-01j4a": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "57564303": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
-      },
-      "57449587": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 29
-      },
-      "57538100": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "56401385": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57482107": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57459143": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "muck-rack-senior-software-engineer-search-ai-uxkz0": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "onesignal-staff-software-engineer-core-services-s33gi": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 10
-      },
-      "57450583": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57512432": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "process-street-senior-software-engineer-remote-ai-saas-software-role-exokj": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57552030": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
-      },
-      "57583404": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
-      },
-      "242086": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "57533629": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
-      },
-      "57495297": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "56396075": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
-      },
-      "57588077": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 19
-      },
-      "jobgether-senior-software-engineer-data-solutions-8gvyh": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57594037": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
-      },
-      "citigroup-lead-data-scientist-vp-xl9vk": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 13
-      },
-      "57451546": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "doximity-senior-software-engineer-data-platform-wqvi1": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
-      },
-      "57551452": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
-      },
-      "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-fg0ep": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
-      },
-      "workwhile-software-engineer-fullstack-tc1xv": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 7
-      },
-      "maintainx-senior-applied-scientist-ml-predictive-maintenance-asset-intelligence-3icta": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
+      "98": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "90": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "tp": 19,
+        "fp": 0,
+        "fn": 1
+      },
+      "20": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0
+      },
+      "86": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "tp": 11,
+        "fp": 1,
+        "fn": 0
+      },
+      "19": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "84": {
+        "precision": 0.6111,
+        "recall": 0.6875,
+        "f1": 0.6471,
+        "tp": 11,
+        "fp": 7,
         "fn": 5
       },
-      "57551939": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "15": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "tp": 18,
         "fp": 0,
-        "fn": 18
+        "fn": 2
       },
-      "mercury-senior-data-scientist-cmdtb": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "69": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
         "fp": 0,
-        "fn": 6
+        "fn": 0
       },
-      "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "38": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
         "fp": 0,
-        "fn": 16
+        "fn": 0
       },
-      "241153": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "72": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 17,
         "fp": 0,
-        "fn": 18
+        "fn": 0
       },
-      "57538126": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "74": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 9,
         "fp": 0,
-        "fn": 14
+        "fn": 3
       },
-      "amazon-data-scientist-ade-analytics-6sbk3": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "24": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 15,
         "fp": 0,
-        "fn": 12
+        "fn": 0
       },
-      "cloudbeds-senior-software-engineer-j7f4o": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "59": {
+        "precision": 1.0,
+        "recall": 0.8125,
+        "f1": 0.8966,
+        "tp": 13,
         "fp": 0,
-        "fn": 15
+        "fn": 3
       },
-      "57459288": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "80": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 17,
         "fp": 0,
-        "fn": 20
+        "fn": 0
       },
-      "57562691": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 18
+      "45": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 3,
+        "fn": 0
       },
-      "57559358": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
+      "79": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "tp": 14,
+        "fp": 2,
+        "fn": 2
       },
-      "57584816": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "39": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 11,
         "fp": 0,
-        "fn": 17
+        "fn": 0
       },
-      "57455495": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "54": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 14,
         "fp": 0,
-        "fn": 20
+        "fn": 0
       },
-      "57459250": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 20
+      "77": {
+        "precision": 0.8421,
+        "recall": 0.8421,
+        "f1": 0.8421,
+        "tp": 16,
+        "fp": 3,
+        "fn": 3
       },
-      "island-senior-software-engineer-toronto-sa4ei": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
+      "40": {
+        "precision": 0.8889,
+        "recall": 0.9412,
+        "f1": 0.9143,
+        "tp": 16,
+        "fp": 2,
+        "fn": 1
       },
-      "57495876": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "92": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 17,
         "fp": 0,
-        "fn": 15
+        "fn": 0
       },
-      "57600349": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
+      "58": {
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1": 0.7273,
+        "tp": 12,
+        "fp": 6,
+        "fn": 3
       },
-      "57570275": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 11
+      "88": {
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "f1": 0.9143,
+        "tp": 16,
+        "fp": 1,
+        "fn": 2
       },
-      "57540440": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
+      "26": {
+        "precision": 0.9,
+        "recall": 0.9643,
+        "f1": 0.931,
+        "tp": 27,
+        "fp": 3,
+        "fn": 1
       },
-      "cogeco-chapter-lead-data-engineering-5m3at": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "81": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 20,
         "fp": 0,
-        "fn": 13
+        "fn": 0
       },
-      "57512427": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "71": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "tp": 19,
         "fp": 0,
-        "fn": 16
+        "fn": 1
       },
-      "57571378": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
+      "37": {
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231,
+        "tp": 12,
+        "fp": 1,
+        "fn": 1
       },
-      "citigroup-software-engineer-design-systems-ai-tooling-wcv0z": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "22": {
+        "precision": 1.0,
+        "recall": 0.9444,
+        "f1": 0.9714,
+        "tp": 17,
         "fp": 0,
-        "fn": 15
+        "fn": 1
       },
-      "loopio-data-engineer-8dwx6": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 24
+      "28": {
+        "precision": 0.6842,
+        "recall": 0.8125,
+        "f1": 0.7429,
+        "tp": 13,
+        "fp": 6,
+        "fn": 3
       },
-      "jobgether-senior-software-engineer-data-ml-platform-abgj5": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "17": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
         "fp": 0,
-        "fn": 17
+        "fn": 0
       },
-      "57495831": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 14
+      "31": {
+        "precision": 0.9474,
+        "recall": 1.0,
+        "f1": 0.973,
+        "tp": 18,
+        "fp": 1,
+        "fn": 0
       },
-      "56396020": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 12
+      "3": {
+        "precision": 0.875,
+        "recall": 0.9333,
+        "f1": 0.9032,
+        "tp": 14,
+        "fp": 2,
+        "fn": 1
       },
-      "penn-entertainment-staff-data-engineer-89ab6": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "9": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 14,
         "fp": 0,
-        "fn": 12
+        "fn": 0
       },
-      "konrad-senior-data-engineer-j18lt": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 8
+      "35": {
+        "precision": 0.8824,
+        "recall": 0.8333,
+        "f1": 0.8571,
+        "tp": 15,
+        "fp": 2,
+        "fn": 3
       },
-      "upstart-senior-software-engineer-unsecured-installments-hd24z": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 21
+      "49": {
+        "precision": 0.9667,
+        "recall": 1.0,
+        "f1": 0.9831,
+        "tp": 29,
+        "fp": 1,
+        "fn": 0
       },
-      "57570708": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 16
+      "50": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "tp": 19,
+        "fp": 1,
+        "fn": 1
       },
-      "57518901": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 15
+      "82": {
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1": 0.9375,
+        "tp": 15,
+        "fp": 1,
+        "fn": 1
       },
-      "57504455": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
-        "fp": 0,
-        "fn": 17
+      "95": {
+        "precision": 0.8462,
+        "recall": 0.8462,
+        "f1": 0.8462,
+        "tp": 11,
+        "fp": 2,
+        "fn": 2
       },
-      "57600395": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+      "89": {
+        "precision": 0.9286,
+        "recall": 0.9286,
+        "f1": 0.9286,
+        "tp": 13,
+        "fp": 1,
+        "fn": 1
+      },
+      "8": {
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "f1": 0.9143,
+        "tp": 16,
+        "fp": 1,
+        "fn": 2
+      },
+      "46": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 15,
         "fp": 0,
-        "fn": 11
+        "fn": 0
+      },
+      "5": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "65": {
+        "precision": 0.9286,
+        "recall": 0.8667,
+        "f1": 0.8966,
+        "tp": 13,
+        "fp": 1,
+        "fn": 2
+      },
+      "66": {
+        "precision": 0.9474,
+        "recall": 1.0,
+        "f1": 0.973,
+        "tp": 18,
+        "fp": 1,
+        "fn": 0
+      },
+      "96": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.9677,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0
+      },
+      "99": {
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "f1": 0.9091,
+        "tp": 10,
+        "fp": 1,
+        "fn": 1
+      },
+      "76": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "43": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "21": {
+        "precision": 0.8824,
+        "recall": 0.8824,
+        "f1": 0.8824,
+        "tp": 15,
+        "fp": 2,
+        "fn": 2
+      },
+      "55": {
+        "precision": 0.75,
+        "recall": 0.84,
+        "f1": 0.7925,
+        "tp": 21,
+        "fp": 7,
+        "fn": 4
+      },
+      "27": {
+        "precision": 0.8667,
+        "recall": 0.8667,
+        "f1": 0.8667,
+        "tp": 13,
+        "fp": 2,
+        "fn": 2
+      },
+      "10": {
+        "precision": 0.7647,
+        "recall": 0.7222,
+        "f1": 0.7429,
+        "tp": 13,
+        "fp": 4,
+        "fn": 5
+      },
+      "97": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "tp": 18,
+        "fp": 2,
+        "fn": 2
+      },
+      "4": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "62": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "tp": 10,
+        "fp": 0,
+        "fn": 2
+      },
+      "34": {
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "f1": 0.9091,
+        "tp": 10,
+        "fp": 1,
+        "fn": 1
+      },
+      "42": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "67": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "33": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "6": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "48": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "51": {
+        "precision": 0.9286,
+        "recall": 0.9286,
+        "f1": 0.9286,
+        "tp": 13,
+        "fp": 1,
+        "fn": 1
+      },
+      "78": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "tp": 12,
+        "fp": 3,
+        "fn": 3
+      },
+      "85": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 21,
+        "fp": 0,
+        "fn": 0
+      },
+      "29": {
+        "precision": 0.7778,
+        "recall": 0.8235,
+        "f1": 0.8,
+        "tp": 14,
+        "fp": 4,
+        "fn": 3
+      },
+      "32": {
+        "precision": 0.8333,
+        "recall": 0.8824,
+        "f1": 0.8571,
+        "tp": 15,
+        "fp": 3,
+        "fn": 2
+      },
+      "57": {
+        "precision": 0.9286,
+        "recall": 0.9286,
+        "f1": 0.9286,
+        "tp": 13,
+        "fp": 1,
+        "fn": 1
+      },
+      "75": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "0": {
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "f1": 0.9091,
+        "tp": 10,
+        "fp": 1,
+        "fn": 1
+      },
+      "13": {
+        "precision": 0.8667,
+        "recall": 0.8667,
+        "f1": 0.8667,
+        "tp": 13,
+        "fp": 2,
+        "fn": 2
+      },
+      "87": {
+        "precision": 0.913,
+        "recall": 0.875,
+        "f1": 0.8936,
+        "tp": 21,
+        "fp": 2,
+        "fn": 3
+      },
+      "56": {
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1": 0.963,
+        "tp": 13,
+        "fp": 0,
+        "fn": 1
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "68": {
+        "precision": 0.9583,
+        "recall": 0.9583,
+        "f1": 0.9583,
+        "tp": 23,
+        "fp": 1,
+        "fn": 1
+      },
+      "30": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "23": {
+        "precision": 0.8889,
+        "recall": 0.8421,
+        "f1": 0.8649,
+        "tp": 16,
+        "fp": 2,
+        "fn": 3
+      },
+      "94": {
+        "precision": 0.9,
+        "recall": 0.6429,
+        "f1": 0.75,
+        "tp": 9,
+        "fp": 1,
+        "fn": 5
+      },
+      "61": {
+        "precision": 0.9286,
+        "recall": 0.8667,
+        "f1": 0.8966,
+        "tp": 13,
+        "fp": 1,
+        "fn": 2
+      },
+      "16": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "tp": 16,
+        "fp": 2,
+        "fn": 0
+      },
+      "7": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 17,
+        "fp": 0,
+        "fn": 0
+      },
+      "52": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "53": {
+        "precision": 0.9231,
+        "recall": 0.8571,
+        "f1": 0.8889,
+        "tp": 12,
+        "fp": 1,
+        "fn": 2
+      },
+      "44": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "tp": 19,
+        "fp": 1,
+        "fn": 1
+      },
+      "93": {
+        "precision": 0.9333,
+        "recall": 0.875,
+        "f1": 0.9032,
+        "tp": 14,
+        "fp": 1,
+        "fn": 2
+      },
+      "64": {
+        "precision": 0.9286,
+        "recall": 0.8125,
+        "f1": 0.8667,
+        "tp": 13,
+        "fp": 1,
+        "fn": 3
+      },
+      "14": {
+        "precision": 0.9474,
+        "recall": 1.0,
+        "f1": 0.973,
+        "tp": 18,
+        "fp": 1,
+        "fn": 0
+      },
+      "83": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "47": {
+        "precision": 0.9474,
+        "recall": 0.9,
+        "f1": 0.9231,
+        "tp": 18,
+        "fp": 1,
+        "fn": 2
+      },
+      "18": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "41": {
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1
+      },
+      "25": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0
+      },
+      "73": {
+        "precision": 0.8889,
+        "recall": 0.8,
+        "f1": 0.8421,
+        "tp": 16,
+        "fp": 2,
+        "fn": 4
+      },
+      "11": {
+        "precision": 0.9375,
+        "recall": 0.8824,
+        "f1": 0.9091,
+        "tp": 15,
+        "fp": 1,
+        "fn": 2
+      },
+      "2": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "tp": 18,
+        "fp": 2,
+        "fn": 2
+      },
+      "12": {
+        "precision": 0.7931,
+        "recall": 1.0,
+        "f1": 0.8846,
+        "tp": 23,
+        "fp": 6,
+        "fn": 0
+      },
+      "70": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "60": {
+        "precision": 0.9474,
+        "recall": 1.0,
+        "f1": 0.973,
+        "tp": 18,
+        "fp": 1,
+        "fn": 0
+      },
+      "63": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "36": {
+        "precision": 0.8889,
+        "recall": 0.8421,
+        "f1": 0.8649,
+        "tp": 16,
+        "fp": 2,
+        "fn": 3
+      },
+      "91": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
       }
     }
   }
