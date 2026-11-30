@@ -28,10 +28,10 @@ OUTPUT_DIR      = "models/llama3-skillextract"
 WANDB_PROJECT   = "curriculum-gap-analyzer"
 WANDB_RUN_NAME  = "qlora-llama3-3b"
 
-MAX_SEQ_LEN     = 1024
+MAX_SEQ_LEN     = 512         # reduced from 1024 for 6GB VRAM
 EPOCHS          = 3
-BATCH_SIZE      = 2       # fits RTX 3060 12GB with 4-bit
-GRAD_ACCUM      = 8       # effective batch = 16
+BATCH_SIZE      = 1           # reduced from 2 for 6GB VRAM
+GRAD_ACCUM      = 16          # increased from 8; effective batch = 16 (same as before)
 LR              = 2e-4
 WARMUP_RATIO    = 0.05
 
