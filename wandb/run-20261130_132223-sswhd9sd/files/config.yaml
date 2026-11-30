@@ -1,0 +1,79 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            vcrn49hv8cmmxmbsm0clcq6da7yvyhu4:
+                codePath: pipeline\agents\gap_analyzer.py
+                codePathLocal: pipeline\agents\gap_analyzer.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "1001754267648"
+                        used: "648687816704"
+                email: vinayakcpa@gmail.com
+                executable: C:\Users\vinay\AppData\Local\Programs\Python\Python310\python.exe
+                git:
+                    commit: 7dace0b39fcf7dc3c4478ea19adbfbc0e2f34776
+                    remote: https://github.com/VinayakMaharaj/curriculum-gap-analyzer.git
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-534e4e31-e7f0-ae82-2b77-dd3fc790e6e2
+                host: LAPTOP-2CNR99GT
+                memory:
+                    total: "16541437952"
+                os: Windows-10-10.0.26320-SP0
+                program: C:\Users\vinay\curriculum-gap-analyzer\pipeline\agents\gap_analyzer.py
+                python: CPython 3.10.9
+                root: C:\Users\vinay\curriculum-gap-analyzer
+                startedAt: "2026-11-30T17:22:23.876889Z"
+                writerId: vcrn49hv8cmmxmbsm0clcq6da7yvyhu4
+        m: []
+        python_version: 3.10.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 33
+                - 41
+                - 49
+                - 53
+                - 75
+                - 97
+                - 105
+            "2":
+                - 1
+                - 5
+                - 11
+                - 33
+                - 41
+                - 49
+                - 53
+                - 75
+                - 86
+                - 97
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.9
+            "5": 0.27.0
+            "6": 5.9.0
+            "8":
+                - 3
+            "12": 0.27.0
+            "13": windows-amd64
+embed:
+    value: sentence-transformers/all-MiniLM-L6-v2
+llm:
+    value: claude-haiku-4-5
+top_k:
+    value: 5

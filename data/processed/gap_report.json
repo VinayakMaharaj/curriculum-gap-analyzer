@@ -1,0 +1,9 @@
+{
+  "course_title": "Introduction to Data Science",
+  "course_skills": [],
+  "job_skills": [],
+  "gap_skills": [],
+  "recommendations": [
+    "```json\n[\n  \"Complete a hands-on Python programming course focusing on pandas, NumPy, and data manipulation libraries commonly used in data science workflows\",\n  \"Build 2-3 portfolio projects that demonstrate end-to-end data analysis: data cleaning, exploratory analysis, visualization, and insights presentation using real datasets\",\n  \"Learn SQL and database fundamentals to query and manage data, as this is essential for accessing data in professional environments\",\n  \"Master data visualization tools like Tableau, Power BI, or advanced matplotlib/seaborn to communicate findings effectively to non-technical stakeholders\",\n  \"Develop statistical analysis and machine learning skills through applied courses, focusing on regression, classification, and model evaluation techniques\"\n]\n```"
+  ]
+}

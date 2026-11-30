@@ -4,6 +4,7 @@ Traces via LangSmith when LANGCHAIN_TRACING_V2=true
 """
 
 import os
+import re
 import json
 import operator
 from typing import Annotated
@@ -58,6 +59,21 @@ def build_vectorstore(jobs: list[dict]) -> FAISS:
             docs.append(Document(page_content=chunk, metadata={"id": str(job.get("id",""))}))
     return FAISS.from_documents(docs, embeddings)
 
+def parse_json_response(text: str) -> list:
+    """Strip markdown code fences then parse JSON."""
+    text = text.strip()
+    # Remove ```json ... ``` or ``` ... ```
+    text = re.sub(r"^```(?:json)?\s*", "", text)
+    text = re.sub(r"\s*```$", "", text)
+    text = text.strip()
+    try:
+        result = json.loads(text)
+        if isinstance(result, list):
+            return result
+        return []
+    except Exception:
+        return []
+
 # ── LLM ───────────────────────────────────────────────────────────────────────
 llm = ChatAnthropic(model=LLM_MODEL, temperature=0)
 
@@ -65,14 +81,11 @@ llm = ChatAnthropic(model=LLM_MODEL, temperature=0)
 def extract_course_skills(state: GapAnalyzerState) -> dict:
     prompt = (
         f"Extract a flat list of technical and professional skills from this course description.\n"
-        f"Return ONLY a JSON array of strings, nothing else.\n\n"
+        f"Return ONLY a valid JSON array of strings, with no markdown, no explanation.\n\n"
         f"Course: {state['course_title']}\n\n{state['course_text']}"
     )
     response = llm.invoke([HumanMessage(content=prompt)])
-    try:
-        skills = json.loads(response.content)
-    except Exception:
-        skills = []
+    skills = parse_json_response(response.content)
     return {
         "course_skills": skills,
         "messages": [AIMessage(content=f"Extracted {len(skills)} course skills.")],
@@ -98,14 +111,11 @@ def extract_job_skills(state: GapAnalyzerState) -> dict:
     combined = "\n---\n".join(j["text"] for j in state["retrieved_jobs"])
     prompt = (
         "Extract the union of all technical and professional skills mentioned across these job postings.\n"
-        "Return ONLY a JSON array of strings.\n\n"
+        "Return ONLY a valid JSON array of strings, with no markdown, no explanation.\n\n"
         f"{combined}"
     )
     response = llm.invoke([HumanMessage(content=prompt)])
-    try:
-        skills = json.loads(response.content)
-    except Exception:
-        skills = []
+    skills = parse_json_response(response.content)
     return {
         "job_skills": skills,
         "messages": [AIMessage(content=f"Extracted {len(skills)} job skills.")],
@@ -129,12 +139,11 @@ def format_report(state: GapAnalyzerState) -> dict:
         f"Skills employers want: {state['job_skills']}\n"
         f"Gap skills: {state['gap_skills']}\n\n"
         "Write 3-5 specific, actionable recommendations to close these gaps. "
-        "Return a JSON array of strings."
+        "Return ONLY a valid JSON array of strings, with no markdown, no explanation."
     )
     response = llm.invoke([HumanMessage(content=prompt)])
-    try:
-        recs = json.loads(response.content)
-    except Exception:
+    recs = parse_json_response(response.content)
+    if not recs:
         recs = [response.content]
     return {
         "recommendations": recs,
