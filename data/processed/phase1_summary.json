@@ -1,0 +1,95 @@
+{
+  "lda_params": {
+    "k": 17,
+    "passes": 20,
+    "iterations": 400,
+    "random_state": 42
+  },
+  "coherence_cv": 0.6084313609720875,
+  "n_job_docs": 1491,
+  "n_course_docs": 80,
+  "n_job_skills_vocab": 1531,
+  "n_course_skills_vocab": 63,
+  "top_gaps": [
+    {
+      "skill": "python",
+      "job_count": 970,
+      "job_prevalence": 0.6506,
+      "course_coverage": 0.025,
+      "gap_score": 0.6256,
+      "in_courses": true
+    },
+    {
+      "skill": "ul",
+      "job_count": 679,
+      "job_prevalence": 0.4554,
+      "course_coverage": 0.0,
+      "gap_score": 0.4554,
+      "in_courses": false
+    },
+    {
+      "skill": "sql",
+      "job_count": 648,
+      "job_prevalence": 0.4346,
+      "course_coverage": 0.05,
+      "gap_score": 0.3846,
+      "in_courses": true
+    },
+    {
+      "skill": "machine learn",
+      "job_count": 383,
+      "job_prevalence": 0.2569,
+      "course_coverage": 0.025,
+      "gap_score": 0.2319,
+      "in_courses": true
+    },
+    {
+      "skill": "analytics",
+      "job_count": 324,
+      "job_prevalence": 0.2173,
+      "course_coverage": 0.0,
+      "gap_score": 0.2173,
+      "in_courses": false
+    },
+    {
+      "skill": "backend",
+      "job_count": 219,
+      "job_prevalence": 0.1469,
+      "course_coverage": 0.0,
+      "gap_score": 0.1469,
+      "in_courses": false
+    },
+    {
+      "skill": "tableau",
+      "job_count": 213,
+      "job_prevalence": 0.1429,
+      "course_coverage": 0.0,
+      "gap_score": 0.1429,
+      "in_courses": false
+    },
+    {
+      "skill": "data science",
+      "job_count": 200,
+      "job_prevalence": 0.1341,
+      "course_coverage": 0.0,
+      "gap_score": 0.1341,
+      "in_courses": false
+    },
+    {
+      "skill": "data quality",
+      "job_count": 183,
+      "job_prevalence": 0.1227,
+      "course_coverage": 0.0,
+      "gap_score": 0.1227,
+      "in_courses": false
+    },
+    {
+      "skill": "scale",
+      "job_count": 218,
+      "job_prevalence": 0.1462,
+      "course_coverage": 0.025,
+      "gap_score": 0.1212,
+      "in_courses": true
+    }
+  ]
+}

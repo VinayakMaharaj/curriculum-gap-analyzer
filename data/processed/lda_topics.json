@@ -1,0 +1,1107 @@
+[
+  {
+    "topic_id": 0,
+    "top_terms": [
+      {
+        "skill": "terraform",
+        "weight": 0.0519
+      },
+      {
+        "skill": "python",
+        "weight": 0.0499
+      },
+      {
+        "skill": "kubernetes",
+        "weight": 0.0429
+      },
+      {
+        "skill": "infrastructure",
+        "weight": 0.0408
+      },
+      {
+        "skill": "devops",
+        "weight": 0.0398
+      },
+      {
+        "skill": "airflow",
+        "weight": 0.0228
+      },
+      {
+        "skill": "gcp",
+        "weight": 0.0227
+      },
+      {
+        "skill": "github",
+        "weight": 0.0214
+      },
+      {
+        "skill": "backend",
+        "weight": 0.0193
+      },
+      {
+        "skill": "docker",
+        "weight": 0.0173
+      },
+      {
+        "skill": "sql",
+        "weight": 0.017
+      },
+      {
+        "skill": "databricks",
+        "weight": 0.015
+      },
+      {
+        "skill": "git",
+        "weight": 0.0149
+      },
+      {
+        "skill": "data engineering",
+        "weight": 0.0149
+      },
+      {
+        "skill": "reliability",
+        "weight": 0.0133
+      }
+    ]
+  },
+  {
+    "topic_id": 1,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0532
+      },
+      {
+        "skill": "tableau",
+        "weight": 0.0528
+      },
+      {
+        "skill": "python",
+        "weight": 0.0527
+      },
+      {
+        "skill": "sql",
+        "weight": 0.0523
+      },
+      {
+        "skill": "comprehend",
+        "weight": 0.0521
+      },
+      {
+        "skill": "extracting data",
+        "weight": 0.0521
+      },
+      {
+        "skill": "data administration",
+        "weight": 0.0521
+      },
+      {
+        "skill": "microsoft excel",
+        "weight": 0.0521
+      },
+      {
+        "skill": "business analysis",
+        "weight": 0.0521
+      },
+      {
+        "skill": "data mining",
+        "weight": 0.0515
+      },
+      {
+        "skill": "study time",
+        "weight": 0.0515
+      },
+      {
+        "skill": "manipulating data",
+        "weight": 0.0515
+      },
+      {
+        "skill": "detail orientated",
+        "weight": 0.0515
+      },
+      {
+        "skill": "analytics",
+        "weight": 0.0513
+      },
+      {
+        "skill": "project management",
+        "weight": 0.0503
+      }
+    ]
+  },
+  {
+    "topic_id": 2,
+    "top_terms": [
+      {
+        "skill": "python",
+        "weight": 0.0768
+      },
+      {
+        "skill": "sql",
+        "weight": 0.0594
+      },
+      {
+        "skill": "backend",
+        "weight": 0.0498
+      },
+      {
+        "skill": "typescript",
+        "weight": 0.036
+      },
+      {
+        "skill": "tableau",
+        "weight": 0.0313
+      },
+      {
+        "skill": "java",
+        "weight": 0.0269
+      },
+      {
+        "skill": "react",
+        "weight": 0.0262
+      },
+      {
+        "skill": "power bi",
+        "weight": 0.0248
+      },
+      {
+        "skill": "postgresql",
+        "weight": 0.0245
+      },
+      {
+        "skill": "kubernetes",
+        "weight": 0.0244
+      },
+      {
+        "skill": "api",
+        "weight": 0.024
+      },
+      {
+        "skill": "docker",
+        "weight": 0.0222
+      },
+      {
+        "skill": "snowflake",
+        "weight": 0.0185
+      },
+      {
+        "skill": "javascript",
+        "weight": 0.0176
+      },
+      {
+        "skill": "business analysis",
+        "weight": 0.0167
+      }
+    ]
+  },
+  {
+    "topic_id": 3,
+    "top_terms": [
+      {
+        "skill": "finance",
+        "weight": 0.0217
+      },
+      {
+        "skill": "act",
+        "weight": 0.0191
+      },
+      {
+        "skill": "source",
+        "weight": 0.0157
+      },
+      {
+        "skill": "management",
+        "weight": 0.0153
+      },
+      {
+        "skill": "sales",
+        "weight": 0.0121
+      },
+      {
+        "skill": "operations",
+        "weight": 0.0118
+      },
+      {
+        "skill": "procurement",
+        "weight": 0.0116
+      },
+      {
+        "skill": "infrastructure",
+        "weight": 0.0114
+      },
+      {
+        "skill": "construction",
+        "weight": 0.0103
+      },
+      {
+        "skill": "troubleshooting",
+        "weight": 0.0099
+      },
+      {
+        "skill": "computer science",
+        "weight": 0.0098
+      },
+      {
+        "skill": "cybersecurity",
+        "weight": 0.0095
+      },
+      {
+        "skill": "installation",
+        "weight": 0.0089
+      },
+      {
+        "skill": "erp",
+        "weight": 0.0087
+      },
+      {
+        "skill": "audit",
+        "weight": 0.0081
+      }
+    ]
+  },
+  {
+    "topic_id": 4,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0376
+      },
+      {
+        "skill": "stakeholder management",
+        "weight": 0.0229
+      },
+      {
+        "skill": "governance",
+        "weight": 0.0223
+      },
+      {
+        "skill": "communication",
+        "weight": 0.02
+      },
+      {
+        "skill": "operations",
+        "weight": 0.0163
+      },
+      {
+        "skill": "act",
+        "weight": 0.0137
+      },
+      {
+        "skill": "track",
+        "weight": 0.0121
+      },
+      {
+        "skill": "business analysis",
+        "weight": 0.0114
+      },
+      {
+        "skill": "research",
+        "weight": 0.0113
+      },
+      {
+        "skill": "collaborative",
+        "weight": 0.0112
+      },
+      {
+        "skill": "stakeholder engagement",
+        "weight": 0.0107
+      },
+      {
+        "skill": "user story",
+        "weight": 0.0105
+      },
+      {
+        "skill": "professional service",
+        "weight": 0.0102
+      },
+      {
+        "skill": "transformation",
+        "weight": 0.0098
+      },
+      {
+        "skill": "business requirement",
+        "weight": 0.0097
+      }
+    ]
+  },
+  {
+    "topic_id": 5,
+    "top_terms": [
+      {
+        "skill": "django",
+        "weight": 0.0278
+      },
+      {
+        "skill": "graphql",
+        "weight": 0.0262
+      },
+      {
+        "skill": "python",
+        "weight": 0.0209
+      },
+      {
+        "skill": "cloudformation",
+        "weight": 0.0196
+      },
+      {
+        "skill": "kubernetes",
+        "weight": 0.0184
+      },
+      {
+        "skill": "elasticsearch",
+        "weight": 0.018
+      },
+      {
+        "skill": "vue js",
+        "weight": 0.0178
+      },
+      {
+        "skill": "bash",
+        "weight": 0.0177
+      },
+      {
+        "skill": "scale",
+        "weight": 0.0171
+      },
+      {
+        "skill": "ul",
+        "weight": 0.0171
+      },
+      {
+        "skill": "security clearance",
+        "weight": 0.0168
+      },
+      {
+        "skill": "infrastructure",
+        "weight": 0.0135
+      },
+      {
+        "skill": "ansible",
+        "weight": 0.013
+      },
+      {
+        "skill": "sustainability",
+        "weight": 0.0121
+      },
+      {
+        "skill": "m",
+        "weight": 0.0114
+      }
+    ]
+  },
+  {
+    "topic_id": 6,
+    "top_terms": [
+      {
+        "skill": "algorithms",
+        "weight": 0.0405
+      },
+      {
+        "skill": "pandas",
+        "weight": 0.0403
+      },
+      {
+        "skill": "collection",
+        "weight": 0.04
+      },
+      {
+        "skill": "numpy",
+        "weight": 0.0396
+      },
+      {
+        "skill": "python",
+        "weight": 0.0389
+      },
+      {
+        "skill": "scikit learn",
+        "weight": 0.0388
+      },
+      {
+        "skill": "language model",
+        "weight": 0.0386
+      },
+      {
+        "skill": "machine learn",
+        "weight": 0.0385
+      },
+      {
+        "skill": "prediction",
+        "weight": 0.0384
+      },
+      {
+        "skill": "chatbot",
+        "weight": 0.0384
+      },
+      {
+        "skill": "data manipulation",
+        "weight": 0.0384
+      },
+      {
+        "skill": "cloud computing",
+        "weight": 0.0384
+      },
+      {
+        "skill": "workflow",
+        "weight": 0.0383
+      },
+      {
+        "skill": "programming",
+        "weight": 0.0382
+      },
+      {
+        "skill": "artificial intelligence",
+        "weight": 0.038
+      }
+    ]
+  },
+  {
+    "topic_id": 7,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0213
+      },
+      {
+        "skill": "reliability",
+        "weight": 0.0181
+      },
+      {
+        "skill": "management",
+        "weight": 0.0175
+      },
+      {
+        "skill": "operations",
+        "weight": 0.014
+      },
+      {
+        "skill": "planning",
+        "weight": 0.0138
+      },
+      {
+        "skill": "business process",
+        "weight": 0.0124
+      },
+      {
+        "skill": "troubleshooting",
+        "weight": 0.0121
+      },
+      {
+        "skill": "problem solve",
+        "weight": 0.0119
+      },
+      {
+        "skill": "investigating",
+        "weight": 0.0112
+      },
+      {
+        "skill": "reconciliation",
+        "weight": 0.0101
+      },
+      {
+        "skill": "problem solving",
+        "weight": 0.0101
+      },
+      {
+        "skill": "automation",
+        "weight": 0.0085
+      },
+      {
+        "skill": "finance",
+        "weight": 0.0084
+      },
+      {
+        "skill": "management system",
+        "weight": 0.0082
+      },
+      {
+        "skill": "mapping",
+        "weight": 0.0082
+      }
+    ]
+  },
+  {
+    "topic_id": 8,
+    "top_terms": [
+      {
+        "skill": "python",
+        "weight": 0.1315
+      },
+      {
+        "skill": "machine learn",
+        "weight": 0.1204
+      },
+      {
+        "skill": "sql",
+        "weight": 0.078
+      },
+      {
+        "skill": "pytorch",
+        "weight": 0.0533
+      },
+      {
+        "skill": "tensorflow",
+        "weight": 0.0369
+      },
+      {
+        "skill": "gcp",
+        "weight": 0.0357
+      },
+      {
+        "skill": "deep learning",
+        "weight": 0.0336
+      },
+      {
+        "skill": "data science",
+        "weight": 0.0328
+      },
+      {
+        "skill": "scikit learn",
+        "weight": 0.0307
+      },
+      {
+        "skill": "api",
+        "weight": 0.0257
+      },
+      {
+        "skill": "pandas",
+        "weight": 0.024
+      },
+      {
+        "skill": "git",
+        "weight": 0.024
+      },
+      {
+        "skill": "docker",
+        "weight": 0.0235
+      },
+      {
+        "skill": "data engineering",
+        "weight": 0.0225
+      },
+      {
+        "skill": "numpy",
+        "weight": 0.021
+      }
+    ]
+  },
+  {
+    "topic_id": 9,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0455
+      },
+      {
+        "skill": "sql",
+        "weight": 0.03
+      },
+      {
+        "skill": "python",
+        "weight": 0.0276
+      },
+      {
+        "skill": "analytics",
+        "weight": 0.024
+      },
+      {
+        "skill": "data engineer",
+        "weight": 0.0187
+      },
+      {
+        "skill": "transformation",
+        "weight": 0.0159
+      },
+      {
+        "skill": "problem solve",
+        "weight": 0.0154
+      },
+      {
+        "skill": "scale",
+        "weight": 0.0148
+      },
+      {
+        "skill": "data",
+        "weight": 0.0146
+      },
+      {
+        "skill": "data modelling",
+        "weight": 0.0145
+      },
+      {
+        "skill": "decision make",
+        "weight": 0.0142
+      },
+      {
+        "skill": "investing",
+        "weight": 0.0142
+      },
+      {
+        "skill": "data engineering",
+        "weight": 0.0137
+      },
+      {
+        "skill": "collaborative",
+        "weight": 0.0129
+      },
+      {
+        "skill": "data quality",
+        "weight": 0.0128
+      }
+    ]
+  },
+  {
+    "topic_id": 10,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0342
+      },
+      {
+        "skill": "power bi",
+        "weight": 0.0277
+      },
+      {
+        "skill": "analytics",
+        "weight": 0.0244
+      },
+      {
+        "skill": "sql",
+        "weight": 0.0228
+      },
+      {
+        "skill": "data quality",
+        "weight": 0.022
+      },
+      {
+        "skill": "datasets",
+        "weight": 0.022
+      },
+      {
+        "skill": "decision make",
+        "weight": 0.0176
+      },
+      {
+        "skill": "collaborative",
+        "weight": 0.016
+      },
+      {
+        "skill": "problem solve",
+        "weight": 0.0136
+      },
+      {
+        "skill": "decision making",
+        "weight": 0.013
+      },
+      {
+        "skill": "stakeholder management",
+        "weight": 0.0125
+      },
+      {
+        "skill": "finance",
+        "weight": 0.0117
+      },
+      {
+        "skill": "sales",
+        "weight": 0.0117
+      },
+      {
+        "skill": "automation",
+        "weight": 0.0115
+      },
+      {
+        "skill": "business requirement",
+        "weight": 0.0105
+      }
+    ]
+  },
+  {
+    "topic_id": 11,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0384
+      },
+      {
+        "skill": "software engineering",
+        "weight": 0.0212
+      },
+      {
+        "skill": "scale",
+        "weight": 0.0202
+      },
+      {
+        "skill": "leadership",
+        "weight": 0.0173
+      },
+      {
+        "skill": "governance",
+        "weight": 0.0157
+      },
+      {
+        "skill": "experience design",
+        "weight": 0.0151
+      },
+      {
+        "skill": "software development",
+        "weight": 0.0142
+      },
+      {
+        "skill": "data science",
+        "weight": 0.0139
+      },
+      {
+        "skill": "integration",
+        "weight": 0.0127
+      },
+      {
+        "skill": "workflows",
+        "weight": 0.0125
+      },
+      {
+        "skill": "machine learn",
+        "weight": 0.0116
+      },
+      {
+        "skill": "design build",
+        "weight": 0.011
+      },
+      {
+        "skill": "data engineer",
+        "weight": 0.011
+      },
+      {
+        "skill": "collaborative",
+        "weight": 0.0107
+      },
+      {
+        "skill": "analytics",
+        "weight": 0.0106
+      }
+    ]
+  },
+  {
+    "topic_id": 12,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0259
+      },
+      {
+        "skill": "research",
+        "weight": 0.0257
+      },
+      {
+        "skill": "marketing strategy",
+        "weight": 0.0256
+      },
+      {
+        "skill": "social medium",
+        "weight": 0.0256
+      },
+      {
+        "skill": "marketing analytic",
+        "weight": 0.0253
+      },
+      {
+        "skill": "market research",
+        "weight": 0.0239
+      },
+      {
+        "skill": "google analytics",
+        "weight": 0.0239
+      },
+      {
+        "skill": "digital marketing",
+        "weight": 0.0234
+      },
+      {
+        "skill": "planning",
+        "weight": 0.0231
+      },
+      {
+        "skill": "performance measurement",
+        "weight": 0.0228
+      },
+      {
+        "skill": "brand positioning",
+        "weight": 0.0222
+      },
+      {
+        "skill": "creative",
+        "weight": 0.0213
+      },
+      {
+        "skill": "write english",
+        "weight": 0.0205
+      },
+      {
+        "skill": "content creation",
+        "weight": 0.0205
+      },
+      {
+        "skill": "social medium marketing",
+        "weight": 0.0205
+      }
+    ]
+  },
+  {
+    "topic_id": 13,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0484
+      },
+      {
+        "skill": "python",
+        "weight": 0.0327
+      },
+      {
+        "skill": "sql",
+        "weight": 0.0307
+      },
+      {
+        "skill": "data engineering",
+        "weight": 0.023
+      },
+      {
+        "skill": "analytics",
+        "weight": 0.0227
+      },
+      {
+        "skill": "scale",
+        "weight": 0.018
+      },
+      {
+        "skill": "collaborative",
+        "weight": 0.0176
+      },
+      {
+        "skill": "workflows",
+        "weight": 0.0164
+      },
+      {
+        "skill": "snowflake",
+        "weight": 0.0162
+      },
+      {
+        "skill": "investment",
+        "weight": 0.0157
+      },
+      {
+        "skill": "data engineer",
+        "weight": 0.0152
+      },
+      {
+        "skill": "databricks",
+        "weight": 0.0152
+      },
+      {
+        "skill": "data science",
+        "weight": 0.0125
+      },
+      {
+        "skill": "experimentation",
+        "weight": 0.0124
+      },
+      {
+        "skill": "data",
+        "weight": 0.0122
+      }
+    ]
+  },
+  {
+    "topic_id": 14,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0247
+      },
+      {
+        "skill": "python",
+        "weight": 0.0226
+      },
+      {
+        "skill": "e",
+        "weight": 0.0197
+      },
+      {
+        "skill": "computer science",
+        "weight": 0.0195
+      },
+      {
+        "skill": "technology solution",
+        "weight": 0.018
+      },
+      {
+        "skill": "think leadership",
+        "weight": 0.0166
+      },
+      {
+        "skill": "safely",
+        "weight": 0.0166
+      },
+      {
+        "skill": "scale",
+        "weight": 0.0163
+      },
+      {
+        "skill": "curiosity",
+        "weight": 0.016
+      },
+      {
+        "skill": "artificial intelligence",
+        "weight": 0.0158
+      },
+      {
+        "skill": "security clearance",
+        "weight": 0.0156
+      },
+      {
+        "skill": "tooling",
+        "weight": 0.0144
+      },
+      {
+        "skill": "mathematics computer",
+        "weight": 0.0137
+      },
+      {
+        "skill": "workflow",
+        "weight": 0.0127
+      },
+      {
+        "skill": "resilience",
+        "weight": 0.0124
+      }
+    ]
+  },
+  {
+    "topic_id": 15,
+    "top_terms": [
+      {
+        "skill": "research",
+        "weight": 0.054
+      },
+      {
+        "skill": "data science",
+        "weight": 0.0494
+      },
+      {
+        "skill": "python",
+        "weight": 0.0452
+      },
+      {
+        "skill": "aws certify cloud practitioner",
+        "weight": 0.0402
+      },
+      {
+        "skill": "language model",
+        "weight": 0.0392
+      },
+      {
+        "skill": "artificial intelligence",
+        "weight": 0.0353
+      },
+      {
+        "skill": "machine learn",
+        "weight": 0.0344
+      },
+      {
+        "skill": "automation",
+        "weight": 0.0341
+      },
+      {
+        "skill": "deep learning",
+        "weight": 0.0308
+      },
+      {
+        "skill": "natural language processing",
+        "weight": 0.0306
+      },
+      {
+        "skill": "computer vision",
+        "weight": 0.0294
+      },
+      {
+        "skill": "engineer machine",
+        "weight": 0.0292
+      },
+      {
+        "skill": "tensorflow",
+        "weight": 0.029
+      },
+      {
+        "skill": "product manager",
+        "weight": 0.0278
+      },
+      {
+        "skill": "problem solve",
+        "weight": 0.0078
+      }
+    ]
+  },
+  {
+    "topic_id": 16,
+    "top_terms": [
+      {
+        "skill": "ul",
+        "weight": 0.0273
+      },
+      {
+        "skill": "onboarding",
+        "weight": 0.0215
+      },
+      {
+        "skill": "writing",
+        "weight": 0.0212
+      },
+      {
+        "skill": "target",
+        "weight": 0.0206
+      },
+      {
+        "skill": "scale",
+        "weight": 0.0181
+      },
+      {
+        "skill": "research",
+        "weight": 0.0178
+      },
+      {
+        "skill": "detail orient",
+        "weight": 0.0176
+      },
+      {
+        "skill": "erp",
+        "weight": 0.0172
+      },
+      {
+        "skill": "source",
+        "weight": 0.0167
+      },
+      {
+        "skill": "write communication",
+        "weight": 0.0159
+      },
+      {
+        "skill": "nice",
+        "weight": 0.0149
+      },
+      {
+        "skill": "english",
+        "weight": 0.0144
+      },
+      {
+        "skill": "crm",
+        "weight": 0.0138
+      },
+      {
+        "skill": "draft",
+        "weight": 0.0137
+      },
+      {
+        "skill": "mobile phone",
+        "weight": 0.0137
+      }
+    ]
+  }
+]

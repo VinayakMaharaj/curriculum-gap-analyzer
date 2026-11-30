@@ -1,0 +1,402 @@
+[
+  {
+    "skill": "python",
+    "job_count": 970,
+    "job_prevalence": 0.6506,
+    "course_coverage": 0.025,
+    "gap_score": 0.6256,
+    "in_courses": true
+  },
+  {
+    "skill": "ul",
+    "job_count": 679,
+    "job_prevalence": 0.4554,
+    "course_coverage": 0.0,
+    "gap_score": 0.4554,
+    "in_courses": false
+  },
+  {
+    "skill": "sql",
+    "job_count": 648,
+    "job_prevalence": 0.4346,
+    "course_coverage": 0.05,
+    "gap_score": 0.3846,
+    "in_courses": true
+  },
+  {
+    "skill": "machine learn",
+    "job_count": 383,
+    "job_prevalence": 0.2569,
+    "course_coverage": 0.025,
+    "gap_score": 0.2319,
+    "in_courses": true
+  },
+  {
+    "skill": "analytics",
+    "job_count": 324,
+    "job_prevalence": 0.2173,
+    "course_coverage": 0.0,
+    "gap_score": 0.2173,
+    "in_courses": false
+  },
+  {
+    "skill": "backend",
+    "job_count": 219,
+    "job_prevalence": 0.1469,
+    "course_coverage": 0.0,
+    "gap_score": 0.1469,
+    "in_courses": false
+  },
+  {
+    "skill": "tableau",
+    "job_count": 213,
+    "job_prevalence": 0.1429,
+    "course_coverage": 0.0,
+    "gap_score": 0.1429,
+    "in_courses": false
+  },
+  {
+    "skill": "data science",
+    "job_count": 200,
+    "job_prevalence": 0.1341,
+    "course_coverage": 0.0,
+    "gap_score": 0.1341,
+    "in_courses": false
+  },
+  {
+    "skill": "data quality",
+    "job_count": 183,
+    "job_prevalence": 0.1227,
+    "course_coverage": 0.0,
+    "gap_score": 0.1227,
+    "in_courses": false
+  },
+  {
+    "skill": "scale",
+    "job_count": 218,
+    "job_prevalence": 0.1462,
+    "course_coverage": 0.025,
+    "gap_score": 0.1212,
+    "in_courses": true
+  },
+  {
+    "skill": "power bi",
+    "job_count": 179,
+    "job_prevalence": 0.1201,
+    "course_coverage": 0.0,
+    "gap_score": 0.1201,
+    "in_courses": false
+  },
+  {
+    "skill": "data engineering",
+    "job_count": 177,
+    "job_prevalence": 0.1187,
+    "course_coverage": 0.0,
+    "gap_score": 0.1187,
+    "in_courses": false
+  },
+  {
+    "skill": "kubernetes",
+    "job_count": 173,
+    "job_prevalence": 0.116,
+    "course_coverage": 0.0,
+    "gap_score": 0.116,
+    "in_courses": false
+  },
+  {
+    "skill": "artificial intelligence",
+    "job_count": 168,
+    "job_prevalence": 0.1127,
+    "course_coverage": 0.0,
+    "gap_score": 0.1127,
+    "in_courses": false
+  },
+  {
+    "skill": "business analysis",
+    "job_count": 166,
+    "job_prevalence": 0.1113,
+    "course_coverage": 0.0,
+    "gap_score": 0.1113,
+    "in_courses": false
+  },
+  {
+    "skill": "governance",
+    "job_count": 165,
+    "job_prevalence": 0.1107,
+    "course_coverage": 0.0,
+    "gap_score": 0.1107,
+    "in_courses": false
+  },
+  {
+    "skill": "collaborative",
+    "job_count": 165,
+    "job_prevalence": 0.1107,
+    "course_coverage": 0.0,
+    "gap_score": 0.1107,
+    "in_courses": false
+  },
+  {
+    "skill": "gcp",
+    "job_count": 161,
+    "job_prevalence": 0.108,
+    "course_coverage": 0.0,
+    "gap_score": 0.108,
+    "in_courses": false
+  },
+  {
+    "skill": "finance",
+    "job_count": 156,
+    "job_prevalence": 0.1046,
+    "course_coverage": 0.0,
+    "gap_score": 0.1046,
+    "in_courses": false
+  },
+  {
+    "skill": "api",
+    "job_count": 154,
+    "job_prevalence": 0.1033,
+    "course_coverage": 0.0,
+    "gap_score": 0.1033,
+    "in_courses": false
+  },
+  {
+    "skill": "infrastructure",
+    "job_count": 151,
+    "job_prevalence": 0.1013,
+    "course_coverage": 0.0,
+    "gap_score": 0.1013,
+    "in_courses": false
+  },
+  {
+    "skill": "docker",
+    "job_count": 146,
+    "job_prevalence": 0.0979,
+    "course_coverage": 0.0,
+    "gap_score": 0.0979,
+    "in_courses": false
+  },
+  {
+    "skill": "databricks",
+    "job_count": 144,
+    "job_prevalence": 0.0966,
+    "course_coverage": 0.0,
+    "gap_score": 0.0966,
+    "in_courses": false
+  },
+  {
+    "skill": "customer service",
+    "job_count": 144,
+    "job_prevalence": 0.0966,
+    "course_coverage": 0.0,
+    "gap_score": 0.0966,
+    "in_courses": false
+  },
+  {
+    "skill": "leadership",
+    "job_count": 143,
+    "job_prevalence": 0.0959,
+    "course_coverage": 0.0,
+    "gap_score": 0.0959,
+    "in_courses": false
+  },
+  {
+    "skill": "data engineer",
+    "job_count": 143,
+    "job_prevalence": 0.0959,
+    "course_coverage": 0.0,
+    "gap_score": 0.0959,
+    "in_courses": false
+  },
+  {
+    "skill": "automation",
+    "job_count": 141,
+    "job_prevalence": 0.0946,
+    "course_coverage": 0.0,
+    "gap_score": 0.0946,
+    "in_courses": false
+  },
+  {
+    "skill": "datasets",
+    "job_count": 141,
+    "job_prevalence": 0.0946,
+    "course_coverage": 0.0,
+    "gap_score": 0.0946,
+    "in_courses": false
+  },
+  {
+    "skill": "scikit learn",
+    "job_count": 140,
+    "job_prevalence": 0.0939,
+    "course_coverage": 0.0,
+    "gap_score": 0.0939,
+    "in_courses": false
+  },
+  {
+    "skill": "pandas",
+    "job_count": 140,
+    "job_prevalence": 0.0939,
+    "course_coverage": 0.0,
+    "gap_score": 0.0939,
+    "in_courses": false
+  },
+  {
+    "skill": "git",
+    "job_count": 137,
+    "job_prevalence": 0.0919,
+    "course_coverage": 0.0,
+    "gap_score": 0.0919,
+    "in_courses": false
+  },
+  {
+    "skill": "snowflake",
+    "job_count": 132,
+    "job_prevalence": 0.0885,
+    "course_coverage": 0.0,
+    "gap_score": 0.0885,
+    "in_courses": false
+  },
+  {
+    "skill": "decision make",
+    "job_count": 132,
+    "job_prevalence": 0.0885,
+    "course_coverage": 0.0,
+    "gap_score": 0.0885,
+    "in_courses": false
+  },
+  {
+    "skill": "etl",
+    "job_count": 130,
+    "job_prevalence": 0.0872,
+    "course_coverage": 0.0,
+    "gap_score": 0.0872,
+    "in_courses": false
+  },
+  {
+    "skill": "workflow",
+    "job_count": 129,
+    "job_prevalence": 0.0865,
+    "course_coverage": 0.0,
+    "gap_score": 0.0865,
+    "in_courses": false
+  },
+  {
+    "skill": "numpy",
+    "job_count": 128,
+    "job_prevalence": 0.0858,
+    "course_coverage": 0.0,
+    "gap_score": 0.0858,
+    "in_courses": false
+  },
+  {
+    "skill": "typescript",
+    "job_count": 128,
+    "job_prevalence": 0.0858,
+    "course_coverage": 0.0,
+    "gap_score": 0.0858,
+    "in_courses": false
+  },
+  {
+    "skill": "aws certify cloud practitioner",
+    "job_count": 125,
+    "job_prevalence": 0.0838,
+    "course_coverage": 0.0,
+    "gap_score": 0.0838,
+    "in_courses": false
+  },
+  {
+    "skill": "devops",
+    "job_count": 121,
+    "job_prevalence": 0.0812,
+    "course_coverage": 0.0,
+    "gap_score": 0.0812,
+    "in_courses": false
+  },
+  {
+    "skill": "workflows",
+    "job_count": 120,
+    "job_prevalence": 0.0805,
+    "course_coverage": 0.0,
+    "gap_score": 0.0805,
+    "in_courses": false
+  },
+  {
+    "skill": "data mining",
+    "job_count": 116,
+    "job_prevalence": 0.0778,
+    "course_coverage": 0.0,
+    "gap_score": 0.0778,
+    "in_courses": false
+  },
+  {
+    "skill": "business intelligence",
+    "job_count": 115,
+    "job_prevalence": 0.0771,
+    "course_coverage": 0.0,
+    "gap_score": 0.0771,
+    "in_courses": false
+  },
+  {
+    "skill": "cloud computing",
+    "job_count": 114,
+    "job_prevalence": 0.0765,
+    "course_coverage": 0.0,
+    "gap_score": 0.0765,
+    "in_courses": false
+  },
+  {
+    "skill": "terraform",
+    "job_count": 113,
+    "job_prevalence": 0.0758,
+    "course_coverage": 0.0,
+    "gap_score": 0.0758,
+    "in_courses": false
+  },
+  {
+    "skill": "stakeholder management",
+    "job_count": 112,
+    "job_prevalence": 0.0751,
+    "course_coverage": 0.0,
+    "gap_score": 0.0751,
+    "in_courses": false
+  },
+  {
+    "skill": "transformation",
+    "job_count": 111,
+    "job_prevalence": 0.0744,
+    "course_coverage": 0.0,
+    "gap_score": 0.0744,
+    "in_courses": false
+  },
+  {
+    "skill": "data modelling",
+    "job_count": 105,
+    "job_prevalence": 0.0704,
+    "course_coverage": 0.0,
+    "gap_score": 0.0704,
+    "in_courses": false
+  },
+  {
+    "skill": "java",
+    "job_count": 104,
+    "job_prevalence": 0.0698,
+    "course_coverage": 0.0,
+    "gap_score": 0.0698,
+    "in_courses": false
+  },
+  {
+    "skill": "collection",
+    "job_count": 104,
+    "job_prevalence": 0.0698,
+    "course_coverage": 0.0,
+    "gap_score": 0.0698,
+    "in_courses": false
+  },
+  {
+    "skill": "data manipulation",
+    "job_count": 100,
+    "job_prevalence": 0.0671,
+    "course_coverage": 0.0,
+    "gap_score": 0.0671,
+    "in_courses": false
+  }
+]
