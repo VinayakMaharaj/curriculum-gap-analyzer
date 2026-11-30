@@ -64,7 +64,7 @@ def load_dataset() -> Dataset:
 
     rows = []
     for entry in raw:
-        desc   = entry.get("description") or entry.get("text") or ""
+        desc   = entry.get("description") or entry.get("text") or entry.get("text_preview") or ""
         skills = entry.get("gold_skills") or entry.get("skills") or []
         if desc and skills:
             rows.append({"text": make_prompt(desc, skills)})
