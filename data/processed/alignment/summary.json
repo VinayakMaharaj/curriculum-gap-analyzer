@@ -3,43 +3,265 @@
   "n_courses": 44,
   "n_target_jobs": 467,
   "n_unrelated_jobs": 497,
+  "primary_variant": "cov",
+  "variants": {
+    "f": {
+      "upper": 0.5557783991571213,
+      "lower": 0.2005060696192435,
+      "middle": 0.20125695304124164,
+      "mean_auc": 0.4841661414858628,
+      "median_auc": 0.4876001189147734,
+      "courses_auc_above_0.6": 7,
+      "index_mean": 0.07391509379544152
+    },
+    "cov": {
+      "upper": 0.5555849590084769,
+      "lower": 0.23400744027413697,
+      "middle": 0.29335125500900705,
+      "mean_auc": 0.8181877913382571,
+      "median_auc": 0.8495232637796802,
+      "courses_auc_above_0.6": 44,
+      "index_mean": 0.20088656688819673
+    },
+    "topk": {
+      "upper": 0.7696345777899929,
+      "lower": 0.31322411098777264,
+      "middle": 0.32223656014875607,
+      "mean_auc": 0.5165435870038216,
+      "median_auc": 0.5158919254283731,
+      "courses_auc_above_0.6": 12,
+      "index_mean": 0.07188945535373763
+    }
+  },
   "upper_bound_split_half": {
-    "mean": 0.5557783991571213,
+    "mean": 0.5555849590084769,
     "ci95_over_courses": [
-      0.5400023060112239,
-      0.570595431714283
+      0.5402460846372625,
+      0.5703048030083829
     ]
   },
   "upper_bound_outcomes_vs_content_mean": 0.5200550591160602,
   "upper_bound_identity": 1.0,
   "lower_bound": {
-    "mean": 0.2005060696192435,
+    "mean": 0.23400744027413697,
     "ci95_over_pairs": [
-      0.19739406227765638,
-      0.2052610680312995
+      0.23125272872586483,
+      0.23740117363895644
     ]
   },
   "middle": {
-    "mean": 0.20125695304124164,
+    "mean": 0.29335125500900705,
     "ci95_over_pairs": [
-      0.1971487336232718,
-      0.20492612304999214
+      0.2900560564448484,
+      0.2972192209930644
     ]
   },
   "calibrated_index_mid": {
-    "mean": 0.07391509379544152,
-    "median": 0.0005682751183169965,
-    "p90": 0.2352897365422719
+    "mean": 0.20088656688819673,
+    "median": 0.18701456149238344,
+    "p90": 0.4324010928161769
   },
-  "mean_best_course_index_per_job": 0.300066481472514,
-  "mean_auc_target_vs_unrelated": 0.4841661414858628,
+  "mean_best_course_index_per_job": 0.5434146626134738,
+  "mean_auc_target_vs_unrelated": 0.8181877913382571,
   "impact": {
     "curriculum_coverage_target_mean": 0.44645129635989805,
     "curriculum_coverage_unrelated_mean": 0.38080620295540935,
+    "curriculum_coverage_auc_target_vs_unrelated": 0.891059418610162,
     "coverage_unrelated_p95": 0.43250235239664714,
     "share_target_jobs_not_above_unrelated_p95": 0.3683083511777302,
-    "uncovered_chunk_threshold": 0.5280092358589172,
-    "mean_share_of_requirement_text_uncovered": 0.8949360701280331,
-    "top_uncovered_terms": []
+    "uncovered_percentile_used": 75,
+    "uncovered_chunk_threshold": 0.440078541636467,
+    "mean_share_of_requirement_text_uncovered": 0.4544709098558925,
+    "uncovered_share_by_percentile": {
+      "50": {
+        "threshold": 0.3839057981967926,
+        "mean_share_uncovered": 0.15709160837506178
+      },
+      "75": {
+        "threshold": 0.440078541636467,
+        "mean_share_uncovered": 0.4544709098558925
+      },
+      "95": {
+        "threshold": 0.5280092358589172,
+        "mean_share_uncovered": 0.8949360701280331
+      }
+    },
+    "top_uncovered_terms": [
+      {
+        "term": "uk",
+        "share_jobs_with_uncovered_mention": 0.33832976445396146,
+        "p_term_in_uncovered_chunks": 0.14708368554522394,
+        "p_term_in_all_chunks": 0.06774668630338716,
+        "lift": 2.1710830654574327
+      },
+      {
+        "term": "required",
+        "share_jobs_with_uncovered_mention": 0.2890792291220557,
+        "p_term_in_uncovered_chunks": 0.11665257819103994,
+        "p_term_in_all_chunks": 0.07290132547864488,
+        "lift": 1.6001434243478574
+      },
+      {
+        "term": "people",
+        "share_jobs_with_uncovered_mention": 0.2291220556745182,
+        "p_term_in_uncovered_chunks": 0.09805579036348283,
+        "p_term_in_all_chunks": 0.04933726067746676,
+        "lift": 1.9874591136513506
+      },
+      {
+        "term": "recruitment",
+        "share_jobs_with_uncovered_mention": 0.20985010706638116,
+        "p_term_in_uncovered_chunks": 0.08706677937447181,
+        "p_term_in_all_chunks": 0.04050073637702496,
+        "lift": 2.1497578812938496
+      },
+      {
+        "term": "job",
+        "share_jobs_with_uncovered_mention": 0.2762312633832976,
+        "p_term_in_uncovered_chunks": 0.13863060016906176,
+        "p_term_in_all_chunks": 0.09572901325478618,
+        "lift": 1.4481565620229984
+      },
+      {
+        "term": "roles",
+        "share_jobs_with_uncovered_mention": 0.16274089935760172,
+        "p_term_in_uncovered_chunks": 0.06424344885883354,
+        "p_term_in_all_chunks": 0.028350515463917494,
+        "lift": 2.266041570727574
+      },
+      {
+        "term": "experience required",
+        "share_jobs_with_uncovered_mention": 0.14989293361884368,
+        "p_term_in_uncovered_chunks": 0.059171597633136154,
+        "p_term_in_all_chunks": 0.026877761413843862,
+        "lift": 2.2015075779767583
+      },
+      {
+        "term": "fees",
+        "share_jobs_with_uncovered_mention": 0.16059957173447537,
+        "p_term_in_uncovered_chunks": 0.06339814032121731,
+        "p_term_in_all_chunks": 0.034241531664212024,
+        "lift": 1.8514983234812583
+      },
+      {
+        "term": "course fees",
+        "share_jobs_with_uncovered_mention": 0.15845824411134904,
+        "p_term_in_uncovered_chunks": 0.06255283178360108,
+        "p_term_in_all_chunks": 0.033873343151693616,
+        "lift": 1.8466683272685827
+      },
+      {
+        "term": "course",
+        "share_jobs_with_uncovered_mention": 0.15845824411134904,
+        "p_term_in_uncovered_chunks": 0.06255283178360108,
+        "p_term_in_all_chunks": 0.034241531664212024,
+        "lift": 1.8268116791681748
+      },
+      {
+        "term": "support",
+        "share_jobs_with_uncovered_mention": 0.22483940042826553,
+        "p_term_in_uncovered_chunks": 0.10735418427726139,
+        "p_term_in_all_chunks": 0.08357879234167871,
+        "lift": 1.284466788583396
+      },
+      {
+        "term": "proud",
+        "share_jobs_with_uncovered_mention": 0.11134903640256959,
+        "p_term_in_uncovered_chunks": 0.04395604395604397,
+        "p_term_in_all_chunks": 0.0195139911634757,
+        "lift": 2.252539797485233
+      },
+      {
+        "term": "candidates",
+        "share_jobs_with_uncovered_mention": 0.13062098501070663,
+        "p_term_in_uncovered_chunks": 0.055790363482671225,
+        "p_term_in_all_chunks": 0.02945508100147272,
+        "lift": 1.8940827759325802
+      },
+      {
+        "term": "touch",
+        "share_jobs_with_uncovered_mention": 0.10706638115631692,
+        "p_term_in_uncovered_chunks": 0.04226542688081151,
+        "p_term_in_all_chunks": 0.018777614138438883,
+        "lift": 2.2508410449999956
+      },
+      {
+        "term": "guide",
+        "share_jobs_with_uncovered_mention": 0.10492505353319058,
+        "p_term_in_uncovered_chunks": 0.04142011834319528,
+        "p_term_in_all_chunks": 0.018041237113402067,
+        "lift": 2.295857860909559
+      },
+      {
+        "term": "offer",
+        "share_jobs_with_uncovered_mention": 0.12419700214132762,
+        "p_term_in_uncovered_chunks": 0.0498732037193576,
+        "p_term_in_all_chunks": 0.025773195876288638,
+        "lift": 1.9350802292299636
+      },
+      {
+        "term": "years",
+        "share_jobs_with_uncovered_mention": 0.12633832976445397,
+        "p_term_in_uncovered_chunks": 0.05325443786982253,
+        "p_term_in_all_chunks": 0.028718703976435903,
+        "lift": 1.8543467720260554
+      },
+      {
+        "term": "apply",
+        "share_jobs_with_uncovered_mention": 0.14989293361884368,
+        "p_term_in_uncovered_chunks": 0.06255283178360108,
+        "p_term_in_all_chunks": 0.04050073637702496,
+        "lift": 1.5444862448130563
+      },
+      {
+        "term": "year",
+        "share_jobs_with_uncovered_mention": 0.10278372591006424,
+        "p_term_in_uncovered_chunks": 0.040574809805579044,
+        "p_term_in_all_chunks": 0.018041237113402067,
+        "lift": 2.24900361885018
+      },
+      {
+        "term": "careers",
+        "share_jobs_with_uncovered_mention": 0.10278372591006424,
+        "p_term_in_uncovered_chunks": 0.040574809805579044,
+        "p_term_in_all_chunks": 0.018041237113402067,
+        "lift": 2.24900361885018
+      },
+      {
+        "term": "home",
+        "share_jobs_with_uncovered_mention": 0.10492505353319058,
+        "p_term_in_uncovered_chunks": 0.04142011834319528,
+        "p_term_in_all_chunks": 0.0195139911634757,
+        "lift": 2.122585578399546
+      },
+      {
+        "term": "friendly",
+        "share_jobs_with_uncovered_mention": 0.09421841541755889,
+        "p_term_in_uncovered_chunks": 0.037193575655114115,
+        "p_term_in_all_chunks": 0.016568483063328435,
+        "lift": 2.244838786273505
+      },
+      {
+        "term": "role close",
+        "share_jobs_with_uncovered_mention": 0.09207708779443255,
+        "p_term_in_uncovered_chunks": 0.03634826711749788,
+        "p_term_in_all_chunks": 0.01583210603829162,
+        "lift": 2.29585784315289
+      },
+      {
+        "term": "close",
+        "share_jobs_with_uncovered_mention": 0.09850107066381156,
+        "p_term_in_uncovered_chunks": 0.03888419273034658,
+        "p_term_in_all_chunks": 0.018409425625920475,
+        "lift": 2.1121892343783064
+      },
+      {
+        "term": "work employers",
+        "share_jobs_with_uncovered_mention": 0.08993576017130621,
+        "p_term_in_uncovered_chunks": 0.03550295857988165,
+        "p_term_in_all_chunks": 0.015463917525773209,
+        "lift": 2.2958578397002047
+      }
+    ]
   }
 }

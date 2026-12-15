@@ -2,661 +2,881 @@
   {
     "course": "COMP 1600",
     "n_chunks": 93,
-    "upper_split_half": 0.5642278907471616,
+    "upper_split_half": 0.5655888319015503,
     "upper_outcomes_vs_content": 0.545440358250016,
-    "lower_mean": 0.19033951154505457,
-    "mid_mean": 0.18084741433703722,
-    "index_mid_mean": 0.032526809707897765,
-    "auc_target_vs_unrelated": 0.4316821701084451,
+    "lower_mean": 0.2311639318512196,
+    "mid_mean": 0.27322229140989596,
+    "index_mid_mean": 0.13531544800916978,
+    "auc_target_vs_unrelated": 0.7599343383642325,
+    "auc_by_variant": {
+      "f": 0.4316821701084451,
+      "cov": 0.7599343383642325,
+      "topk": 0.46311272344990717
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "Lead Data Engineer",
+      "AI Engineer",
+      "Senior Data Engineer"
     ]
   },
   {
     "course": "COMP 1601",
     "n_chunks": 28,
-    "upper_split_half": 0.585592056113851,
+    "upper_split_half": 0.5836959481239319,
     "upper_outcomes_vs_content": 0.6172896732393272,
-    "lower_mean": 0.1531243619407308,
-    "mid_mean": 0.16945915083716753,
-    "index_mid_mean": 0.026955215046416185,
-    "auc_target_vs_unrelated": 0.575327769615552,
+    "lower_mean": 0.16645842416347764,
+    "mid_mean": 0.23495381784239894,
+    "index_mid_mean": 0.06255279999240361,
+    "auc_target_vs_unrelated": 0.8686810369712924,
+    "auc_by_variant": {
+      "f": 0.575327769615552,
+      "cov": 0.8686810369712924,
+      "topk": 0.6145179427744195
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "AI Solutions Engineer \u2013 Retail Technology",
+      "AI Engineer",
+      "AI Software Engineer  X 2"
     ]
   },
   {
     "course": "COMP 1602",
     "n_chunks": 57,
-    "upper_split_half": 0.5720666772755157,
+    "upper_split_half": 0.5736693739891052,
     "upper_outcomes_vs_content": 0.49136526259531654,
-    "lower_mean": 0.14513660572034617,
-    "mid_mean": 0.13717374318023653,
-    "index_mid_mean": 0.0019444606971140426,
-    "auc_target_vs_unrelated": 0.42941158729680007,
+    "lower_mean": 0.18522594655382635,
+    "mid_mean": 0.2686869139427383,
+    "index_mid_mean": 0.1458521731620309,
+    "auc_target_vs_unrelated": 0.876233848487068,
+    "auc_by_variant": {
+      "f": 0.42941158729680007,
+      "cov": 0.876233848487068,
+      "topk": 0.6423465848624941
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "Databricks Data Engineer",
+      "Lead Data Engineer",
+      "Data Engineer"
     ]
   },
   {
     "course": "COMP 1603",
     "n_chunks": 37,
-    "upper_split_half": 0.5762277153785967,
+    "upper_split_half": 0.5761938095092773,
     "upper_outcomes_vs_content": 0.5003053673725502,
-    "lower_mean": 0.15709821110045807,
-    "mid_mean": 0.14623299122139152,
-    "index_mid_mean": 0.00603053238167417,
-    "auc_target_vs_unrelated": 0.41596043067828814,
+    "lower_mean": 0.17556142702018168,
+    "mid_mean": 0.24275730000162404,
+    "index_mid_mean": 0.08798028146726447,
+    "auc_target_vs_unrelated": 0.8396503216299941,
+    "auc_by_variant": {
+      "f": 0.41596043067828814,
+      "cov": 0.8396503216299941,
+      "topk": 0.6087057677973623
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "Databricks Data Engineer",
+      "Data Scientist",
+      "Lead Data Engineer"
     ]
   },
   {
     "course": "COMP 1604",
     "n_chunks": 60,
-    "upper_split_half": 0.5635452927070366,
+    "upper_split_half": 0.5638104677200317,
     "upper_outcomes_vs_content": 0.5752778184272004,
-    "lower_mean": 0.1656237092139851,
-    "mid_mean": 0.1361671862404457,
-    "index_mid_mean": 0.0033669195825659754,
-    "auc_target_vs_unrelated": 0.3092731980749594,
+    "lower_mean": 0.21122958526534183,
+    "mid_mean": 0.24694438637602562,
+    "index_mid_mean": 0.08693199608609664,
+    "auc_target_vs_unrelated": 0.7018513651502161,
+    "auc_by_variant": {
+      "f": 0.3092731980749594,
+      "cov": 0.7018513651502161,
+      "topk": 0.4126558063584936
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "Senior HR Systems Analyst",
+      "Data Analyst Trainee",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "COMP 2601",
     "n_chunks": 53,
-    "upper_split_half": 0.5510431470568822,
+    "upper_split_half": 0.5525468587875366,
     "upper_outcomes_vs_content": 0.5716459270997112,
-    "lower_mean": 0.1953505834719355,
-    "mid_mean": 0.19490283331906294,
-    "index_mid_mean": 0.04851752984903057,
-    "auc_target_vs_unrelated": 0.4976367843032499,
+    "lower_mean": 0.23075660018765765,
+    "mid_mean": 0.2918125228085158,
+    "index_mid_mean": 0.1915536357065623,
+    "auc_target_vs_unrelated": 0.8322267653027372,
+    "auc_by_variant": {
+      "f": 0.4976367843032499,
+      "cov": 0.8322267653027372,
+      "topk": 0.5381539773975761
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "Data Analyst Trainee",
+      "Lead Data Engineer",
+      "Software Developer (DevOps)"
     ]
   },
   {
     "course": "COMP 2602",
     "n_chunks": 50,
-    "upper_split_half": 0.5305640876084535,
+    "upper_split_half": 0.5285143256187439,
     "upper_outcomes_vs_content": 0.49480819911300333,
-    "lower_mean": 0.19039687119973847,
-    "mid_mean": 0.18503852939182938,
-    "index_mid_mean": 0.03581798071810245,
-    "auc_target_vs_unrelated": 0.4486576848672334,
+    "lower_mean": 0.2257842635264514,
+    "mid_mean": 0.2869106149803358,
+    "index_mid_mean": 0.17210073713472115,
+    "auc_target_vs_unrelated": 0.8622613626081974,
+    "auc_by_variant": {
+      "f": 0.4486576848672334,
+      "cov": 0.8622613626081974,
+      "topk": 0.5439403013369295
+    },
     "top_jobs": [
-      "Technical Support Analyst - Remote",
+      "Data Analyst Trainee",
       "Mobile Telecom Network Engineer",
-      "Technical Support Engineer (In Office) Kingston"
+      "Data Engineer"
     ]
   },
   {
     "course": "COMP 2603",
     "n_chunks": 73,
-    "upper_split_half": 0.5558488962125542,
+    "upper_split_half": 0.5544816255569458,
     "upper_outcomes_vs_content": 0.5036535140881345,
-    "lower_mean": 0.1994691948904545,
-    "mid_mean": 0.18140746436757882,
-    "index_mid_mean": 0.03096722843671694,
-    "auc_target_vs_unrelated": 0.380087807358067,
+    "lower_mean": 0.23765130752470173,
+    "mid_mean": 0.2753517801724953,
+    "index_mid_mean": 0.1403371610236263,
+    "auc_target_vs_unrelated": 0.7453845126433117,
+    "auc_by_variant": {
+      "f": 0.380087807358067,
+      "cov": 0.7453845126433117,
+      "topk": 0.4545517214636858
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "AI Solutions Engineer \u2013 Retail Technology",
+      "AI Software Engineer  X 2",
+      "Databricks Data Engineer"
     ]
   },
   {
     "course": "COMP 2604",
     "n_chunks": 87,
-    "upper_split_half": 0.5703698578867287,
+    "upper_split_half": 0.5669628381729126,
     "upper_outcomes_vs_content": 0.5018196177649495,
-    "lower_mean": 0.20739162188110352,
-    "mid_mean": 0.17519250033981176,
-    "index_mid_mean": 0.03444277160966994,
-    "auc_target_vs_unrelated": 0.3353568951180315,
+    "lower_mean": 0.25110079194643575,
+    "mid_mean": 0.28329325023265756,
+    "index_mid_mean": 0.16269665221725296,
+    "auc_target_vs_unrelated": 0.7162288506197786,
+    "auc_by_variant": {
+      "f": 0.3353568951180315,
+      "cov": 0.7162288506197786,
+      "topk": 0.37820499011197806
+    },
     "top_jobs": [
-      "Technical Support Engineer (In Office) Kingston",
-      "Technical Support Analyst - Remote",
-      "Senior Embedded Software Engineer"
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "COMP 2605",
     "n_chunks": 30,
-    "upper_split_half": 0.5537819250314248,
+    "upper_split_half": 0.562900722026825,
     "upper_outcomes_vs_content": 0.5392138100914593,
-    "lower_mean": 0.19415261484629126,
-    "mid_mean": 0.2201131360432707,
-    "index_mid_mean": 0.09413266676131712,
-    "auc_target_vs_unrelated": 0.6112262439734768,
+    "lower_mean": 0.20785341576413985,
+    "mid_mean": 0.2894476253536317,
+    "index_mid_mean": 0.18709138897387168,
+    "auc_target_vs_unrelated": 0.8930801080573376,
+    "auc_by_variant": {
+      "f": 0.6112262439734768,
+      "cov": 0.8930801080573376,
+      "topk": 0.6302224481794406
+    },
     "top_jobs": [
-      "Data Analyst",
       "Senior Data Engineer",
+      "Data Platform Manager",
       "Contract Data Scientist"
     ]
   },
   {
     "course": "COMP 2606",
     "n_chunks": 55,
-    "upper_split_half": 0.5907145544470892,
+    "upper_split_half": 0.5876581072807312,
     "upper_outcomes_vs_content": 0.48301988880199853,
-    "lower_mean": 0.22876016491391934,
-    "mid_mean": 0.23355614278103035,
-    "index_mid_mean": 0.11983332047364662,
-    "auc_target_vs_unrelated": 0.49078625931175923,
+    "lower_mean": 0.259307484709675,
+    "mid_mean": 0.3040735209583642,
+    "index_mid_mean": 0.22223593854813345,
+    "auc_target_vs_unrelated": 0.7690123611045286,
+    "auc_by_variant": {
+      "f": 0.49078625931175923,
+      "cov": 0.7690123611045286,
+      "topk": 0.4160422922976833
+    },
     "top_jobs": [
-      "Snr. Civil Engineer",
       "Retail and Commercial & Industrial Engineer",
-      "Senior Embedded Software Engineer"
+      "Snr. Civil Engineer",
+      "Software Engineer"
     ]
   },
   {
     "course": "COMP 2611",
     "n_chunks": 36,
-    "upper_split_half": 0.5919697369844167,
+    "upper_split_half": 0.5885325074195862,
     "upper_outcomes_vs_content": 0.6237967847592935,
-    "lower_mean": 0.1496331635929683,
-    "mid_mean": 0.1553922850565198,
-    "index_mid_mean": 0.008350513990621335,
-    "auc_target_vs_unrelated": 0.5182271358342776,
+    "lower_mean": 0.1698799569729865,
+    "mid_mean": 0.23855888596938196,
+    "index_mid_mean": 0.07947384930366894,
+    "auc_target_vs_unrelated": 0.8480863769339808,
+    "auc_by_variant": {
+      "f": 0.5182271358342776,
+      "cov": 0.8480863769339808,
+      "topk": 0.6327472328618391
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Senior Data Engineer"
+      "Lead Data Engineer",
+      "AI Engineer",
+      "Data Scientist"
     ]
   },
   {
     "course": "COMP 3601",
     "n_chunks": 39,
-    "upper_split_half": 0.5420326177675266,
+    "upper_split_half": 0.5394326448440552,
     "upper_outcomes_vs_content": 0.5288869540738198,
-    "lower_mean": 0.1468588193913763,
-    "mid_mean": 0.15038347823588644,
-    "index_mid_mean": 0.00763336496322192,
-    "auc_target_vs_unrelated": 0.5187010715255128,
+    "lower_mean": 0.17348235080238064,
+    "mid_mean": 0.22536351398992702,
+    "index_mid_mean": 0.04964615183078363,
+    "auc_target_vs_unrelated": 0.8248549110508878,
+    "auc_by_variant": {
+      "f": 0.5187010715255128,
+      "cov": 0.8248549110508878,
+      "topk": 0.5733932502940555
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Senior Embedded Software Engineer"
+      "AI Solutions Engineer \u2013 Retail Technology",
+      "AI Engineer",
+      "Contract MLOps Engineer - Outside IR35"
     ]
   },
   {
     "course": "COMP 3602",
     "n_chunks": 18,
-    "upper_split_half": 0.5458079764046952,
+    "upper_split_half": 0.5427329540252686,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.14960144308166984,
-    "mid_mean": 0.17678772325105613,
-    "index_mid_mean": 0.029689554604611666,
-    "auc_target_vs_unrelated": 0.6345481884885329,
+    "lower_mean": 0.1533004385357178,
+    "mid_mean": 0.23375232308021754,
+    "index_mid_mean": 0.07182933239656679,
+    "auc_target_vs_unrelated": 0.8824208635108294,
+    "auc_by_variant": {
+      "f": 0.6345481884885329,
+      "cov": 0.8824208635108294,
+      "topk": 0.6666896453668477
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Senior Embedded Software Engineer"
+      "Graduate Software Engineer, Open Source and Linux",
+      "AI Engineer (Remote)",
+      "Data Scientist"
     ]
   },
   {
     "course": "COMP 3603",
     "n_chunks": 69,
-    "upper_split_half": 0.57738067982625,
+    "upper_split_half": 0.5765453577041626,
     "upper_outcomes_vs_content": 0.502326750295513,
-    "lower_mean": 0.2603744701077755,
-    "mid_mean": 0.24200324157489464,
-    "index_mid_mean": 0.13855786578346907,
-    "auc_target_vs_unrelated": 0.37709770399700127,
+    "lower_mean": 0.28368097739823844,
+    "mid_mean": 0.32233127311883003,
+    "index_mid_mean": 0.27648812399201905,
+    "auc_target_vs_unrelated": 0.7621919956570257,
+    "auc_by_variant": {
+      "f": 0.37709770399700127,
+      "cov": 0.7621919956570257,
+      "topk": 0.3819318480476004
+    },
     "top_jobs": [
-      "Technical Support Analyst - Remote",
-      "Digital Manual Business Analyst",
-      "Product Data Scientist (Contract)"
+      "AI Software Engineer  X 2",
+      "Software Developer (DevOps)",
+      "AI Engineer"
     ]
   },
   {
     "course": "COMP 3605",
     "n_chunks": 44,
-    "upper_split_half": 0.6237412058982852,
+    "upper_split_half": 0.6207796335220337,
     "upper_outcomes_vs_content": 0.6165244464968631,
-    "lower_mean": 0.1721711539084128,
-    "mid_mean": 0.20606746764117043,
-    "index_mid_mean": 0.0757015395894625,
-    "auc_target_vs_unrelated": 0.6849749460359588,
+    "lower_mean": 0.19794930306319963,
+    "mid_mean": 0.3076753093583438,
+    "index_mid_mean": 0.24274542791672954,
+    "auc_target_vs_unrelated": 0.9169406158578882,
+    "auc_by_variant": {
+      "f": 0.6849749460359588,
+      "cov": 0.9169406158578882,
+      "topk": 0.7638292280449291
+    },
     "top_jobs": [
-      "Data Scientist",
-      "Facey RX - Sales Representative - Kingston& St. Andrew, St. Catherine, St. Ann, St. James",
-      "Data Scientist - Claims"
+      "Trainee Business Analysis Manager | No experience needed (Ref: 8101)",
+      "Data Quality Analyst",
+      "Data Scientist"
     ]
   },
   {
     "course": "COMP 3606",
     "n_chunks": 66,
-    "upper_split_half": 0.5568099911917972,
+    "upper_split_half": 0.5574268102645874,
     "upper_outcomes_vs_content": 0.4548943647878376,
-    "lower_mean": 0.1988289666360978,
-    "mid_mean": 0.17319354706814827,
-    "index_mid_mean": 0.026458978267479834,
-    "auc_target_vs_unrelated": 0.34541725729106976,
+    "lower_mean": 0.24761054347824932,
+    "mid_mean": 0.28295900998825835,
+    "index_mid_mean": 0.162008539947411,
+    "auc_target_vs_unrelated": 0.759094179638861,
+    "auc_by_variant": {
+      "f": 0.34541725729106976,
+      "cov": 0.759094179638861,
+      "topk": 0.42730041921766143
+    },
     "top_jobs": [
+      "Data Analyst Trainee",
       "Mobile Telecom Network Engineer",
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston"
+      "CDI Data Engineer"
     ]
   },
   {
     "course": "COMP 3607",
     "n_chunks": 67,
-    "upper_split_half": 0.6097949131715584,
+    "upper_split_half": 0.611907422542572,
     "upper_outcomes_vs_content": 0.5670637090414216,
-    "lower_mean": 0.20358432344568822,
-    "mid_mean": 0.2046646664390818,
-    "index_mid_mean": 0.06531011867104396,
-    "auc_target_vs_unrelated": 0.4872662096777668,
+    "lower_mean": 0.23029490283327803,
+    "mid_mean": 0.2855496998831905,
+    "index_mid_mean": 0.16946272280666766,
+    "auc_target_vs_unrelated": 0.8196545439661523,
+    "auc_by_variant": {
+      "f": 0.4872662096777668,
+      "cov": 0.8196545439661523,
+      "topk": 0.5039142779589744
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "AI Solutions Engineer \u2013 Retail Technology",
+      "Software Developer (DevOps)",
+      "AI Software Engineer  X 2"
     ]
   },
   {
     "course": "COMP 3608",
     "n_chunks": 78,
-    "upper_split_half": 0.5697077038886426,
+    "upper_split_half": 0.570408046245575,
     "upper_outcomes_vs_content": 0.5472690836830131,
-    "lower_mean": 0.17363945016431487,
-    "mid_mean": 0.19098882542396925,
-    "index_mid_mean": 0.0586370181948775,
-    "auc_target_vs_unrelated": 0.5766332470195907,
+    "lower_mean": 0.20482639934270494,
+    "mid_mean": 0.28304869222925516,
+    "index_mid_mean": 0.17918153037634593,
+    "auc_target_vs_unrelated": 0.8509601506253797,
+    "auc_by_variant": {
+      "f": 0.5766332470195907,
+      "cov": 0.8509601506253797,
+      "topk": 0.6326007436481846
+    },
     "top_jobs": [
+      "Trainee AI and Automation Practitioner | No experience needed (Ref: 9301)",
       "Senior Machine Learning Engineer",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist"
+      "AI Software Engineer  X 2"
     ]
   },
   {
     "course": "COMP 3609",
     "n_chunks": 69,
-    "upper_split_half": 0.5118752348579777,
+    "upper_split_half": 0.5087607502937317,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.20167375224328754,
-    "mid_mean": 0.19235949075032696,
-    "index_mid_mean": 0.04532221715171576,
-    "auc_target_vs_unrelated": 0.4290755238066515,
+    "lower_mean": 0.2561303220205433,
+    "mid_mean": 0.29451546780782767,
+    "index_mid_mean": 0.19225974740297821,
+    "auc_target_vs_unrelated": 0.7307140487464401,
+    "auc_by_variant": {
+      "f": 0.4290755238066515,
+      "cov": 0.7307140487464401,
+      "topk": 0.4227463280755195
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Senior Embedded Software Engineer"
+      "Software Developer (DevOps)",
+      "Software Engineer, AI Integrations",
+      "Data Platform Manager"
     ]
   },
   {
     "course": "COMP 3610",
     "n_chunks": 88,
-    "upper_split_half": 0.6002316098894771,
+    "upper_split_half": 0.5998508930206299,
     "upper_outcomes_vs_content": 0.5235329894932348,
-    "lower_mean": 0.20365372704430942,
-    "mid_mean": 0.22817892035276918,
-    "index_mid_mean": 0.11160453378058154,
-    "auc_target_vs_unrelated": 0.5987229587374353,
+    "lower_mean": 0.2537742921094168,
+    "mid_mean": 0.3441170826078101,
+    "index_mid_mean": 0.3443210808034931,
+    "auc_target_vs_unrelated": 0.9018694608766087,
+    "auc_by_variant": {
+      "f": 0.5987229587374353,
+      "cov": 0.9018694608766087,
+      "topk": 0.6360303146502139
+    },
     "top_jobs": [
-      "Data Engineer",
-      "Principal Data Engineer",
-      "Product Data Scientist (Contract)"
+      "Data Quality Analyst",
+      "Data Scientist",
+      "Data Scientist"
     ]
   },
   {
     "course": "COMP 3611",
     "n_chunks": 85,
-    "upper_split_half": 0.6055129597692418,
+    "upper_split_half": 0.602204442024231,
     "upper_outcomes_vs_content": 0.5232664454029761,
-    "lower_mean": 0.17500233057005601,
-    "mid_mean": 0.16299292959307735,
-    "index_mid_mean": 0.01648370701673839,
-    "auc_target_vs_unrelated": 0.4090840546490937,
+    "lower_mean": 0.22026329732626948,
+    "mid_mean": 0.2850836989786617,
+    "index_mid_mean": 0.1694235799286508,
+    "auc_target_vs_unrelated": 0.8807060780098148,
+    "auc_by_variant": {
+      "f": 0.4090840546490937,
+      "cov": 0.8807060780098148,
+      "topk": 0.60795177919767
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
+      "Data Scientist",
+      "Data Platform Manager",
       "Data Scientist"
     ]
   },
   {
     "course": "COMP 3612",
     "n_chunks": 14,
-    "upper_split_half": 0.5186676479423723,
+    "upper_split_half": 0.5181518793106079,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.21410095956852992,
-    "mid_mean": 0.2534401602219132,
-    "index_mid_mean": 0.16006032682366544,
-    "auc_target_vs_unrelated": 0.7362375538024722,
+    "lower_mean": 0.2113599722526125,
+    "mid_mean": 0.29786426403391764,
+    "index_mid_mean": 0.2074238189046962,
+    "auc_target_vs_unrelated": 0.9126364180802158,
+    "auc_by_variant": {
+      "f": 0.7362375538024722,
+      "cov": 0.9126364180802158,
+      "topk": 0.6131004442069978
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston"
+      "AI Solutions Engineer \u2013 Retail Technology",
+      "Data Scientist",
+      "AI Software Engineer  X 2"
     ]
   },
   {
     "course": "COMP 3613",
     "n_chunks": 17,
-    "upper_split_half": 0.5066986347929336,
+    "upper_split_half": 0.505317747592926,
     "upper_outcomes_vs_content": 0.5389688542188303,
-    "lower_mean": 0.20479173915507046,
-    "mid_mean": 0.2287498022122414,
-    "index_mid_mean": 0.10748659860894566,
-    "auc_target_vs_unrelated": 0.6062283766840874,
+    "lower_mean": 0.2077127566128108,
+    "mid_mean": 0.2745065161366373,
+    "index_mid_mean": 0.14507182137548738,
+    "auc_target_vs_unrelated": 0.8646956686586328,
+    "auc_by_variant": {
+      "f": 0.6062283766840874,
+      "cov": 0.8646956686586328,
+      "topk": 0.527869572897772
+    },
     "top_jobs": [
-      "Snr. Civil Engineer",
-      "Senior Embedded Software Engineer",
+      "Software Developer (DevOps)",
+      "AI Solutions Engineer \u2013 Retail Technology",
       "Retail and Commercial & Industrial Engineer"
     ]
   },
   {
     "course": "COMP3604",
     "n_chunks": 154,
-    "upper_split_half": 0.6207986368785142,
+    "upper_split_half": 0.621506929397583,
     "upper_outcomes_vs_content": 0.40454428557281047,
-    "lower_mean": 0.1538095288644685,
-    "mid_mean": 0.1204119469122122,
-    "index_mid_mean": 0.0006526575799875462,
-    "auc_target_vs_unrelated": 0.29725677404900497,
+    "lower_mean": 0.2313946070132599,
+    "mid_mean": 0.28919023109535397,
+    "index_mid_mean": 0.18895848318078368,
+    "auc_target_vs_unrelated": 0.7794174037802835,
+    "auc_by_variant": {
+      "f": 0.29725677404900497,
+      "cov": 0.7794174037802835,
+      "topk": 0.5646900676004636
+    },
     "top_jobs": [
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Aerodynamics & CFD Software Engineering Specialist",
-      "Senior Embedded Software Engineer"
+      "Senior Machine Learning Engineer",
+      "ML Engineer",
+      "Principal Machine Learning Engineer"
     ]
   },
   {
     "course": "INFO 1600",
     "n_chunks": 91,
-    "upper_split_half": 0.5881004833242208,
+    "upper_split_half": 0.5883877873420715,
     "upper_outcomes_vs_content": 0.5216271006838155,
-    "lower_mean": 0.24125329810488327,
-    "mid_mean": 0.2564761472879728,
-    "index_mid_mean": 0.17388819188963597,
-    "auc_target_vs_unrelated": 0.5435783868090771,
+    "lower_mean": 0.2811025883169777,
+    "mid_mean": 0.3567015895430677,
+    "index_mid_mean": 0.3818345014328522,
+    "auc_target_vs_unrelated": 0.9020116415839793,
+    "auc_by_variant": {
+      "f": 0.5435783868090771,
+      "cov": 0.9020116415839793,
+      "topk": 0.5861593544134184
+    },
     "top_jobs": [
-      "Data Analyst",
-      "Technical Support Engineer (In Office) Kingston",
-      "Cybersecurity Assessment Lead"
+      "AI Software Engineer  X 2",
+      "Principal Architect \u2013 AI",
+      "Software Developer (DevOps)"
     ]
   },
   {
     "course": "INFO 1601",
     "n_chunks": 61,
-    "upper_split_half": 0.46190118529009394,
+    "upper_split_half": 0.46842795610427856,
     "upper_outcomes_vs_content": 0.4093807198235791,
-    "lower_mean": 0.21906889360036863,
-    "mid_mean": 0.17581257916755239,
-    "index_mid_mean": 0.02864367234903343,
-    "auc_target_vs_unrelated": 0.2853954562492729,
+    "lower_mean": 0.26780450571570846,
+    "mid_mean": 0.29008230356922465,
+    "index_mid_mean": 0.18517963905172669,
+    "auc_target_vs_unrelated": 0.6369911115515362,
+    "auc_by_variant": {
+      "f": 0.2853954562492729,
+      "cov": 0.6369911115515362,
+      "topk": 0.336593436421527
+    },
     "top_jobs": [
-      "Senior Embedded Software Engineer",
-      "Technical Support Analyst - Remote",
-      "Lead Software Engineer, Platform and Delivery"
+      "Data Platform Manager",
+      "Software Engineer, AI Integrations",
+      "Senior Software Engineer"
     ]
   },
   {
     "course": "INFO 2600",
     "n_chunks": 24,
-    "upper_split_half": 0.6417164544712258,
+    "upper_split_half": 0.6450132131576538,
     "upper_outcomes_vs_content": 0.5869219444442395,
-    "lower_mean": 0.21674987072350413,
-    "mid_mean": 0.2619172833100015,
-    "index_mid_mean": 0.18751438116324026,
-    "auc_target_vs_unrelated": 0.7063925307735062,
+    "lower_mean": 0.22075714075585404,
+    "mid_mean": 0.3073333057798803,
+    "index_mid_mean": 0.23390060326022796,
+    "auc_target_vs_unrelated": 0.902920736409894,
+    "auc_by_variant": {
+      "f": 0.7063925307735062,
+      "cov": 0.902920736409894,
+      "topk": 0.5826263792605741
+    },
     "top_jobs": [
-      "Retail and Commercial & Industrial Engineer",
+      "Databricks Data Engineer",
       "Lead Data Engineer",
-      "Data Engineer"
+      "Software Engineer"
     ]
   },
   {
     "course": "INFO 2601",
     "n_chunks": 31,
-    "upper_split_half": 0.5718986907326494,
+    "upper_split_half": 0.5664706826210022,
     "upper_outcomes_vs_content": 0.546518846350402,
-    "lower_mean": 0.17166537285685227,
-    "mid_mean": 0.18165533947771875,
-    "index_mid_mean": 0.026450636794781865,
-    "auc_target_vs_unrelated": 0.5578481596215408,
+    "lower_mean": 0.19535262632030764,
+    "mid_mean": 0.26098876354048295,
+    "index_mid_mean": 0.11389375331740427,
+    "auc_target_vs_unrelated": 0.851425469304047,
+    "auc_by_variant": {
+      "f": 0.5578481596215408,
+      "cov": 0.851425469304047,
+      "topk": 0.5628331013920784
+    },
     "top_jobs": [
+      "Data Analyst Trainee",
       "Mobile Telecom Network Engineer",
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston"
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "INFO 2602",
     "n_chunks": 51,
-    "upper_split_half": 0.4757103718250831,
+    "upper_split_half": 0.47932571172714233,
     "upper_outcomes_vs_content": 0.39751824333096936,
-    "lower_mean": 0.20839070095925305,
-    "mid_mean": 0.1874951481183404,
-    "index_mid_mean": 0.03241753149099011,
-    "auc_target_vs_unrelated": 0.3604970292849172,
+    "lower_mean": 0.26461681701740025,
+    "mid_mean": 0.3129097384229714,
+    "index_mid_mean": 0.24783230704367856,
+    "auc_target_vs_unrelated": 0.7803135730873464,
+    "auc_by_variant": {
+      "f": 0.3604970292849172,
+      "cov": 0.7803135730873464,
+      "topk": 0.45013981102891437
+    },
     "top_jobs": [
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston",
-      "Lead Software Engineer, Platform and Delivery"
+      "Data Scientist",
+      "Data Engineer",
+      "Software Engineer, Trust & Safety (Remote)"
     ]
   },
   {
     "course": "INFO 2603",
     "n_chunks": 88,
-    "upper_split_half": 0.568442870847257,
+    "upper_split_half": 0.5663026571273804,
     "upper_outcomes_vs_content": 0.4777715906776473,
-    "lower_mean": 0.2028259710417025,
-    "mid_mean": 0.1978184818971294,
-    "index_mid_mean": 0.061385135131843446,
-    "auc_target_vs_unrelated": 0.459665918422742,
+    "lower_mean": 0.24009884000614407,
+    "mid_mean": 0.3057037655291708,
+    "index_mid_mean": 0.22739869589901218,
+    "auc_target_vs_unrelated": 0.8548291892683726,
+    "auc_by_variant": {
+      "f": 0.459665918422742,
+      "cov": 0.8548291892683726,
+      "topk": 0.5674259690907759
+    },
     "top_jobs": [
-      "Senior IT Infrastructure Administrator",
-      "Technical Support Engineer (In Office) Kingston",
-      "Technical Support Analyst - Remote"
+      "Technical Business Analyst",
+      "Senior ML Ops Engineer",
+      "ML Engineer"
     ]
   },
   {
     "course": "INFO 2604",
     "n_chunks": 66,
-    "upper_split_half": 0.5266400381920735,
+    "upper_split_half": 0.5269477963447571,
     "upper_outcomes_vs_content": 0.4879630158141065,
-    "lower_mean": 0.20782566723518772,
-    "mid_mean": 0.1928904085767105,
-    "index_mid_mean": 0.04220640948989947,
-    "auc_target_vs_unrelated": 0.3854691317067286,
+    "lower_mean": 0.2542034976132916,
+    "mid_mean": 0.2898547624048286,
+    "index_mid_mean": 0.1795423948707211,
+    "auc_target_vs_unrelated": 0.7428424939357774,
+    "auc_by_variant": {
+      "f": 0.3854691317067286,
+      "cov": 0.7428424939357774,
+      "topk": 0.38123387002959946
+    },
     "top_jobs": [
-      "Cybersecurity Analyst",
-      "Cybersecurity Assessment Lead",
-      "Technical Support Engineer (In Office) Kingston"
+      "Risk and Governance Analyst",
+      "Principal Architect \u2013 AI",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "INFO 2605",
     "n_chunks": 55,
-    "upper_split_half": 0.5552562873214604,
+    "upper_split_half": 0.5546209216117859,
     "upper_outcomes_vs_content": 0.5611974876841173,
-    "lower_mean": 0.23018416672246617,
-    "mid_mean": 0.22353895356334963,
-    "index_mid_mean": 0.09107232038700984,
-    "auc_target_vs_unrelated": 0.4203551070879237,
+    "lower_mean": 0.2720427835337708,
+    "mid_mean": 0.33750534630139845,
+    "index_mid_mean": 0.3222647127824865,
+    "auc_target_vs_unrelated": 0.8844027764014494,
+    "auc_by_variant": {
+      "f": 0.4203551070879237,
+      "cov": 0.8844027764014494,
+      "topk": 0.5008552384973654
+    },
     "top_jobs": [
-      "Cybersecurity Assessment Lead",
-      "MARITIME POLICY ANALYST, INTEGRATED PROJECT IMPLEMENTATION UNIT (IPIU)",
-      "Technical Support Analyst - Remote"
+      "Software Engineer, AI Integrations",
+      "Lead AI/ML Data Scientist",
+      "Forward Deployed Agile Software Engineer"
     ]
   },
   {
     "course": "INFO 3600",
     "n_chunks": 31,
-    "upper_split_half": 0.5481437828956938,
+    "upper_split_half": 0.5475510954856873,
     "upper_outcomes_vs_content": 0.5579445495023,
-    "lower_mean": 0.2571566858654196,
-    "mid_mean": 0.2629095890122965,
-    "index_mid_mean": 0.1815750461437702,
-    "auc_target_vs_unrelated": 0.48793402815178005,
+    "lower_mean": 0.28161174507250897,
+    "mid_mean": 0.33026007007435965,
+    "index_mid_mean": 0.30002071536112707,
+    "auc_target_vs_unrelated": 0.7703910831153947,
+    "auc_by_variant": {
+      "f": 0.48793402815178005,
+      "cov": 0.7703910831153947,
+      "topk": 0.40801985359695647
+    },
     "top_jobs": [
-      "Sales Development Representative",
-      "SALES REPRESENTATIVE,",
-      "Facey RX - Sales Representative - Kingston& St. Andrew, St. Catherine, St. Ann, St. James"
+      "Contract Data Scientist",
+      "Trainee Business Analysis Manager | No experience needed (Ref: 8101)",
+      "Business Systems &amp; Data Analyst"
     ]
   },
   {
     "course": "INFO 3601",
     "n_chunks": 69,
-    "upper_split_half": 0.5277173538140667,
+    "upper_split_half": 0.5310494899749756,
     "upper_outcomes_vs_content": 0.4580466351061424,
-    "lower_mean": 0.20667058942627234,
-    "mid_mean": 0.18948097630792365,
-    "index_mid_mean": 0.0400742194859165,
-    "auc_target_vs_unrelated": 0.3963136420234469,
+    "lower_mean": 0.27107657998292556,
+    "mid_mean": 0.28843036712387793,
+    "index_mid_mean": 0.17505812156327732,
+    "auc_target_vs_unrelated": 0.6048367291543695,
+    "auc_by_variant": {
+      "f": 0.3963136420234469,
+      "cov": 0.6048367291543695,
+      "topk": 0.300414909155145
+    },
     "top_jobs": [
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston",
-      "Senior IT Infrastructure Administrator"
+      "Data Platform Manager",
+      "Lead Data Engineer",
+      "Senior Embedded Software Engineer"
     ]
   },
   {
     "course": "INFO 3602",
     "n_chunks": 59,
-    "upper_split_half": 0.49299611828361495,
+    "upper_split_half": 0.49274957180023193,
     "upper_outcomes_vs_content": 0.36576543782101983,
-    "lower_mean": 0.21719251865037292,
-    "mid_mean": 0.22709018393067987,
-    "index_mid_mean": 0.09533856059188477,
-    "auc_target_vs_unrelated": 0.5238798960788285,
+    "lower_mean": 0.25650285072956214,
+    "mid_mean": 0.3281428968633418,
+    "index_mid_mean": 0.29393003843031595,
+    "auc_target_vs_unrelated": 0.8531488718176296,
+    "auc_by_variant": {
+      "f": 0.5238798960788285,
+      "cov": 0.8531488718176296,
+      "topk": 0.5949659412578253
+    },
     "top_jobs": [
-      "Data Analyst",
-      "Product Data Scientist (Contract)",
-      "Senior Data Engineer"
+      "Data Scientist",
+      "Data Platform Manager",
+      "Data Engineer"
     ]
   },
   {
     "course": "INFO 3604",
     "n_chunks": 44,
-    "upper_split_half": 0.5978519051582477,
+    "upper_split_half": 0.5930126309394836,
     "upper_outcomes_vs_content": 0.4943761329547701,
-    "lower_mean": 0.25705981494592595,
-    "mid_mean": 0.26826965611472475,
-    "index_mid_mean": 0.19867399319745732,
-    "auc_target_vs_unrelated": 0.5279342004920314,
+    "lower_mean": 0.27435739951380106,
+    "mid_mean": 0.3410740161773511,
+    "index_mid_mean": 0.33451953849036725,
+    "auc_target_vs_unrelated": 0.8805983653527159,
+    "auc_by_variant": {
+      "f": 0.5279342004920314,
+      "cov": 0.8805983653527159,
+      "topk": 0.4372875367838724
+    },
     "top_jobs": [
-      "Snr. Civil Engineer",
-      "Retail and Commercial & Industrial Engineer",
-      "Senior Embedded Software Engineer"
+      "Graduate Software Engineer, Open Source and Linux",
+      "Forward Deployed Agile Software Engineer",
+      "Retail and Commercial & Industrial Engineer"
     ]
   },
   {
     "course": "INFO 3605",
     "n_chunks": 72,
-    "upper_split_half": 0.47005519150360975,
+    "upper_split_half": 0.47012168169021606,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.19175076758959153,
-    "mid_mean": 0.15721441806326344,
-    "index_mid_mean": 0.00901991220753313,
-    "auc_target_vs_unrelated": 0.27019073757319073,
+    "lower_mean": 0.256176576974162,
+    "mid_mean": 0.2814759413399477,
+    "index_mid_mean": 0.1538584779578685,
+    "auc_target_vs_unrelated": 0.7102055588348075,
+    "auc_by_variant": {
+      "f": 0.27019073757319073,
+      "cov": 0.7102055588348075,
+      "topk": 0.38182844389678544
+    },
     "top_jobs": [
+      "Data Analyst Trainee",
       "Mobile Telecom Network Engineer",
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston"
+      "Principal Architect \u2013 AI"
     ]
   },
   {
     "course": "INFO 3606",
     "n_chunks": 48,
-    "upper_split_half": 0.6157069456006774,
+    "upper_split_half": 0.6145277619361877,
     "upper_outcomes_vs_content": 0.5529316923565362,
-    "lower_mean": 0.21330548596464557,
-    "mid_mean": 0.2314921469637083,
-    "index_mid_mean": 0.11476263857670138,
-    "auc_target_vs_unrelated": 0.5791494146894213,
+    "lower_mean": 0.26868251215148975,
+    "mid_mean": 0.3191623592185844,
+    "index_mid_mean": 0.2663671090396004,
+    "auc_target_vs_unrelated": 0.8039457300548473,
+    "auc_by_variant": {
+      "f": 0.5791494146894213,
+      "cov": 0.8039457300548473,
+      "topk": 0.4313202555805928
+    },
     "top_jobs": [
+      "Data Engineer",
       "Data Platform Engineer",
-      "Technical Support Analyst - Remote",
-      "Data Platform Engineer"
+      "Data Scientist"
     ]
   },
   {
     "course": "INFO 3607",
     "n_chunks": 34,
-    "upper_split_half": 0.39716359127347167,
+    "upper_split_half": 0.39859312772750854,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.19170659921779895,
-    "mid_mean": 0.17132210185653723,
-    "index_mid_mean": 0.008469633184339888,
-    "auc_target_vs_unrelated": 0.31234085454913635,
+    "lower_mean": 0.228733971157885,
+    "mid_mean": 0.2595793229624395,
+    "index_mid_mean": 0.0983160948748875,
+    "auc_target_vs_unrelated": 0.7258971387209768,
+    "auc_by_variant": {
+      "f": 0.31234085454913635,
+      "cov": 0.7258971387209768,
+      "topk": 0.4144222939349157
+    },
     "top_jobs": [
+      "Data Analyst Trainee",
       "Mobile Telecom Network Engineer",
-      "Technical Support Analyst - Remote",
-      "Technical Support Engineer (In Office) Kingston"
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "INFO 3608",
     "n_chunks": 87,
-    "upper_split_half": 0.6687000324598826,
+    "upper_split_half": 0.6649810075759888,
     "upper_outcomes_vs_content": 0.6748380065017708,
-    "lower_mean": 0.24009312070431185,
-    "mid_mean": 0.23296507843625938,
-    "index_mid_mean": 0.11815175790524544,
-    "auc_target_vs_unrelated": 0.42041111766961514,
+    "lower_mean": 0.2715976468248855,
+    "mid_mean": 0.3344893510605398,
+    "index_mid_mean": 0.31265295843193347,
+    "auc_target_vs_unrelated": 0.8626965217428769,
+    "auc_by_variant": {
+      "f": 0.42041111766961514,
+      "cov": 0.8626965217428769,
+      "topk": 0.4939616284430351
+    },
     "top_jobs": [
-      "SALES REPRESENTATIVE,",
-      "Senior Data Scientist, MMM",
-      "Facey RX - Sales Representative - Kingston& St. Andrew, St. Catherine, St. Ann, St. James"
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+      "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)"
     ]
   },
   {
     "course": "INFO 3609",
     "n_chunks": 19,
-    "upper_split_half": 0.5133137477817361,
+    "upper_split_half": 0.5131486654281616,
     "upper_outcomes_vs_content": 0.5071883693447953,
-    "lower_mean": 0.2556048716195994,
-    "mid_mean": 0.270861350735286,
-    "index_mid_mean": 0.20373912261285038,
-    "auc_target_vs_unrelated": 0.5797913821257308,
+    "lower_mean": 0.2750792264636844,
+    "mid_mean": 0.34038138361990644,
+    "index_mid_mean": 0.3319896952886178,
+    "auc_target_vs_unrelated": 0.8538942434047541,
+    "auc_by_variant": {
+      "f": 0.5797913821257308,
+      "cov": 0.8538942434047541,
+      "topk": 0.47534026428377546
+    },
     "top_jobs": [
       "Retail and Commercial & Industrial Engineer",
-      "Snr. Civil Engineer",
-      "Senior Embedded Software Engineer"
+      "AI Engineer (Remote)",
+      "Data Analyst Trainee"
     ]
   },
   {
     "course": "INFO 3610",
     "n_chunks": 19,
-    "upper_split_half": 0.5097647969550463,
+    "upper_split_half": 0.5099928379058838,
     "upper_outcomes_vs_content": 0.5071883693447953,
-    "lower_mean": 0.2556048716195994,
-    "mid_mean": 0.270861350735286,
-    "index_mid_mean": 0.20373912261285038,
-    "auc_target_vs_unrelated": 0.5797913821257308,
+    "lower_mean": 0.2750792264636844,
+    "mid_mean": 0.34038138361990644,
+    "index_mid_mean": 0.3319896952886178,
+    "auc_target_vs_unrelated": 0.8538942434047541,
+    "auc_by_variant": {
+      "f": 0.5797913821257308,
+      "cov": 0.8538942434047541,
+      "topk": 0.47534026428377546
+    },
     "top_jobs": [
       "Retail and Commercial & Industrial Engineer",
-      "Snr. Civil Engineer",
-      "Senior Embedded Software Engineer"
+      "AI Engineer (Remote)",
+      "Data Analyst Trainee"
     ]
   },
   {
     "course": "INFO 3611",
     "n_chunks": 19,
-    "upper_split_half": 0.5281580654542457,
+    "upper_split_half": 0.5349326729774475,
     "upper_outcomes_vs_content": null,
-    "lower_mean": 0.2035905179009156,
-    "mid_mean": 0.24952916346776272,
-    "index_mid_mean": 0.14865741149386905,
-    "auc_target_vs_unrelated": 0.7614940176390247,
+    "lower_mean": 0.21769753917320556,
+    "mid_mean": 0.3210285608887317,
+    "index_mid_mean": 0.2755174682085174,
+    "auc_target_vs_unrelated": 0.9262297554060983,
+    "auc_by_variant": {
+      "f": 0.7614940176390247,
+      "cov": 0.9262297554060983,
+      "topk": 0.689899568718521
+    },
     "top_jobs": [
+      "Data Analyst Trainee",
       "Senior Data Engineer",
-      "Data Analyst",
-      "Data Engineer"
+      "Data Analyst Trainee"
     ]
   }
 ]
