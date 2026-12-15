@@ -1,0 +1,45 @@
+{
+  "backend": "tfidf",
+  "n_courses": 44,
+  "n_target_jobs": 467,
+  "n_unrelated_jobs": 497,
+  "upper_bound_split_half": {
+    "mean": 0.26386544585110755,
+    "ci95_over_courses": [
+      0.24194686939685792,
+      0.2876595157541537
+    ]
+  },
+  "upper_bound_outcomes_vs_content_mean": 0.21609437681978222,
+  "upper_bound_identity": 1.0,
+  "lower_bound": {
+    "mean": 0.013571087385604232,
+    "ci95_over_pairs": [
+      0.012934935919969314,
+      0.0142377453199696
+    ]
+  },
+  "middle": {
+    "mean": 0.011983170149700415,
+    "ci95_over_pairs": [
+      0.011351900255237067,
+      0.01285748640246072
+    ]
+  },
+  "calibrated_index_mid": {
+    "mean": 0.014780809998704184,
+    "median": 0.0,
+    "p90": 0.05115800243114772
+  },
+  "mean_best_course_index_per_job": 0.0954030442229232,
+  "mean_auc_target_vs_unrelated": 0.44233338516596965,
+  "impact": {
+    "curriculum_coverage_target_mean": 0.15373862174866207,
+    "curriculum_coverage_unrelated_mean": 0.11819209147869576,
+    "coverage_unrelated_p95": 0.17549529051703297,
+    "share_target_jobs_not_above_unrelated_p95": 0.6937901498929336,
+    "uncovered_chunk_threshold": 0.2538042811095781,
+    "mean_share_of_requirement_text_uncovered": 0.9144414795165995,
+    "top_uncovered_terms": []
+  }
+}

@@ -1,0 +1,4672 @@
+[
+  {
+    "id": "57598113",
+    "title": "Software Engineer",
+    "best_index": 0.1025051222798459,
+    "best_courses": [
+      "COMP 2606",
+      "COMP 3613",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "pointclickcare-senior-software-engineer-5djdh",
+    "title": "Senior Software Engineer",
+    "best_index": 0.023085619757085233,
+    "best_courses": [
+      "INFO 2602",
+      "INFO 3611",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "242064",
+    "title": "Cybersecurity Analyst",
+    "best_index": 0.47204984883446344,
+    "best_courses": [
+      "INFO 2604",
+      "INFO 1600",
+      "INFO 3601"
+    ]
+  },
+  {
+    "id": "57483470",
+    "title": "Senior Data Scientist",
+    "best_index": 0.05865768629335018,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57471240",
+    "title": "Software Engineer",
+    "best_index": 0.1770033768613103,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57455570",
+    "title": "Principal Data Engineer",
+    "best_index": 0.1296231754191859,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3606",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "56396018",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "magnet-forensics-staff-software-engineer-0qf9g",
+    "title": "Staff Software Engineer",
+    "best_index": 0.009225424705685197,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57570235",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "jobgether-senior-software-engineer-laravel-next-js-postgresql-k13ec",
+    "title": "Senior Software Engineer",
+    "best_index": 0.03778340265848597,
+    "best_courses": [
+      "INFO 2602",
+      "INFO 1601",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57584778",
+    "title": "Lead Software Engineer, Platform and Delivery",
+    "best_index": 0.25714295867990283,
+    "best_courses": [
+      "COMP 3607",
+      "INFO 3602",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57522420",
+    "title": "AI Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "amazon-business-intelligence-engineer-ii-scot-forecasting-labs-jd61n",
+    "title": "Business Intelligence Engineer, Forecasting",
+    "best_index": 0.131327072894045,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3608",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "cygnus-professionals-inc-hiring-data-scientist-and-analytics-developers-to-work-in-usa-gk65o",
+    "title": "Data Scientist and Analytics Developer",
+    "best_index": 0.10905251383754502,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3600",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "jobgether-software-engineer-trust-safety-bpnru",
+    "title": "Software Engineer, Trust & Safety (Remote)",
+    "best_index": 0.09333420175898482,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57453973",
+    "title": "MES Business Analyst",
+    "best_index": 0.07707854818646688,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 3600",
+      "INFO 3609"
+    ]
+  },
+  {
+    "id": "57460376",
+    "title": "Snowflake Data Engineer",
+    "best_index": 0.07745539370983448,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3612"
+    ]
+  },
+  {
+    "id": "57554071",
+    "title": "MLOps Engineer",
+    "best_index": 0.1067467522114389,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57585935",
+    "title": "Monitoring and Data Analyst (Solar)",
+    "best_index": 0.11778588159451771,
+    "best_courses": [
+      "COMP 2602",
+      "COMP 3610",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "242086",
+    "title": "SALES REPRESENTATIVE,",
+    "best_index": 0.285321159128458,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 2603"
+    ]
+  },
+  {
+    "id": "57579881",
+    "title": "Artificial Intelligence (AI) Lead",
+    "best_index": 0.14113133847528161,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3606",
+      "COMP 3601"
+    ]
+  },
+  {
+    "id": "57600269",
+    "title": "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+    "best_index": 0.12573142141804416,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57600481",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57520534",
+    "title": "Senior AI Engineer",
+    "best_index": 0.026998958632918766,
+    "best_courses": [
+      "COMP 3602",
+      "INFO 3604",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57454700",
+    "title": "Senior Data Engineer (Databricks)",
+    "best_index": 0.20554362558067246,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57538069",
+    "title": "Reward Analyst",
+    "best_index": 0.08701813249667316,
+    "best_courses": [
+      "COMP 1603",
+      "INFO 2600",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57583990",
+    "title": "Data Migration Analyst",
+    "best_index": 0.08090727470508678,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3606",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57484586",
+    "title": "Enterprise AI Architect",
+    "best_index": 0.13841962120353948,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "COMP 3602"
+    ]
+  },
+  {
+    "id": "241153",
+    "title": "Retail and Commercial & Industrial Engineer",
+    "best_index": 0.35502740957633866,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 2606",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "56396170",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57522501",
+    "title": "Software Engineer",
+    "best_index": 0.1756312612097637,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57499980",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57600322",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.013479884627966031,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "56396145",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57499901",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57600606",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.07213686589307279,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "jobgether-software-engineer-ii-cloud-native-agent-harness-mecatl-f3brz",
+    "title": "Software Engineer, Cloud-Native Agent Harness",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57508556",
+    "title": "Senior Business Analyst",
+    "best_index": 0.12211563470482867,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "jobgether-staff-software-engineer-guest-app-platform-yjod8",
+    "title": "Staff Software Engineer, Guest App Platform (Remote)",
+    "best_index": 0.007846128943632553,
+    "best_courses": [
+      "INFO 2602",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57505015",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57500002",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57586741",
+    "title": "Data Engineer",
+    "best_index": 0.010231463617399853,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 2602",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57479107",
+    "title": "Data Analyst",
+    "best_index": 0.2174607493674097,
+    "best_courses": [
+      "INFO 3611",
+      "INFO 3604",
+      "COMP 2605"
+    ]
+  },
+  {
+    "id": "grafana-labs-staff-software-engineer-application-core-services-canada-remote-8u0e7",
+    "title": "Staff Software Engineer, Application Core Services (Remote)",
+    "best_index": 0.016763180258133295,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57538625",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57565722",
+    "title": "Databricks Data Engineer",
+    "best_index": 0.1195477449280387,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3605",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "ukg-software-engineer-iii-data-science-gaf4v",
+    "title": "Software Engineer, Data Science",
+    "best_index": 0.06914869339731501,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57508133",
+    "title": "Junior AI Developer",
+    "best_index": 0.009000306745803918,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "jobgether-senior-data-analyst-fintech-eixb8",
+    "title": "Senior Data Analyst",
+    "best_index": 0.015381457091647779,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57570708",
+    "title": "People Finance Analyst",
+    "best_index": 0.07866744336982982,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57489277",
+    "title": "Lead Data Engineer",
+    "best_index": 0.04822988811305433,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2602",
+      "COMP 3606"
+    ]
+  },
+  {
+    "id": "57595576",
+    "title": "SAS Data Engineer",
+    "best_index": 0.016997011173792615,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 1600",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "57592440",
+    "title": "AI Centre of Excellence Lead",
+    "best_index": 0.034079780133866276,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 1600",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "57505062",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57014988",
+    "title": "Investment Analyst",
+    "best_index": 0.03084107368337919,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 1601",
+      "INFO 3601"
+    ]
+  },
+  {
+    "id": "huzzle-ai-engineer-vxlz8",
+    "title": "AI Engineer",
+    "best_index": 0.08073909521704631,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "citigroup-ai-data-engineer-73qvb",
+    "title": "AI Data Engineer",
+    "best_index": 0.0861841865081896,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57458207",
+    "title": "Junior DevOps / MLOps Engineer",
+    "best_index": 0.09322686251064112,
+    "best_courses": [
+      "INFO 2600",
+      "COMP 3613",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57487761",
+    "title": "Data Governance Analyst",
+    "best_index": 0.030540294456030584,
+    "best_courses": [
+      "COMP 1603",
+      "COMP 3610",
+      "COMP 2602"
+    ]
+  },
+  {
+    "id": "jobgether-senior-data-scientist-6bc15",
+    "title": "Senior Data Scientist",
+    "best_index": 0.10726617949560226,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57600414",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "lyft-data-engineer-intern-summer-2027-4aora",
+    "title": "Data Engineer Intern",
+    "best_index": 0.13803864885616599,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3609",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "57600270",
+    "title": "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+    "best_index": 0.12573142141804416,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57600312",
+    "title": "Trainee AI Programmer",
+    "best_index": 0.013479884627966031,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57538115",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57597223",
+    "title": "Junior Software Engineer",
+    "best_index": 0.11161706900456096,
+    "best_courses": [
+      "INFO 2604",
+      "INFO 3608",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "56396194",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57507471",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57449587",
+    "title": "AI Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57480875",
+    "title": "Data Analyst - Customer Success",
+    "best_index": 0.04381283356061303,
+    "best_courses": [
+      "COMP 3602",
+      "COMP 3605",
+      "COMP 2605"
+    ]
+  },
+  {
+    "id": "jobgether-ai-data-scientist-1c1ja",
+    "title": "AI Data Scientist",
+    "best_index": 0.08542646625173816,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57587758",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "56396231",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57564303",
+    "title": "Data Platform Engineer",
+    "best_index": 0.09299138061439134,
+    "best_courses": [
+      "INFO 2604",
+      "COMP 3613",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57600848",
+    "title": "Workday Data Support Analyst",
+    "best_index": 0.04311897173891246,
+    "best_courses": [
+      "INFO 2600",
+      "COMP 1603",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "56396197",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57538634",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57508300",
+    "title": "Senior HR Systems Analyst",
+    "best_index": 0.22902676895926688,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 3600",
+      "COMP 2601"
+    ]
+  },
+  {
+    "id": "57498382",
+    "title": "Junior Data Scientist",
+    "best_index": 0.05165550222529859,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3602",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "clickhouse-senior-software-engineer-integrations-ai-ml-s9xid",
+    "title": "Senior Software Engineer, Integrations - AI/ML",
+    "best_index": 0.11079377322029384,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57459143",
+    "title": "Data Engineer",
+    "best_index": 0.1860910031362956,
+    "best_courses": [
+      "INFO 2600",
+      "COMP 3613",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57600429",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57495926",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57516750",
+    "title": "Remote AI Rater - English Speaker",
+    "best_index": 0.10185235492958537,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3605",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57481027",
+    "title": "Engineering Trainer / Assessor",
+    "best_index": 0.0664398987332611,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3613",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "gomaterials-senior-software-engineer-data-ml-platform-mpamn",
+    "title": "Senior Software Engineer, Data & ML Platform",
+    "best_index": 0.08550602806095656,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57580733",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57495922",
+    "title": "Trainee AI Programmer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57450841",
+    "title": "Data Engineer",
+    "best_index": 0.13645612333556698,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57551991",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57512813",
+    "title": "Python &amp; AWS Software Engineer - Data Science Focus",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57538624",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "56396069",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57479756",
+    "title": "Pricing Data Scientist",
+    "best_index": 0.14180931817675374,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 1600",
+      "COMP 3611"
+    ]
+  },
+  {
+    "id": "57600707",
+    "title": "Lead AI Architect",
+    "best_index": 0.020196469413780883,
+    "best_courses": [
+      "COMP 2601",
+      "COMP 3610",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57473313",
+    "title": "Senior Data Scientist - MMM",
+    "best_index": 0.1292793574639165,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 2603"
+    ]
+  },
+  {
+    "id": "57600389",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57478242",
+    "title": "Principal Machine Learning Engineer",
+    "best_index": 0.1389908520406443,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "57583042",
+    "title": "Financial Planning Analyst",
+    "best_index": 0.059069601668581016,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57523582",
+    "title": "ML Engineer",
+    "best_index": 0.11878366940185607,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3608",
+      "INFO 2603"
+    ]
+  },
+  {
+    "id": "57582558",
+    "title": "Technical Data Analyst (AI &amp; Python)",
+    "best_index": 0.16710860173604913,
+    "best_courses": [
+      "INFO 3602",
+      "INFO 1600",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57505066",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57595502",
+    "title": "Data Scientist",
+    "best_index": 0.19380342830758532,
+    "best_courses": [
+      "COMP 3611",
+      "COMP 3605",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "56396016",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57556481",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57551520",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "jobgether-software-engineer-data-systems-python-3ssgf",
+    "title": "Software Engineer, Data Systems",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "citigroup-lead-ai-ml-data-scientist-vp-ohe65",
+    "title": "Lead AI/ML Data Scientist",
+    "best_index": 0.09933494825988713,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3608",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "p-1-ai-super-swe-ai-factory-ehd6f",
+    "title": "Software Engineer, AI Factory",
+    "best_index": 0.1024021325758983,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "56396129",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56396171",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57600441",
+    "title": "Data &amp; AI Product Owner",
+    "best_index": 0.06861657893652859,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3604",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57585184",
+    "title": "Data Governance Manager",
+    "best_index": 0.11021344804271369,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3608",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "evenup-machine-learning-engineer-fox63",
+    "title": "Machine Learning Engineer",
+    "best_index": 0.08525909712636139,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57512428",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.007224654432228458,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57509292",
+    "title": "CDI Data Engineer",
+    "best_index": 0.05669786356781217,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 2603",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57584993",
+    "title": "Data Analyst",
+    "best_index": 0.08104314266157965,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57539453",
+    "title": "Senior Data Engineer",
+    "best_index": 0.05807857545337863,
+    "best_courses": [
+      "INFO 2600",
+      "COMP 1603",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57563694",
+    "title": "Technical Data Business Analyst",
+    "best_index": 0.0135399306204406,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57474109",
+    "title": "Senior Data Scientist - MMM",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57570966",
+    "title": "Finance Data Analyst",
+    "best_index": 0.10048441018589319,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3605",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "241350",
+    "title": "Facey RX - Sales Representative - Kingston& St. Andrew, St. Catherine, St. Ann, St. James",
+    "best_index": 0.28456725429648333,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3604",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "scalian-senior-embedded-software-engineer-978uf",
+    "title": "Senior Embedded Software Engineer",
+    "best_index": 0.36187081751286415,
+    "best_courses": [
+      "COMP 2606",
+      "COMP 3607",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57566094",
+    "title": "Senior Data Engineer",
+    "best_index": 0.13023524475275908,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3605",
+      "INFO 2602"
+    ]
+  },
+  {
+    "id": "57596557",
+    "title": "Data &amp; AI Product Owner",
+    "best_index": 0.06896696344145228,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57600313",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57601069",
+    "title": "Data Engineer",
+    "best_index": 0.1121408343243104,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57489973",
+    "title": "AI Solutions Engineer, Microsoft Tech Stack, Azure DevOps, Co-pilot Studio, Professional Services",
+    "best_index": 0.14939130551923938,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57530952",
+    "title": "Senior AI Engineer",
+    "best_index": 0.1360880499783021,
+    "best_courses": [
+      "INFO 2602",
+      "COMP 3608",
+      "INFO 1601"
+    ]
+  },
+  {
+    "id": "56396164",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57538117",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "240979",
+    "title": "Senior IT Infrastructure Administrator",
+    "best_index": 0.1504157525462056,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2603",
+      "INFO 3601"
+    ]
+  },
+  {
+    "id": "57478246",
+    "title": "Lead Engineer, Lead Developer, Full Stack, .NET, C#, React, AI, Claude, Newcastle",
+    "best_index": 0.15027927123266044,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3608",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57552031",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "56401294",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57556462",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "mecka-ai-member-of-technical-staff-data-platform-h12fu",
+    "title": "Member of Technical Staff, Data Platform",
+    "best_index": 0.11036339986089848,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3608",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57585632",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57600385",
+    "title": "Trainee AI Programmer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57589121",
+    "title": "Data &amp; AI Specialist",
+    "best_index": 0.09862132223520484,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 1600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57507874",
+    "title": "Data Administrator",
+    "best_index": 0.06596439933930467,
+    "best_courses": [
+      "COMP 1601",
+      "COMP 3605",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "56396179",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57563817",
+    "title": "Lead Data Analyst",
+    "best_index": 0.03821227711221733,
+    "best_courses": [
+      "COMP 3602",
+      "COMP 3605",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "238606",
+    "title": "Security Coordinator",
+    "best_index": 0.3058258774294614,
+    "best_courses": [
+      "INFO 2604",
+      "COMP 2604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57498192",
+    "title": "Senior Machine Learning Engineer",
+    "best_index": 0.18166035182401072,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3613",
+      "COMP 3602"
+    ]
+  },
+  {
+    "id": "241815",
+    "title": "Snr. Civil Engineer",
+    "best_index": 0.42294283338484134,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 2606",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "quandri-senior-data-engineer-3fgs8",
+    "title": "Senior Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57505089",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57495759",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57465769",
+    "title": "Technical Business Analyst",
+    "best_index": 0.10983734438003931,
+    "best_courses": [
+      "INFO 2602",
+      "INFO 3606",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "cygnus-professionals-inc-hiring-data-scientist-and-analytics-developers-to-work-in-usa-gk65o",
+    "title": "Data Scientist and Analytics Developer",
+    "best_index": 0.10905251383754502,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3600",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57466438",
+    "title": "Principal Machine Learning Engineer",
+    "best_index": 0.09163274059559948,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3600",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57593586",
+    "title": "Software Developer (DevOps)",
+    "best_index": 0.12918808009951402,
+    "best_courses": [
+      "COMP 3613",
+      "COMP 2606",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57600199",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "jobgether-senior-software-engineer-data-ml-platform-abgj5",
+    "title": "Senior Software Engineer, Data & ML Platform",
+    "best_index": 0.090347178962692,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57546568",
+    "title": "OSINT Analyst",
+    "best_index": 0.0011830149285340247,
+    "best_courses": [
+      "INFO 3610",
+      "INFO 3609",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "huzzle-ai-engineer-remote-ww2vf",
+    "title": "AI Engineer (Remote)",
+    "best_index": 0.024646677318476317,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3602",
+      "COMP 3612"
+    ]
+  },
+  {
+    "id": "57564235",
+    "title": "Product Data Scientist (Contract)",
+    "best_index": 0.012617312515869703,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "upshop-data-scientist-wgfnr",
+    "title": "Data Scientist",
+    "best_index": 0.0951715972859492,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "webflow-senior-staff-software-engineer-o988d",
+    "title": "Senior Staff Software Engineer",
+    "best_index": 0.1133930818558258,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57543396",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57570283",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56396206",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57592565",
+    "title": "Data Analyst",
+    "best_index": 0.014139857701497737,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57562742",
+    "title": "Ai Engineer",
+    "best_index": 0.05859894767010405,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3611",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "57522911",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57450410",
+    "title": "Data Engineer",
+    "best_index": 0.1382480358883437,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57584868",
+    "title": "Data Quality Analyst",
+    "best_index": 0.0652326979726049,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "COMP 2601"
+    ]
+  },
+  {
+    "id": "57392594",
+    "title": "Workday HCM, Compensation and Absence Analyst",
+    "best_index": 0.05084681283709211,
+    "best_courses": [
+      "INFO 3611",
+      "INFO 2602",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57495862",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57589972",
+    "title": "Senior Research Engineer - Scientific AI",
+    "best_index": 0.168654436818766,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3613",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57507480",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57532303",
+    "title": "Data Scientist - Claims",
+    "best_index": 0.1387918771129728,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 2600",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57558295",
+    "title": "Data Analyst",
+    "best_index": 0.2533689620884692,
+    "best_courses": [
+      "INFO 1600",
+      "COMP 3603",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57538097",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "temporal-staff-software-engineer-builder-platform-75mit",
+    "title": "Staff Software Engineer",
+    "best_index": 0.1207925334780094,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57473376",
+    "title": "Data Cabling Engineer",
+    "best_index": 0.08640187060309,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 1600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57456363",
+    "title": "Principal Data Engineer",
+    "best_index": 0.05220826773752651,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3613",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "fabric-health-software-engineer-d8svj",
+    "title": "Software Engineer (Remote)",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57499910",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "241924",
+    "title": "Senior Business Development Specialist",
+    "best_index": 0.19364808574390907,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57571011",
+    "title": "Data Platform Engineer",
+    "best_index": 0.26506226578938114,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2600",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "57459250",
+    "title": "Data Scientist",
+    "best_index": 0.09139720730817134,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3601",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57600348",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "241176",
+    "title": "Assistant Maintenance Manager",
+    "best_index": 0.2002774940234411,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "jobber-staff-data-scientist-applied-ml-pqq03",
+    "title": "Staff Data Scientist, Applied Machine Learning",
+    "best_index": 0.10508288509312431,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-pd6ss",
+    "title": "Aerodynamics & CFD Software Engineering Specialist",
+    "best_index": 0.26572228406131904,
+    "best_courses": [
+      "COMP 3611",
+      "COMP 3601",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "57458835",
+    "title": "Databricks Platform Engineer",
+    "best_index": 0.06801197638849098,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "grafana-labs-staff-software-engineer-application-core-services-us-remote-6n0jj",
+    "title": "Staff Software Engineer, Application Core Services (Remote)",
+    "best_index": 0.018238599945645882,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "amazon-business-intelligence-engineer-forecasting-labs-analytics-lhdhr",
+    "title": "Business Intelligence Engineer, Forecasting & Analytics",
+    "best_index": 0.13764157852375117,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57499694",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57581049",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57556748",
+    "title": "Senior Data &amp; AI Engineer",
+    "best_index": 0.06366328094441445,
+    "best_courses": [
+      "INFO 1600",
+      "COMP 3603",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57465139",
+    "title": "Senior Applied AI Engineer",
+    "best_index": 0.081313714092432,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3606",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "57484827",
+    "title": "Graduate Software Developer - Hybrid",
+    "best_index": 0.3328843947309321,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57546234",
+    "title": "Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57582299",
+    "title": "Senior Python Engineer - SC Cleared",
+    "best_index": 0.21804528252349292,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3606",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "56395865",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57542553",
+    "title": "Data Engineer",
+    "best_index": 0.10181436602100337,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 1600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57468437",
+    "title": "Data Scientist",
+    "best_index": 0.2519072862235962,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57580328",
+    "title": "Digital Learning &amp; AI Specialist",
+    "best_index": 0.06571319673769199,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2605",
+      "INFO 2602"
+    ]
+  },
+  {
+    "id": "57518207",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "56401380",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "jobgether-sr-software-engineer-product-engineering-background-uj9az",
+    "title": "Senior Software Engineer",
+    "best_index": 0.005935714973061057,
+    "best_courses": [
+      "INFO 2602",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57600375",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57528033",
+    "title": "Machine Learning Engineer",
+    "best_index": 0.1572309546053121,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2600",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57503615",
+    "title": "Head of Data Science",
+    "best_index": 0.07966399801385772,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3605",
+      "COMP 3611"
+    ]
+  },
+  {
+    "id": "57522941",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57518730",
+    "title": "Senior Data Analyst",
+    "best_index": 0.10356870298382631,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57538768",
+    "title": "Data Analyst - Customer Success",
+    "best_index": 0.0197017067079615,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "citigroup-senior-software-engineer-technical-remediation-enablement-kyrf2",
+    "title": "Senior Software Engineer, Technical Remediation & Enablement",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "kraken-software-engineer-devops-bitnomial-e450h",
+    "title": "Software Engineer, DevOps",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "drw-data-analyst-u89hp",
+    "title": "Data Analyst",
+    "best_index": 0.18765000034709733,
+    "best_courses": [
+      "INFO 3602",
+      "INFO 3604",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57516753",
+    "title": "AI Trainer - English Speaker (Remote)",
+    "best_index": 0.10185235492958537,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3605",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57499929",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "owner-staff-software-engineer-orders-platform-21ijq",
+    "title": "Staff Software Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "56401389",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57600239",
+    "title": "Trainee AI and Automation Practitioner | No experience needed (Ref: 9301)",
+    "best_index": 0.008953136971429326,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2600",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57537799",
+    "title": "Senior Business Analyst",
+    "best_index": 0.07663071578800017,
+    "best_courses": [
+      "INFO 3604",
+      "INFO 3606",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "56396021",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57588077",
+    "title": "Data Manager - Customer Data & Analytics",
+    "best_index": 0.18000154509955735,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 3604",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "56401330",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57580955",
+    "title": "Trainee AI Programmer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57538636",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "jobgether-lead-data-scientist-xnmhd",
+    "title": "Lead Data Scientist",
+    "best_index": 0.13053770276390733,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57534252",
+    "title": "Senior Data Engineer | Computer Vision",
+    "best_index": 0.1411618092079682,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "INFO 2601"
+    ]
+  },
+  {
+    "id": "kong-software-engineer-yoygt",
+    "title": "Software Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "citigroup-lead-software-engineer-margin-technology-vp-vr8ld",
+    "title": "Lead Software Engineer",
+    "best_index": 0.04056989498440081,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57567440",
+    "title": "Senior Data Engineer",
+    "best_index": 0.08456453052885751,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 2600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "241421",
+    "title": "Escalations Specialist - Snr Associate",
+    "best_index": 0.21387330276991326,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3613",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "57600422",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56396210",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57518205",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57583662",
+    "title": "Lead Data Engineer",
+    "best_index": 0.06792062258176876,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 3611",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57543500",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57450950",
+    "title": "Credit Controller &amp; Data Analyst",
+    "best_index": 0.10784680855929168,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3601",
+      "COMP 1601"
+    ]
+  },
+  {
+    "id": "57594131",
+    "title": "Interim Finance Data Analyst",
+    "best_index": 0.056637148237209146,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3606",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57581042",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56396205",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57508136",
+    "title": "Junior AI Developer",
+    "best_index": 0.007224654432228458,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "240382",
+    "title": "Technical Support Analyst - Remote",
+    "best_index": 0.33929444428518896,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3601",
+      "INFO 2603"
+    ]
+  },
+  {
+    "id": "57512510",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57480055",
+    "title": "Data Engineer",
+    "best_index": 0.06725172985183007,
+    "best_courses": [
+      "INFO 2603",
+      "INFO 2600",
+      "COMP 2601"
+    ]
+  },
+  {
+    "id": "57538129",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57487564",
+    "title": "Data Engineer",
+    "best_index": 0.09182081895130935,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57582301",
+    "title": "Senior Python Engineer - SC Cleared",
+    "best_index": 0.21804528252349292,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3606",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57546964",
+    "title": "Data Engineer",
+    "best_index": 0.19914620287025273,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3608",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "56396142",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56401379",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57492244",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57453418",
+    "title": "Senior Data &amp; AI Engineer - Databricks - London - &#163;90K",
+    "best_index": 0.14455250005894038,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "gramian-consulting-group-aerodynamics-cfd-software-engineering-specialist-msc-phd-9wjj6",
+    "title": "Aerodynamics & CFD Software Engineering Specialist",
+    "best_index": 0.26564348093421947,
+    "best_courses": [
+      "COMP 3611",
+      "COMP 3601",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57572364",
+    "title": "Senior ML Ops Engineer",
+    "best_index": 0.09694156189563836,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3608",
+      "COMP 3611"
+    ]
+  },
+  {
+    "id": "57495902",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "conga-staff-ai-data-scientist-9lbwi",
+    "title": "Staff AI Data Scientist (Remote)",
+    "best_index": 0.09168252559056779,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "citigroup-lead-software-engineer-full-stack-assistant-vice-president-7y0sj",
+    "title": "Lead Software Engineer, Full Stack",
+    "best_index": 0.09071453405409705,
+    "best_courses": [
+      "INFO 3611",
+      "INFO 3604",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "57543455",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57552721",
+    "title": "AI Solutions Engineer \u2013 Retail Technology",
+    "best_index": 0.1934632352270969,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57563839",
+    "title": "Product Data Scientist (Contract)",
+    "best_index": 0.22076579075113073,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3607",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56396162",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "cloudbeds-senior-software-engineer-j7f4o",
+    "title": "Senior Software Engineer, AI",
+    "best_index": 0.09898724994412636,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57556468",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "jobgether-senior-data-scientist-applied-ml-mk1td",
+    "title": "Senior Data Scientist, Applied Machine Learning",
+    "best_index": 0.114117817625729,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "56401345",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "huzzle-ai-engineer-remote-bo9nd",
+    "title": "AI Engineer (Remote)",
+    "best_index": 0.09913977660784574,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 2601",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "h2-analytics-senior-software-engineer-g1m31",
+    "title": "Senior Software Engineer (Remote)",
+    "best_index": 0.0282568267831392,
+    "best_courses": [
+      "INFO 3611",
+      "INFO 2602",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57461695",
+    "title": "AI Adoption Trainer",
+    "best_index": 0.0629720988883546,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3608",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57516755",
+    "title": "Remote AI Response Rater - English Speaker",
+    "best_index": 0.10185235492958537,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3605",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "superhuman-ai-engineer-superhuman-mail-canada-6jxd6",
+    "title": "AI Engineer",
+    "best_index": 0.10767017110802152,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 2601",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57472642",
+    "title": "Software Engineer",
+    "best_index": 0.17288437687723512,
+    "best_courses": [
+      "COMP 3613",
+      "COMP 2606",
+      "INFO 3609"
+    ]
+  },
+  {
+    "id": "basis-technologies-sr-software-engineer-applications-lj0rk",
+    "title": "Senior Software Engineer, Applications",
+    "best_index": 0.033716172044970585,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "jobgether-senior-full-stack-software-engineer-atlas-p1v8d",
+    "title": "Senior Full Stack Software Engineer",
+    "best_index": 0.019541926723254506,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57520336",
+    "title": "Business Analyst / Technical Business Analyst",
+    "best_index": 0.10894872905475868,
+    "best_courses": [
+      "INFO 3608",
+      "COMP 3603",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57560858",
+    "title": "AI Video Editor",
+    "best_index": 0.07741421922362553,
+    "best_courses": [
+      "INFO 3602",
+      "INFO 3600",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "57495931",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57417924",
+    "title": "Data Analyst - SC Cleared",
+    "best_index": 0.46526649663565967,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 2600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57495911",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57567465",
+    "title": "AI Automation Engineer - London",
+    "best_index": 0.023487717452802467,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "55968585",
+    "title": "Business Analyst",
+    "best_index": 0.04942900538670352,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57493189",
+    "title": "Data Engineer",
+    "best_index": 0.12185424353661452,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3602",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57538619",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57561599",
+    "title": "Data Analyst",
+    "best_index": 0.1286376954521995,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "jobgether-data-engineer-data-platform-ai-enabled-nde5o",
+    "title": "Data Engineer, Data Platform",
+    "best_index": 0.03966164166854153,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3611",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "241244",
+    "title": "Technical Support Engineer (In Office) Kingston",
+    "best_index": 0.39489992286339093,
+    "best_courses": [
+      "INFO 3601",
+      "INFO 1600",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57538623",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "loopio-data-engineer-8dwx6",
+    "title": "Data Engineer",
+    "best_index": 0.05302984918036902,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3608",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "jobgether-director-of-data-architecture-y93tc",
+    "title": "Director of Data Architecture",
+    "best_index": 0.026117274732608452,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 3611",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57450842",
+    "title": "Software Engineer",
+    "best_index": 0.1770033768613103,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57554430",
+    "title": "Data Analyst",
+    "best_index": 0.060604729720150734,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 1600",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57561321",
+    "title": "AI Software Engineer  X 2",
+    "best_index": 0.28980317586678395,
+    "best_courses": [
+      "COMP 3613",
+      "COMP 2606",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56395871",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57501846",
+    "title": "Risk and Governance Analyst",
+    "best_index": 0.17698857263830894,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2600",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57470966",
+    "title": "Data Scientist",
+    "best_index": 0.0670042492294394,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3605",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57507296",
+    "title": "Senior Data Analyst",
+    "best_index": 0.07446607108949059,
+    "best_courses": [
+      "COMP 3603",
+      "COMP 3613",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57585837",
+    "title": "Accounts Payable Analyst",
+    "best_index": 0.021898511481795068,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57582216",
+    "title": "Digital Marketing Data Analyst",
+    "best_index": 0.0401780271185695,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57494808",
+    "title": "Business Systems &amp; Data Analyst",
+    "best_index": 0.1788287951456466,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3602",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "241192",
+    "title": "MARITIME POLICY ANALYST, INTEGRATED PROJECT IMPLEMENTATION UNIT (IPIU)",
+    "best_index": 0.2663924326033919,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 2604",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57493133",
+    "title": "AI Engineer - LLM &amp; Agentic Systems",
+    "best_index": 0.11237355064675585,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "manulife-senior-data-scientist-47d1r",
+    "title": "Senior Data Scientist",
+    "best_index": 0.09589343491199642,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "56395880",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57600264",
+    "title": "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+    "best_index": 0.12573142141804416,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "scribd-senior-machine-learning-engineer-premium-discovery-1ouy4",
+    "title": "Senior Machine Learning Engineer, Premium Discovery",
+    "best_index": 0.09466685417177091,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "muck-rack-senior-software-engineer-search-ai-uxkz0",
+    "title": "Senior Software Engineer, Search & AI (Remote)",
+    "best_index": 0.10767673381866827,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57600311",
+    "title": "Junior AI Developer",
+    "best_index": 0.013479884627966031,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57482441",
+    "title": "Data Analyst/Scientist",
+    "best_index": 0.12158708936085559,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57450056",
+    "title": "Sensory &amp; Consumer Scientist",
+    "best_index": 0.05981957062731911,
+    "best_courses": [
+      "COMP 3603",
+      "COMP 3612",
+      "COMP 1601"
+    ]
+  },
+  {
+    "id": "57499995",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57417897",
+    "title": "Data Analyst - SC Cleared",
+    "best_index": 0.46506706936275605,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 2600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57478282",
+    "title": "Lead Engineer, Lead Developer, Full Stack, .NET, C#, React, AI, Claude, Liverpool, Merseyside",
+    "best_index": 0.15049097379957266,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 3608",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57587053",
+    "title": "AI Project Manager",
+    "best_index": 0.10748914900393748,
+    "best_courses": [
+      "INFO 3604",
+      "INFO 3609",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "citigroup-python-ai-engineer-vice-president-fkpms",
+    "title": "AI Engineer (Vice President)",
+    "best_index": 0.04195942412797485,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3608",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57600274",
+    "title": "Trainee Digital Marketing Manager | No experience needed (Ref: 6901)",
+    "best_index": 0.12573142141804416,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57579841",
+    "title": "Digital Manual Business Analyst",
+    "best_index": 0.17677599524757864,
+    "best_courses": [
+      "INFO 2600",
+      "COMP 3603",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57483789",
+    "title": "Credit Analyst / Data Reporting",
+    "best_index": 0.06688936508124178,
+    "best_courses": [
+      "INFO 3604",
+      "INFO 3609",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "charger-logistics-financial-data-analyst-423nh",
+    "title": "Financial Data Analyst",
+    "best_index": 0.20402894052675538,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3604",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "240983",
+    "title": "Marketing Executive",
+    "best_index": 0.2594719653089569,
+    "best_courses": [
+      "INFO 3608",
+      "COMP 3603",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57499746",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "55968479",
+    "title": "Business Analyst",
+    "best_index": 0.04942900538670352,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57478221",
+    "title": "Data Platform Engineer",
+    "best_index": 0.16384051001745037,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57584873",
+    "title": "Senior Data Engineer",
+    "best_index": 0.11930424432666607,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3611",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57507473",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57455495",
+    "title": "Principal Data Engineer",
+    "best_index": 0.27394381099003795,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3605",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57483524",
+    "title": "Senior Data Scientist - Risk",
+    "best_index": 0.07496012381633131,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 1600",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57503075",
+    "title": "Lead Engineer, Lead Developer, JavaScript, Python, Azure, AI, Co-Pilot, City, London",
+    "best_index": 0.13025783080663833,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 2606",
+      "INFO 3605"
+    ]
+  },
+  {
+    "id": "57600369",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57485708",
+    "title": "Data Analyst",
+    "best_index": 0.11916629982786468,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "240994",
+    "title": "Cybersecurity Assessment Lead",
+    "best_index": 0.3412957895674822,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 2604",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57594446",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08354602916002034,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "atlassian-senior-backend-software-engineer-dx-s7l65",
+    "title": "Senior Backend Software Engineer",
+    "best_index": 0.06367631302454217,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57542449",
+    "title": "Data Scientist (Advanced Analytics)",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57533821",
+    "title": "Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57500012",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57538098",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "jobgether-graduate-software-engineer-open-source-and-linux-canonical-ubuntu-jty0h",
+    "title": "Graduate Software Engineer, Open Source and Linux",
+    "best_index": 0.13342472919848694,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "241776",
+    "title": "Sales Development Representative",
+    "best_index": 0.2325695712930427,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57519976",
+    "title": "Data Engineer",
+    "best_index": 0.044042716690758314,
+    "best_courses": [
+      "COMP 2611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56401340",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "jobgether-forward-deployed-agile-software-engineer-wld6r",
+    "title": "Forward Deployed Agile Software Engineer",
+    "best_index": 0.09777743131922684,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57600279",
+    "title": "Trainee Business Analysis Manager | No experience needed (Ref: 8101)",
+    "best_index": 0.16560723258017154,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3605",
+      "COMP 3602"
+    ]
+  },
+  {
+    "id": "57587501",
+    "title": "Systems Data Analyst",
+    "best_index": 0.01852357382596186,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3603",
+      "INFO 3601"
+    ]
+  },
+  {
+    "id": "241923",
+    "title": "Accounting Analyst, General Accounting",
+    "best_index": 0.23374353063928002,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 1600",
+      "INFO 3601"
+    ]
+  },
+  {
+    "id": "56396136",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56401326",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57538085",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57538745",
+    "title": "Senior Technical Learning Specialist - Data &amp; AI",
+    "best_index": 0.05527911877539973,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3603",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57515408",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.02568438458490464,
+    "best_courses": [
+      "INFO 3608",
+      "COMP 3612",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57524622",
+    "title": "Policy Analyst",
+    "best_index": 0.10562959110328766,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 1600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "241884",
+    "title": "Sales & Marketing Executives",
+    "best_index": 0.30411285194128634,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57567226",
+    "title": "Data Researcher",
+    "best_index": 0.10940902933813217,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 1600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "56401296",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "marqeta-senior-software-engineer-card-network-integration-b3fec",
+    "title": "Senior Software Engineer, Card Network Integration",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57499984",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57600237",
+    "title": "Trainee AI Programmer",
+    "best_index": 0.013479884627966031,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57499730",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.06461889805713256,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "citigroup-senior-data-engineer-databricks-aws-fc5wt",
+    "title": "Senior Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "56401287",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57512441",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57485539",
+    "title": "Data Engineer",
+    "best_index": 0.094025159347894,
+    "best_courses": [
+      "INFO 2600",
+      "INFO 3611",
+      "COMP 3613"
+    ]
+  },
+  {
+    "id": "57534173",
+    "title": "Senior Data &amp; AI Engineer",
+    "best_index": 0.05942551482215592,
+    "best_courses": [
+      "INFO 1600",
+      "COMP 3603",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57531781",
+    "title": "Data Engineer",
+    "best_index": 0.13049118360928416,
+    "best_courses": [
+      "COMP 3611",
+      "COMP 1602",
+      "INFO 3606"
+    ]
+  },
+  {
+    "id": "57554808",
+    "title": "Senior AI Engineer",
+    "best_index": 0.10089554517769322,
+    "best_courses": [
+      "COMP 3613",
+      "COMP 3603",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57495835",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57508123",
+    "title": "Junior AI Developer",
+    "best_index": 0.007224654432228458,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "jobgether-mid-data-scientist-t1rno",
+    "title": "Data Scientist",
+    "best_index": 0.10149887521320465,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 2601"
+    ]
+  },
+  {
+    "id": "57600197",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57538644",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "stripe-data-analyst-intern-uill9",
+    "title": "Data Analyst Intern",
+    "best_index": 0.23884456780457547,
+    "best_courses": [
+      "INFO 3608",
+      "COMP 2602",
+      "INFO 2601"
+    ]
+  },
+  {
+    "id": "57528059",
+    "title": "Data Scientist",
+    "best_index": 0.058050552209091034,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3600",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "jobgether-senior-data-scientist-h0oby",
+    "title": "Senior Data Scientist",
+    "best_index": 0.11272746311972759,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "COMP 3602"
+    ]
+  },
+  {
+    "id": "57516552",
+    "title": "AI Automation Engineer",
+    "best_index": 0.14264452977383427,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3613",
+      "COMP 3612"
+    ]
+  },
+  {
+    "id": "57517073",
+    "title": "Snowflake Data Engineer",
+    "best_index": 0.07745539370983448,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3610",
+      "COMP 3612"
+    ]
+  },
+  {
+    "id": "jobgether-senior-staff-software-engineer-builder-platform-0xhf5",
+    "title": "Senior Staff Software Engineer, Builder Platform",
+    "best_index": 0.12022163443641336,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57533803",
+    "title": "Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57447168",
+    "title": "Data Scientist (Contract)",
+    "best_index": 0.0970508549466655,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "241357",
+    "title": "Summit Producer",
+    "best_index": 0.19697422117858493,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 1600",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "jobgether-software-engineer-ai-integrations-d2gnt",
+    "title": "Software Engineer, AI Integrations",
+    "best_index": 0.00833135157690145,
+    "best_courses": [
+      "INFO 2602",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57506456",
+    "title": "Machine Learning Engineer",
+    "best_index": 0.04431876835134134,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57595881",
+    "title": "FP&amp;A Analyst",
+    "best_index": 0.15121175241758053,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2605",
+      "COMP 2605"
+    ]
+  },
+  {
+    "id": "57570266",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57512590",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57538645",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57425043",
+    "title": "Data Scientist",
+    "best_index": 0.07995957058409235,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3612",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57570224",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57499849",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57528053",
+    "title": "Data Engineer",
+    "best_index": 0.020804840048380385,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3605",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57506219",
+    "title": "Senior Data Scientist",
+    "best_index": 0.06896785447469189,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 2603",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57542670",
+    "title": "Senior Embedded Software Engineer",
+    "best_index": 0.20894215842524425,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "ukg-scientifique-des-donn-es-iii-ing-data-scientist-iii-eng-ogdd7",
+    "title": "Data Scientist",
+    "best_index": 0.1037206164699959,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3605",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "56395874",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57598020",
+    "title": "Data Analyst",
+    "best_index": 0.0118869376787076,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 3604",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57512672",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57502469",
+    "title": "Data Analyst Coach / Assessor",
+    "best_index": 0.008142012516336661,
+    "best_courses": [
+      "INFO 2602",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57572550",
+    "title": "Data Engineer",
+    "best_index": 0.2218368523754965,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56401387",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57531265",
+    "title": "Lead Data &amp; AI Architect",
+    "best_index": 0.036293449975901726,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3613",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57584820",
+    "title": "Principal Architect \u2013 AI",
+    "best_index": 0.12650203466112955,
+    "best_courses": [
+      "INFO 3604",
+      "INFO 2600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57563759",
+    "title": "Insight Analyst - Data",
+    "best_index": 0.05799771294633373,
+    "best_courses": [
+      "INFO 2601",
+      "INFO 3605",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "pointclickcare-intermediate-software-engineer-bll0t",
+    "title": "Software Engineer",
+    "best_index": 0.009834548875181709,
+    "best_courses": [
+      "INFO 3611",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57559250",
+    "title": "Senior Delivery Consultant Data &amp; AI",
+    "best_index": 0.049750564787680376,
+    "best_courses": [
+      "COMP 3610",
+      "COMP 3607",
+      "INFO 2600"
+    ]
+  },
+  {
+    "id": "57518325",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.14051989135036286,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57581071",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "56396341",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "56396127",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57518444",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57515128",
+    "title": "Data Science Trainee",
+    "best_index": 0.05884072833590617,
+    "best_courses": [
+      "COMP 2605",
+      "INFO 3607",
+      "COMP 3612"
+    ]
+  },
+  {
+    "id": "57531097",
+    "title": "Senior Data &amp; AI Engineer",
+    "best_index": 0.044738633871619235,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3610",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "saputo-intern-trade-promotion-management-business-and-data-analyst-51dq8",
+    "title": "Intern, Trade Promotion Management Business and Data Analyst",
+    "best_index": 0.22951680156520005,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3600",
+      "COMP 3603"
+    ]
+  },
+  {
+    "id": "57586392",
+    "title": "Data Engineer",
+    "best_index": 0.06646996318427573,
+    "best_courses": [
+      "COMP 3610",
+      "INFO 2600",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "241352",
+    "title": "Trade Representative - Kingston & St. Andrew, St. Ann , St. James",
+    "best_index": 0.20163911247502653,
+    "best_courses": [
+      "COMP 2606",
+      "INFO 3608",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57499691",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "jobgether-staff-software-engineer-frontend-decisions-orchestration-rqqkd",
+    "title": "Staff Software Engineer, Frontend",
+    "best_index": 0.146739130983854,
+    "best_courses": [
+      "INFO 3604",
+      "INFO 1601",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "56396203",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57592468",
+    "title": "AI Business Solutions Analyst",
+    "best_index": 0.13987453984797718,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3600",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57543395",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "amazon-senior-software-engineer-demand-forecasting-guidance-1dapo",
+    "title": "Senior Software Engineer, Demand Forecasting & Guidance (Remote)",
+    "best_index": 0.1120698103389643,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57512431",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.007224654432228458,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 3604",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57589665",
+    "title": "Data Platform Manager",
+    "best_index": 0.04139280050076543,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "56396344",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57496339",
+    "title": "Contract MLOps Engineer - Outside IR35",
+    "best_index": 0.03176870791361336,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 3600",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57474263",
+    "title": "Senior Data Scientist, MMM",
+    "best_index": 0.13708270871245204,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57388187",
+    "title": "Business Analyst",
+    "best_index": 0.05018198797909417,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57499978",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57521714",
+    "title": "FP&amp;A Analyst (Fixed Term Contract)",
+    "best_index": 0.15984018562978702,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57481366",
+    "title": "Data Scientist",
+    "best_index": 0.0703990297186853,
+    "best_courses": [
+      "COMP 3602",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "56396209",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "241394",
+    "title": "REGIONAL BUSINESS DEVELOPMENT MANAGER",
+    "best_index": 0.2911487220268541,
+    "best_courses": [
+      "INFO 3608",
+      "INFO 3600",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57600332",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.08793150769514266,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3607"
+    ]
+  },
+  {
+    "id": "57533390",
+    "title": "Data and AI Client Engagement Lead",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57585642",
+    "title": "Trainee Data Analyst",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "jobgether-senior-staff-software-engineer-tech-lead-rl0yo",
+    "title": "Software Engineer, Tech Lead",
+    "best_index": 0.10793282457435165,
+    "best_courses": [
+      "COMP 3608",
+      "INFO 2602",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57488044",
+    "title": "Data Scientist",
+    "best_index": 0.08890957779580747,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57558264",
+    "title": "Data Engineer",
+    "best_index": 0.05446231322350145,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57538629",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "citigroup-software-engineer-0bdga",
+    "title": "Software Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57492938",
+    "title": "Finance Analyst",
+    "best_index": 0.11258321085664642,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 2600",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57452721",
+    "title": "Senior Data Engineer",
+    "best_index": 0.09549856125295546,
+    "best_courses": [
+      "INFO 3611",
+      "INFO 3600",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "56396332",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57505368",
+    "title": "Business Analyst - Data",
+    "best_index": 0.07580389172830253,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3605",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57512667",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "56396160",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57453446",
+    "title": "Senior Data &amp; AI Engineer",
+    "best_index": 0.044738633871619235,
+    "best_courses": [
+      "INFO 3600",
+      "COMP 3610",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57494818",
+    "title": "AI Engineer",
+    "best_index": 0.017899450443492688,
+    "best_courses": [
+      "COMP 3603",
+      "INFO 3601",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57474378",
+    "title": "Senior Data Analyst",
+    "best_index": 0.09289153763811799,
+    "best_courses": [
+      "COMP 3605",
+      "INFO 3600",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57535662",
+    "title": "Marketing Analyst (EMEA)",
+    "best_index": 0.13273216042386177,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3608",
+      "COMP 3607"
+    ]
+  },
+  {
+    "id": "57162422",
+    "title": "AI Engineer",
+    "best_index": 0.14237492065457782,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3612",
+      "COMP 3610"
+    ]
+  },
+  {
+    "id": "57487679",
+    "title": "Data Quality Engineer",
+    "best_index": 0.12982644500075696,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3610",
+      "COMP 2603"
+    ]
+  },
+  {
+    "id": "jobgether-staff-data-scientist-ads-ai-native-lnsti",
+    "title": "Staff Data Scientist, Ads",
+    "best_index": 0.10750651187729658,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "very-llc-software-engineering-team-lead-canada-fte-rstqv",
+    "title": "Software Engineering Team Lead (Remote)",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "241934",
+    "title": "Accounts Analyst",
+    "best_index": 0.2922248742294536,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3601",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57591971",
+    "title": "Mobile Telecom Network Engineer",
+    "best_index": 0.20751891386374074,
+    "best_courses": [
+      "COMP 3606",
+      "INFO 3606",
+      "INFO 3605"
+    ]
+  },
+  {
+    "id": "57556685",
+    "title": "Junior AI Developer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57584860",
+    "title": "Data Engineer",
+    "best_index": 0.0914971800636165,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 3605",
+      "INFO 3600"
+    ]
+  },
+  {
+    "id": "57516754",
+    "title": "Work From Home AI Content Reviewer - English",
+    "best_index": 0.10185235492958537,
+    "best_courses": [
+      "INFO 3604",
+      "COMP 3605",
+      "COMP 2606"
+    ]
+  },
+  {
+    "id": "57482050",
+    "title": "Analyst",
+    "best_index": 0.0825655895668848,
+    "best_courses": [
+      "INFO 3600",
+      "INFO 3609",
+      "INFO 3610"
+    ]
+  },
+  {
+    "id": "57499997",
+    "title": "Lead Data Engineer",
+    "best_index": 0.08566299348969468,
+    "best_courses": [
+      "COMP 3612",
+      "COMP 3610",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57505017",
+    "title": "Trainee Field Service Engineer",
+    "best_index": 0.034305087303239355,
+    "best_courses": [
+      "INFO 3606",
+      "COMP 1600",
+      "COMP3604"
+    ]
+  },
+  {
+    "id": "57592919",
+    "title": "Solutions Analyst",
+    "best_index": 0.06394132018075287,
+    "best_courses": [
+      "INFO 1600",
+      "INFO 3606",
+      "INFO 3611"
+    ]
+  },
+  {
+    "id": "57540596",
+    "title": "Senior Data Engineer",
+    "best_index": 0.0,
+    "best_courses": [
+      "COMP 1600",
+      "COMP3604",
+      "INFO 1600"
+    ]
+  },
+  {
+    "id": "57499853",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.017150948099113914,
+    "best_courses": [
+      "INFO 3611",
+      "COMP 3610",
+      "COMP 3605"
+    ]
+  },
+  {
+    "id": "57572482",
+    "title": "AI Engineer",
+    "best_index": 0.11286032882907715,
+    "best_courses": [
+      "INFO 3606",
+      "INFO 2602",
+      "INFO 3608"
+    ]
+  },
+  {
+    "id": "56401324",
+    "title": "Trainee Ai Engineer",
+    "best_index": 0.07657625278537787,
+    "best_courses": [
+      "COMP 3608",
+      "COMP 3612",
+      "INFO 3604"
+    ]
+  },
+  {
+    "id": "57451546",
+    "title": "Contract Data Scientist",
+    "best_index": 0.027411596832014298,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "COMP 1600"
+    ]
+  },
+  {
+    "id": "57538096",
+    "title": "Data Analyst Trainee",
+    "best_index": 0.13446960264577762,
+    "best_courses": [
+      "COMP 3605",
+      "COMP 3610",
+      "INFO 3602"
+    ]
+  },
+  {
+    "id": "57499723",
+    "title": "Trainee AI Engineer",
+    "best_index": 0.06455025875506025,
+    "best_courses": [
+      "COMP 3612",
+      "INFO 3608",
+      "COMP 3608"
+    ]
+  },
+  {
+    "id": "57582456",
+    "title": "Software Engineer",
+    "best_index": 0.1756312612097637,
+    "best_courses": [
+      "COMP 3613",
+      "INFO 2600",
+      "INFO 2605"
+    ]
+  },
+  {
+    "id": "57582278",
+    "title": "AI Software Engineer",
+    "best_index": 0.04439540490146162,
+    "best_courses": [
+      "COMP 3613",
+      "COMP 2606",
+      "INFO 2604"
+    ]
+  }
+]

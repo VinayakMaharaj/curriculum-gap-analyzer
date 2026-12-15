@@ -20,6 +20,13 @@ as the course is with itself):
     L = mean F over (course, unrelated job) pairs
     U = mean split-half F over courses
 
+Three score variants are computed in one run and each is validated (AUC of
+target vs unrelated jobs, averaged over courses):
+    f    : symmetric best-match F above (penalises length and generic text)
+    cov  : job-to-course coverage, mean over job chunks of max cosine to the course
+    topk : mean of the top 10% best-matched job chunks (ignores unrelated filler)
+--primary auto picks the variant with the highest mean AUC and reports all three.
+
 Also computes the impact analysis: how much of each job posting the whole
 curriculum fails to cover, and which requirement terms are most often uncovered.
 
@@ -195,6 +202,16 @@ def pair_f(a, b):
     return P, R, f_from(P, R)
 
 
+MODES = ["f", "cov", "topk"]
+TOPK_FRAC = 0.10
+
+
+def agg_topk(row_max):
+    n = len(row_max)
+    k = min(n, max(3, int(np.ceil(TOPK_FRAC * n))))
+    return float(np.sort(row_max)[-k:].mean())
+
+
 class JobBlock:
     """All job chunks stacked once, so one matmul scores a course against every job."""
 
@@ -208,7 +225,7 @@ class JobBlock:
         self.starts = np.concatenate([[0], np.cumsum(self.counts)[:-1]])
 
     def score_against(self, cmat):
-        """Per-job P, R, F against one course (or whole curriculum) chunk matrix."""
+        """Per-job scores against one course (or whole curriculum) chunk matrix."""
         s = sim(self.mat, cmat)                                    # (all job chunks, n_c)
         nz = self.counts > 0
         st = self.starts[nz]
@@ -217,17 +234,26 @@ class JobBlock:
         R = np.zeros(len(self.jobs))
         P[nz] = np.add.reduceat(row_max, st) / self.counts[nz]
         R[nz] = np.maximum.reduceat(s, st, axis=0).mean(axis=1)
-        return P, R, f_from(P, R), row_max
+        topk = np.zeros(len(self.jobs))
+        for j in np.flatnonzero(nz):
+            topk[j] = agg_topk(row_max[self.starts[j]:self.starts[j] + self.counts[j]])
+        return {"f": f_from(P, R), "cov": P, "topk": topk, "row_max": row_max}
 
 
 def split_half(cmat, rng, reps):
+    """Random split of a course's own chunks; returns the mean score per variant."""
     n = cmat.shape[0]
-    vals = []
+    acc = {m: [] for m in MODES}
     for _ in range(reps):
         idx = rng.permutation(n)
         h = n // 2
-        vals.append(pair_f(cmat[idx[:h]], cmat[idx[h:2 * h]])[2])
-    return float(np.mean(vals))
+        s = sim(cmat[idx[:h]], cmat[idx[h:2 * h]])
+        rm = s.max(axis=1)
+        P, R = rm.mean(), s.max(axis=0).mean()
+        acc["f"].append(f_from(P, R))
+        acc["cov"].append(P)
+        acc["topk"].append(agg_topk(rm))
+    return {m: float(np.mean(v)) for m, v in acc.items()}
 
 
 def boot_ci(x, reps=2000, seed=0):
@@ -253,6 +279,11 @@ def main():
     ap.add_argument("--n-jobs", type=int, default=500)
     ap.add_argument("--n-unrelated", type=int, default=500)
     ap.add_argument("--embed", choices=["auto", "sbert", "tfidf"], default="auto")
+    ap.add_argument("--primary", choices=["auto"] + MODES, default="auto",
+                    help="score variant used for the calibrated index; auto = highest mean AUC")
+    ap.add_argument("--uncovered-pct", type=int, default=75,
+                    help="percentile of unrelated-job chunk max-similarity below which a job "
+                         "chunk counts as uncovered (50/75/95 are all reported)")
     ap.add_argument("--splits", type=int, default=30)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--out", default=str(DEFAULT_OUT))
@@ -288,35 +319,58 @@ def main():
         co["mat"] = backend.encode(co["all"])
     cur_mat = vstack([co["mat"] for co in courses])
     jb_t, jb_u = JobBlock(backend, target), JobBlock(backend, unrel)
+    nc = len(courses)
 
     rng = np.random.default_rng(args.seed)
 
-    # upper bound
-    upper_split, upper_oc = {}, {}
+    # upper bound, all variants
+    upper_split = {m: {} for m in MODES}
+    upper_oc = {}
     for co in courses:
         if len(co["all"]) >= 8:
-            upper_split[co["code"]] = split_half(co["mat"], rng, args.splits)
+            res = split_half(co["mat"], rng, args.splits)
+            for m in MODES:
+                upper_split[m][co["code"]] = res[m]
         if len(co["outcomes"]) >= 3 and len(co["content"]) >= 3:
             upper_oc[co["code"]] = pair_f(backend.encode(co["outcomes"]),
                                           backend.encode(co["content"]))[2]
-    U = float(np.mean(list(upper_split.values())))
 
-    # lower and middle
-    F_mid = np.full((len(courses), len(target)), np.nan)
-    F_low = np.full((len(courses), len(unrel)), np.nan)
+    # lower and middle, all variants
+    M_t = {m: np.full((nc, len(target)), np.nan) for m in MODES}
+    M_u = {m: np.full((nc, len(unrel)), np.nan) for m in MODES}
     for i, co in enumerate(courses):
-        F_mid[i] = jb_t.score_against(co["mat"])[2]
-        F_low[i] = jb_u.score_against(co["mat"])[2]
-    F_mid[:, ~jb_t.ok] = np.nan
-    F_low[:, ~jb_u.ok] = np.nan
-    L = float(np.nanmean(F_low))
-    M = float(np.nanmean(F_mid))
+        rt, ru = jb_t.score_against(co["mat"]), jb_u.score_against(co["mat"])
+        for m in MODES:
+            M_t[m][i], M_u[m][i] = rt[m], ru[m]
+    for m in MODES:
+        M_t[m][:, ~jb_t.ok] = np.nan
+        M_u[m][:, ~jb_u.ok] = np.nan
+
+    # per-variant validity (AUC) and bounds
+    def course_aucs(m):
+        return [auc(M_t[m][i][~np.isnan(M_t[m][i])], M_u[m][i][~np.isnan(M_u[m][i])])
+                for i in range(nc)]
+    aucs = {m: course_aucs(m) for m in MODES}
+    stats = {}
+    for m in MODES:
+        U_m = float(np.mean(list(upper_split[m].values())))
+        L_m = float(np.nanmean(M_u[m]))
+        M_m = float(np.nanmean(M_t[m]))
+        idx_m = np.clip((M_t[m] - L_m) / max(U_m - L_m, EPS), 0, 1)
+        stats[m] = {"upper": U_m, "lower": L_m, "middle": M_m,
+                    "mean_auc": float(np.mean(aucs[m])),
+                    "median_auc": float(np.median(aucs[m])),
+                    "courses_auc_above_0.6": int(sum(a > 0.6 for a in aucs[m])),
+                    "index_mean": float(np.nanmean(idx_m))}
+    primary = args.primary if args.primary != "auto" else max(MODES, key=lambda m: stats[m]["mean_auc"])
+    print(f"Primary score variant: {primary}")
+
+    U, L, M = stats[primary]["upper"], stats[primary]["lower"], stats[primary]["middle"]
+    F_mid, F_low = M_t[primary], M_u[primary]
     if U <= L:
         print(f"[WARN] upper bound ({U:.3f}) is not above lower bound ({L:.3f}); "
               "calibrated index is not meaningful.")
-
-    idx = lambda f: np.clip((f - L) / max(U - L, EPS), 0, 1)
-    I_mid = idx(F_mid)
+    I_mid = np.clip((F_mid - L) / max(U - L, EPS), 0, 1)
 
     # per course table
     per_course = []
@@ -325,11 +379,12 @@ def main():
         top = np.argsort(-np.nan_to_num(F_mid[i], nan=-1))[:3]
         per_course.append({
             "course": co["code"], "n_chunks": len(co["all"]),
-            "upper_split_half": upper_split.get(co["code"]),
+            "upper_split_half": upper_split[primary].get(co["code"]),
             "upper_outcomes_vs_content": upper_oc.get(co["code"]),
             "lower_mean": float(neg.mean()), "mid_mean": float(pos.mean()),
             "index_mid_mean": float(np.nanmean(I_mid[i])),
-            "auc_target_vs_unrelated": auc(pos, neg),
+            "auc_target_vs_unrelated": aucs[primary][i],
+            "auc_by_variant": {m: aucs[m][i] for m in MODES},
             "top_jobs": [target[j]["title"] for j in top],
         })
 
@@ -344,30 +399,40 @@ def main():
                         "best_courses": [courses[k]["code"] for k in order]})
 
     # curriculum-level coverage and impact analysis
-    _, _, _, rowmax_t = jb_t.score_against(cur_mat)
-    _, _, _, rowmax_u = jb_u.score_against(cur_mat)
+    rowmax_t = jb_t.score_against(cur_mat)["row_max"]
+    rowmax_u = jb_u.score_against(cur_mat)["row_max"]
     Pcov_t = np.add.reduceat(rowmax_t, jb_t.starts[jb_t.counts > 0]) / jb_t.counts[jb_t.counts > 0]
     Pcov_u = np.add.reduceat(rowmax_u, jb_u.starts[jb_u.counts > 0]) / jb_u.counts[jb_u.counts > 0]
     cov_p95 = float(np.percentile(Pcov_u, 95))
-    chunk_tau = float(np.percentile(rowmax_u, 95))
-    uncovered_frac_per_job = []
-    unc_docs, all_docs = [], []
-    pos_ = 0
-    for j, job in enumerate(target):
-        n = jb_t.counts[j]
-        if n == 0:
-            continue
-        rm = rowmax_t[jb_t.starts[j]:jb_t.starts[j] + n]
-        unc = [c for c, r in zip(job["chunks"], rm) if r <= chunk_tau]
-        uncovered_frac_per_job.append(len(unc) / n)
-        unc_docs.append(unc)
-        all_docs.append(job["chunks"])
+    cov_auc = auc(Pcov_t, Pcov_u)
+
+    def uncovered(pct):
+        tau = float(np.percentile(rowmax_u, pct))
+        fracs, unc_docs, all_docs = [], [], []
+        for j, job in enumerate(target):
+            n = jb_t.counts[j]
+            if n == 0:
+                continue
+            rm = rowmax_t[jb_t.starts[j]:jb_t.starts[j] + n]
+            unc = [c for c, r in zip(job["chunks"], rm) if r <= tau]
+            fracs.append(len(unc) / n)
+            unc_docs.append(unc)
+            all_docs.append(job["chunks"])
+        return tau, float(np.mean(fracs)), unc_docs, all_docs
+
+    unc_by_pct = {}
+    for p in (50, 75, 95):
+        tau, share, _, _ = uncovered(p)
+        unc_by_pct[str(p)] = {"threshold": tau, "mean_share_uncovered": share}
+    chunk_tau, unc_share, unc_docs, all_docs = uncovered(args.uncovered_pct)
     top_terms = uncovered_terms(unc_docs, all_docs)
 
     summary = {
-        "backend": backend.name, "n_courses": len(courses),
+        "backend": backend.name, "n_courses": nc,
         "n_target_jobs": int(jb_t.ok.sum()), "n_unrelated_jobs": int(jb_u.ok.sum()),
-        "upper_bound_split_half": {"mean": U, "ci95_over_courses": boot_ci(list(upper_split.values()))},
+        "primary_variant": primary,
+        "variants": stats,
+        "upper_bound_split_half": {"mean": U, "ci95_over_courses": boot_ci(list(upper_split[primary].values()))},
         "upper_bound_outcomes_vs_content_mean": float(np.mean(list(upper_oc.values()))) if upper_oc else None,
         "upper_bound_identity": 1.0,
         "lower_bound": {"mean": L, "ci95_over_pairs": boot_ci(F_low[~np.isnan(F_low)].ravel()[::20])},
@@ -376,14 +441,17 @@ def main():
                                  "median": float(np.nanmedian(I_mid)),
                                  "p90": float(np.nanpercentile(I_mid, 90))},
         "mean_best_course_index_per_job": float(np.mean([p["best_index"] for p in per_job])),
-        "mean_auc_target_vs_unrelated": float(np.mean([p["auc_target_vs_unrelated"] for p in per_course])),
+        "mean_auc_target_vs_unrelated": stats[primary]["mean_auc"],
         "impact": {
             "curriculum_coverage_target_mean": float(Pcov_t.mean()),
             "curriculum_coverage_unrelated_mean": float(Pcov_u.mean()),
+            "curriculum_coverage_auc_target_vs_unrelated": cov_auc,
             "coverage_unrelated_p95": cov_p95,
             "share_target_jobs_not_above_unrelated_p95": float((Pcov_t <= cov_p95).mean()),
+            "uncovered_percentile_used": args.uncovered_pct,
             "uncovered_chunk_threshold": chunk_tau,
-            "mean_share_of_requirement_text_uncovered": float(np.mean(uncovered_frac_per_job)),
+            "mean_share_of_requirement_text_uncovered": unc_share,
+            "uncovered_share_by_percentile": unc_by_pct,
             "top_uncovered_terms": top_terms,
         },
     }
@@ -392,16 +460,16 @@ def main():
     (out / "per_job.json").write_text(json.dumps(per_job, indent=2))
     np.save(out / "F_mid.npy", F_mid)
     np.save(out / "F_low.npy", F_low)
-    make_figure(out, upper_split, F_low, F_mid, I_mid, courses)
+    make_figure(out, upper_split[primary], F_low, F_mid, I_mid, courses)
     print_report(summary, per_course)
 
     if args.wandb:
         import wandb
-        run = wandb.init(project="curriculum-gap-analyzer", name=f"alignment-bounds-{backend.name}",
-                         config=vars(args))
-        flat = {"upper": U, "lower": L, "middle": M,
+        run = wandb.init(project="curriculum-gap-analyzer",
+                         name=f"alignment-bounds-{backend.name}-{primary}", config=vars(args))
+        flat = {"upper": U, "lower": L, "middle": M, "mean_auc": stats[primary]["mean_auc"],
                 "index_mid_mean": summary["calibrated_index_mid"]["mean"],
-                "uncovered_share": summary["impact"]["mean_share_of_requirement_text_uncovered"]}
+                "uncovered_share": unc_share}
         run.log(flat)
         run.log({"alignment_figure": wandb.Image(str(out / "alignment_bounds.png"))})
         run.finish()
@@ -463,19 +531,25 @@ def make_figure(out, upper_split, F_low, F_mid, I_mid, courses):
 
 
 def print_report(s, per_course):
-    print("\n══ Alignment bounds ══════════════════════════════")
+    print("\n== Alignment bounds ==============================")
     print(f" backend                 : {s['backend']}")
+    print(" score variants (validity = mean per-course AUC, target > unrelated):")
+    print(f"   {'variant':6} {'upper':>7} {'middle':>7} {'lower':>7} {'meanAUC':>8} {'medAUC':>7} {'courses>0.6':>12} {'index':>7}")
+    for m, v in s["variants"].items():
+        flag = "  <- primary" if m == s["primary_variant"] else ""
+        print(f"   {m:6} {v['upper']:7.3f} {v['middle']:7.3f} {v['lower']:7.3f} {v['mean_auc']:8.3f} "
+              f"{v['median_auc']:7.3f} {v['courses_auc_above_0.6']:12d} {v['index_mean']:7.3f}{flag}")
     print(f" UPPER  split-half       : {s['upper_bound_split_half']['mean']:.3f}  CI {np.round(s['upper_bound_split_half']['ci95_over_courses'], 3)}")
     print(f" UPPER  outcomes-vs-cont.: {s['upper_bound_outcomes_vs_content_mean']}")
     print(f" MIDDLE course vs target : {s['middle']['mean']:.3f}  CI {np.round(s['middle']['ci95_over_pairs'], 3)}")
     print(f" LOWER  course vs unrel. : {s['lower_bound']['mean']:.3f}  CI {np.round(s['lower_bound']['ci95_over_pairs'], 3)}")
     print(f" calibrated index (mid)  : {s['calibrated_index_mid']}")
-    print(f" mean AUC target>unrel.  : {s['mean_auc_target_vs_unrelated']:.3f}")
     i = s["impact"]
-    print(f" curriculum coverage     : target {i['curriculum_coverage_target_mean']:.3f} vs unrelated {i['curriculum_coverage_unrelated_mean']:.3f}")
+    print(f" curriculum coverage     : target {i['curriculum_coverage_target_mean']:.3f} vs unrelated {i['curriculum_coverage_unrelated_mean']:.3f}  (AUC {i['curriculum_coverage_auc_target_vs_unrelated']:.3f})")
     print(f" target jobs not above unrelated p95 : {100 * i['share_target_jobs_not_above_unrelated_p95']:.1f}%")
-    print(f" requirement text uncovered (mean)    : {100 * i['mean_share_of_requirement_text_uncovered']:.1f}%")
-    print(" top uncovered terms:", [t["term"] for t in i["top_uncovered_terms"][:12]])
+    print(" requirement text uncovered by threshold percentile:",
+          {k: round(100 * v['mean_share_uncovered'], 1) for k, v in i["uncovered_share_by_percentile"].items()}, "(%)")
+    print(f" terms below use p{i['uncovered_percentile_used']}:", [t["term"] for t in i["top_uncovered_terms"][:12]])
     best = sorted(per_course, key=lambda r: -r["index_mid_mean"])
     print(" best 5 courses :", [(r["course"], round(r["index_mid_mean"], 3)) for r in best[:5]])
     print(" worst 5 courses:", [(r["course"], round(r["index_mid_mean"], 3)) for r in best[-5:]])

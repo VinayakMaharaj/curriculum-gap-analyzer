@@ -1,0 +1,662 @@
+[
+  {
+    "course": "COMP 1600",
+    "n_chunks": 93,
+    "upper_split_half": 0.21386160948267072,
+    "upper_outcomes_vs_content": 0.21052453442202215,
+    "lower_mean": 0.013443385661629725,
+    "mid_mean": 0.010259333993996984,
+    "index_mid_mean": 0.006966293332595976,
+    "auc_target_vs_unrelated": 0.424374943450855,
+    "top_jobs": [
+      "Technical Support Analyst - Remote",
+      "Technical Support Engineer (In Office) Kingston",
+      "Cybersecurity Analyst"
+    ]
+  },
+  {
+    "course": "COMP 1601",
+    "n_chunks": 28,
+    "upper_split_half": 0.26689961593060146,
+    "upper_outcomes_vs_content": 0.36410816065271406,
+    "lower_mean": 0.010395055748753516,
+    "mid_mean": 0.008558963432013872,
+    "index_mid_mean": 0.0063927664228760435,
+    "auc_target_vs_unrelated": 0.41892252874850816,
+    "top_jobs": [
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Monitoring and Data Analyst (Solar)"
+    ]
+  },
+  {
+    "course": "COMP 1602",
+    "n_chunks": 57,
+    "upper_split_half": 0.3253282272262465,
+    "upper_outcomes_vs_content": 0.23857377603879204,
+    "lower_mean": 0.007759497124232305,
+    "mid_mean": 0.006957041303862271,
+    "index_mid_mean": 0.0018897008826322666,
+    "auc_target_vs_unrelated": 0.44999763032154383,
+    "top_jobs": [
+      "Data Engineer",
+      "Data Analyst Intern",
+      "Aerodynamics & CFD Software Engineering Specialist"
+    ]
+  },
+  {
+    "course": "COMP 1603",
+    "n_chunks": 37,
+    "upper_split_half": 0.24826234984259787,
+    "upper_outcomes_vs_content": 0.12411222460481725,
+    "lower_mean": 0.010724344730481688,
+    "mid_mean": 0.011277621319622507,
+    "index_mid_mean": 0.00890267856612196,
+    "auc_target_vs_unrelated": 0.5138022998806544,
+    "top_jobs": [
+      "Technical Support Analyst - Remote",
+      "Technical Support Engineer (In Office) Kingston",
+      "Cybersecurity Assessment Lead"
+    ]
+  },
+  {
+    "course": "COMP 1604",
+    "n_chunks": 60,
+    "upper_split_half": 0.31907724167604296,
+    "upper_outcomes_vs_content": 0.2894877384798054,
+    "lower_mean": 0.012020617722386684,
+    "mid_mean": 0.006895519048816839,
+    "index_mid_mean": 0.0027722504588836667,
+    "auc_target_vs_unrelated": 0.3136894170160147,
+    "top_jobs": [
+      "SALES REPRESENTATIVE,",
+      "Technical Support Analyst - Remote",
+      "Facey RX - Sales Representative - Kingston& St. Andrew, St. Catherine, St. Ann, St. James"
+    ]
+  },
+  {
+    "course": "COMP 2601",
+    "n_chunks": 53,
+    "upper_split_half": 0.23820657474119514,
+    "upper_outcomes_vs_content": 0.2777259473890837,
+    "lower_mean": 0.011702978964112803,
+    "mid_mean": 0.010808958956166482,
+    "index_mid_mean": 0.008882528742965893,
+    "auc_target_vs_unrelated": 0.4626237079866781,
+    "top_jobs": [
+      "Technical Support Analyst - Remote",
+      "Technical Support Engineer (In Office) Kingston",
+      "SALES REPRESENTATIVE,"
+    ]
+  },
+  {
+    "course": "COMP 2602",
+    "n_chunks": 50,
+    "upper_split_half": 0.23560242365868256,
+    "upper_outcomes_vs_content": 0.16741990022715172,
+    "lower_mean": 0.013612965453572093,
+    "mid_mean": 0.010860427968871506,
+    "index_mid_mean": 0.009481727792703768,
+    "auc_target_vs_unrelated": 0.394224016475728,
+    "top_jobs": [
+      "Technical Support Analyst - Remote",
+      "Technical Support Engineer (In Office) Kingston",
+      "Data Analyst Intern"
+    ]
+  },
+  {
+    "course": "COMP 2603",
+    "n_chunks": 73,
+    "upper_split_half": 0.22449561045738806,
+    "upper_outcomes_vs_content": 0.1482665820324895,
+    "lower_mean": 0.012212680825894563,
+    "mid_mean": 0.009698397659111315,
+    "index_mid_mean": 0.009151815239598115,
+    "auc_target_vs_unrelated": 0.4093447192792731,
+    "top_jobs": [
+      "Senior Embedded Software Engineer",
+      "Lead Software Engineer, Platform and Delivery",
+      "Data Analyst"
+    ]
+  },
+  {
+    "course": "COMP 2604",
+    "n_chunks": 87,
+    "upper_split_half": 0.23906415070167322,
+    "upper_outcomes_vs_content": 0.14867018748268024,
+    "lower_mean": 0.016514160882886826,
+    "mid_mean": 0.01040904911509506,
+    "index_mid_mean": 0.009662055527218666,
+    "auc_target_vs_unrelated": 0.3642066531954037,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Security Coordinator",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "COMP 2605",
+    "n_chunks": 30,
+    "upper_split_half": 0.23493927257187838,
+    "upper_outcomes_vs_content": 0.3201720008833815,
+    "lower_mean": 0.011804123659775251,
+    "mid_mean": 0.012255161674740821,
+    "index_mid_mean": 0.012473135148052683,
+    "auc_target_vs_unrelated": 0.49604048272504403,
+    "top_jobs": [
+      "Data Analyst",
+      "Lead Software Engineer, Platform and Delivery",
+      "Security Coordinator"
+    ]
+  },
+  {
+    "course": "COMP 2606",
+    "n_chunks": 55,
+    "upper_split_half": 0.26058873782215114,
+    "upper_outcomes_vs_content": 0.13799035265035647,
+    "lower_mean": 0.015966607170089877,
+    "mid_mean": 0.013294746522607735,
+    "index_mid_mean": 0.020677811201428597,
+    "auc_target_vs_unrelated": 0.3884118414986708,
+    "top_jobs": [
+      "Senior Embedded Software Engineer",
+      "Snr. Civil Engineer",
+      "Retail and Commercial & Industrial Engineer"
+    ]
+  },
+  {
+    "course": "COMP 2611",
+    "n_chunks": 36,
+    "upper_split_half": 0.30477406412256275,
+    "upper_outcomes_vs_content": 0.3801216828427276,
+    "lower_mean": 0.010677942752695761,
+    "mid_mean": 0.010325116809856176,
+    "index_mid_mean": 0.006065365126889729,
+    "auc_target_vs_unrelated": 0.47786504896617393,
+    "top_jobs": [
+      "Data Analyst Intern",
+      "Trade Representative - Kingston & St. Andrew, St. Ann , St. James",
+      "Cybersecurity Assessment Lead"
+    ]
+  },
+  {
+    "course": "COMP 3601",
+    "n_chunks": 39,
+    "upper_split_half": 0.23682384731013356,
+    "upper_outcomes_vs_content": 0.25539373648322145,
+    "lower_mean": 0.010955790658021129,
+    "mid_mean": 0.00837053156853212,
+    "index_mid_mean": 0.008515822735413821,
+    "auc_target_vs_unrelated": 0.37921533483556585,
+    "top_jobs": [
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Artificial Intelligence (AI) Lead"
+    ]
+  },
+  {
+    "course": "COMP 3602",
+    "n_chunks": 18,
+    "upper_split_half": 0.26902739351535565,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.009649196501264161,
+    "mid_mean": 0.009906132658025557,
+    "index_mid_mean": 0.009393318079733374,
+    "auc_target_vs_unrelated": 0.49814734229789875,
+    "top_jobs": [
+      "Graduate Software Developer - Hybrid",
+      "Senior Machine Learning Engineer",
+      "Data Analyst Intern"
+    ]
+  },
+  {
+    "course": "COMP 3603",
+    "n_chunks": 69,
+    "upper_split_half": 0.2716723904625203,
+    "upper_outcomes_vs_content": 0.16477811846042154,
+    "lower_mean": 0.019376215796463418,
+    "mid_mean": 0.01263052647867412,
+    "index_mid_mean": 0.01620225998389598,
+    "auc_target_vs_unrelated": 0.34892868991249426,
+    "top_jobs": [
+      "Data Analyst",
+      "Intern, Trade Promotion Management Business and Data Analyst",
+      "Technical Support Engineer (In Office) Kingston"
+    ]
+  },
+  {
+    "course": "COMP 3605",
+    "n_chunks": 44,
+    "upper_split_half": 0.3532400968720388,
+    "upper_outcomes_vs_content": 0.34928821903695445,
+    "lower_mean": 0.010140596995049943,
+    "mid_mean": 0.018005957132499955,
+    "index_mid_mean": 0.028636396920400757,
+    "auc_target_vs_unrelated": 0.6964657322952705,
+    "top_jobs": [
+      "Data Analyst",
+      "Data Analyst Trainee",
+      "Data Scientist - Claims"
+    ]
+  },
+  {
+    "course": "COMP 3606",
+    "n_chunks": 66,
+    "upper_split_half": 0.27544152230617613,
+    "upper_outcomes_vs_content": 0.19047552613128024,
+    "lower_mean": 0.014004852228424966,
+    "mid_mean": 0.0087114726023732,
+    "index_mid_mean": 0.008818060570134305,
+    "auc_target_vs_unrelated": 0.32134563268260524,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Technical Support Analyst - Remote",
+      "Mobile Telecom Network Engineer"
+    ]
+  },
+  {
+    "course": "COMP 3607",
+    "n_chunks": 67,
+    "upper_split_half": 0.29958122563779965,
+    "upper_outcomes_vs_content": 0.21349345420887375,
+    "lower_mean": 0.014215370964701747,
+    "mid_mean": 0.011397584366942175,
+    "index_mid_mean": 0.014443478415881797,
+    "auc_target_vs_unrelated": 0.4042800701424823,
+    "top_jobs": [
+      "Senior Embedded Software Engineer",
+      "Lead Software Engineer, Platform and Delivery",
+      "Cybersecurity Assessment Lead"
+    ]
+  },
+  {
+    "course": "COMP 3608",
+    "n_chunks": 78,
+    "upper_split_half": 0.32577903640552797,
+    "upper_outcomes_vs_content": 0.25954309297391215,
+    "lower_mean": 0.011386089710749942,
+    "mid_mean": 0.015517105209941111,
+    "index_mid_mean": 0.02804844676742066,
+    "auc_target_vs_unrelated": 0.5553190664328584,
+    "top_jobs": [
+      "Senior Machine Learning Engineer",
+      "Senior Research Engineer - Scientific AI",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "COMP 3609",
+    "n_chunks": 69,
+    "upper_split_half": 0.20920107696784543,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.014326769373774502,
+    "mid_mean": 0.011051020574407763,
+    "index_mid_mean": 0.012244490530307831,
+    "auc_target_vs_unrelated": 0.4210358510807888,
+    "top_jobs": [
+      "Lead Software Engineer, Platform and Delivery",
+      "Technical Support Analyst - Remote",
+      "Senior Embedded Software Engineer"
+    ]
+  },
+  {
+    "course": "COMP 3610",
+    "n_chunks": 88,
+    "upper_split_half": 0.30732976861680067,
+    "upper_outcomes_vs_content": 0.2274824359986344,
+    "lower_mean": 0.013150421491339938,
+    "mid_mean": 0.01863058545372707,
+    "index_mid_mean": 0.03254869993659412,
+    "auc_target_vs_unrelated": 0.6233266838719684,
+    "top_jobs": [
+      "Product Data Scientist (Contract)",
+      "Technical Support Analyst - Remote",
+      "Data Analyst"
+    ]
+  },
+  {
+    "course": "COMP 3611",
+    "n_chunks": 85,
+    "upper_split_half": 0.3411422524533344,
+    "upper_outcomes_vs_content": 0.17765533510902146,
+    "lower_mean": 0.013414701239487084,
+    "mid_mean": 0.010572306229464225,
+    "index_mid_mean": 0.011512760882121215,
+    "auc_target_vs_unrelated": 0.40644078604388645,
+    "top_jobs": [
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Aerodynamics & CFD Software Engineering Specialist",
+      "Data Scientist"
+    ]
+  },
+  {
+    "course": "COMP 3612",
+    "n_chunks": 14,
+    "upper_split_half": 0.2132632548957236,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.010881026178283935,
+    "mid_mean": 0.014774957402117666,
+    "index_mid_mean": 0.020887025556275765,
+    "auc_target_vs_unrelated": 0.5946384947802447,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Graduate Software Developer - Hybrid",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "COMP 3613",
+    "n_chunks": 17,
+    "upper_split_half": 0.15619862066298307,
+    "upper_outcomes_vs_content": 0.1587870657104814,
+    "lower_mean": 0.016429233908854705,
+    "mid_mean": 0.01672026599008376,
+    "index_mid_mean": 0.02928384398433725,
+    "auc_target_vs_unrelated": 0.45218204300750975,
+    "top_jobs": [
+      "Graduate Software Developer - Hybrid",
+      "AI Software Engineer  X 2",
+      "Snr. Civil Engineer"
+    ]
+  },
+  {
+    "course": "COMP3604",
+    "n_chunks": 154,
+    "upper_split_half": 0.488582494152662,
+    "upper_outcomes_vs_content": 0.08113666061350204,
+    "lower_mean": 0.009047218111484482,
+    "mid_mean": 0.004961215353213949,
+    "index_mid_mean": 0.0013197336597926572,
+    "auc_target_vs_unrelated": 0.34920658856780945,
+    "top_jobs": [
+      "SALES REPRESENTATIVE,",
+      "Trade Representative - Kingston & St. Andrew, St. Ann , St. James",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "INFO 1600",
+    "n_chunks": 91,
+    "upper_split_half": 0.2808518670723913,
+    "upper_outcomes_vs_content": 0.16959138689963416,
+    "lower_mean": 0.02040616680992625,
+    "mid_mean": 0.01720024004336541,
+    "index_mid_mean": 0.02816517880681072,
+    "auc_target_vs_unrelated": 0.4358678839633088,
+    "top_jobs": [
+      "Data Analyst - SC Cleared",
+      "Data Analyst - SC Cleared",
+      "Technical Support Engineer (In Office) Kingston"
+    ]
+  },
+  {
+    "course": "INFO 1601",
+    "n_chunks": 61,
+    "upper_split_half": 0.2919544419594621,
+    "upper_outcomes_vs_content": 0.19271740670600282,
+    "lower_mean": 0.011908457672120785,
+    "mid_mean": 0.007848152756326266,
+    "index_mid_mean": 0.005565602034867291,
+    "auc_target_vs_unrelated": 0.3566042938573626,
+    "top_jobs": [
+      "Data Analyst Intern",
+      "Staff Software Engineer, Frontend",
+      "Intern, Trade Promotion Management Business and Data Analyst"
+    ]
+  },
+  {
+    "course": "INFO 2600",
+    "n_chunks": 24,
+    "upper_split_half": 0.34607809045090643,
+    "upper_outcomes_vs_content": 0.30203736618804355,
+    "lower_mean": 0.0152346270576746,
+    "mid_mean": 0.016993270501691207,
+    "index_mid_mean": 0.031078621103698714,
+    "auc_target_vs_unrelated": 0.5088518261603885,
+    "top_jobs": [
+      "Data Analyst - SC Cleared",
+      "Data Analyst - SC Cleared",
+      "Senior Embedded Software Engineer"
+    ]
+  },
+  {
+    "course": "INFO 2601",
+    "n_chunks": 31,
+    "upper_split_half": 0.29533218055062843,
+    "upper_outcomes_vs_content": 0.2460502605179635,
+    "lower_mean": 0.009861558938429733,
+    "mid_mean": 0.010956989507071567,
+    "index_mid_mean": 0.008445996204425817,
+    "auc_target_vs_unrelated": 0.5373181271784885,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Cybersecurity Analyst",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "INFO 2602",
+    "n_chunks": 51,
+    "upper_split_half": 0.20717782839630072,
+    "upper_outcomes_vs_content": 0.13097042951266516,
+    "lower_mean": 0.012506974719948874,
+    "mid_mean": 0.01019041096848819,
+    "index_mid_mean": 0.007699684934261685,
+    "auc_target_vs_unrelated": 0.41660239811459765,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Senior AI Engineer",
+      "Intern, Trade Promotion Management Business and Data Analyst"
+    ]
+  },
+  {
+    "course": "INFO 2603",
+    "n_chunks": 88,
+    "upper_split_half": 0.24210048489240055,
+    "upper_outcomes_vs_content": 0.08840141648294873,
+    "lower_mean": 0.0162324908119949,
+    "mid_mean": 0.00970342990284137,
+    "index_mid_mean": 0.010327252019765339,
+    "auc_target_vs_unrelated": 0.3430001852657702,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Technical Support Analyst - Remote",
+      "SALES REPRESENTATIVE,"
+    ]
+  },
+  {
+    "course": "INFO 2604",
+    "n_chunks": 66,
+    "upper_split_half": 0.24322694507053136,
+    "upper_outcomes_vs_content": 0.16909900298798958,
+    "lower_mean": 0.014069367226607107,
+    "mid_mean": 0.01023816284083478,
+    "index_mid_mean": 0.011282408095620727,
+    "auc_target_vs_unrelated": 0.4004239570183413,
+    "top_jobs": [
+      "Cybersecurity Analyst",
+      "Cybersecurity Assessment Lead",
+      "Technical Support Engineer (In Office) Kingston"
+    ]
+  },
+  {
+    "course": "INFO 2605",
+    "n_chunks": 55,
+    "upper_split_half": 0.3197700126844671,
+    "upper_outcomes_vs_content": 0.3310675604057188,
+    "lower_mean": 0.015351712974429547,
+    "mid_mean": 0.010622654587884034,
+    "index_mid_mean": 0.011648257640357079,
+    "auc_target_vs_unrelated": 0.35179384659132523,
+    "top_jobs": [
+      "MARITIME POLICY ANALYST, INTEGRATED PROJECT IMPLEMENTATION UNIT (IPIU)",
+      "Technical Support Analyst - Remote",
+      "Cybersecurity Assessment Lead"
+    ]
+  },
+  {
+    "course": "INFO 3600",
+    "n_chunks": 31,
+    "upper_split_half": 0.24510625828496507,
+    "upper_outcomes_vs_content": 0.28309889405164607,
+    "lower_mean": 0.014999296438315154,
+    "mid_mean": 0.0158051642539744,
+    "index_mid_mean": 0.031031611046920506,
+    "auc_target_vs_unrelated": 0.4626861813277955,
+    "top_jobs": [
+      "Data Analyst - SC Cleared",
+      "Data Analyst - SC Cleared",
+      "Sales & Marketing Executives"
+    ]
+  },
+  {
+    "course": "INFO 3601",
+    "n_chunks": 69,
+    "upper_split_half": 0.28754702171636576,
+    "upper_outcomes_vs_content": 0.2370979931127719,
+    "lower_mean": 0.01750179452895946,
+    "mid_mean": 0.011797626166560172,
+    "index_mid_mean": 0.014860210331099966,
+    "auc_target_vs_unrelated": 0.36459657301410175,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Technical Support Analyst - Remote",
+      "Cybersecurity Analyst"
+    ]
+  },
+  {
+    "course": "INFO 3602",
+    "n_chunks": 59,
+    "upper_split_half": 0.17035439579975495,
+    "upper_outcomes_vs_content": 0.131545338183958,
+    "lower_mean": 0.01637987313022018,
+    "mid_mean": 0.01559872440231503,
+    "index_mid_mean": 0.02406338604085148,
+    "auc_target_vs_unrelated": 0.46757202745380205,
+    "top_jobs": [
+      "Lead Software Engineer, Platform and Delivery",
+      "Cybersecurity Analyst",
+      "Technical Support Engineer (In Office) Kingston"
+    ]
+  },
+  {
+    "course": "INFO 3604",
+    "n_chunks": 44,
+    "upper_split_half": 0.16905218087691093,
+    "upper_outcomes_vs_content": 0.0991546082879881,
+    "lower_mean": 0.020981500015129266,
+    "mid_mean": 0.01774991053195989,
+    "index_mid_mean": 0.030444892442202748,
+    "auc_target_vs_unrelated": 0.42479502281354076,
+    "top_jobs": [
+      "Snr. Civil Engineer",
+      "Retail and Commercial & Industrial Engineer",
+      "Senior Embedded Software Engineer"
+    ]
+  },
+  {
+    "course": "INFO 3605",
+    "n_chunks": 72,
+    "upper_split_half": 0.2624243401264305,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.009914340709961509,
+    "mid_mean": 0.0071643739703275465,
+    "index_mid_mean": 0.004318603274927788,
+    "auc_target_vs_unrelated": 0.3842024308592454,
+    "top_jobs": [
+      "Technical Support Engineer (In Office) Kingston",
+      "Cybersecurity Analyst",
+      "Technical Support Analyst - Remote"
+    ]
+  },
+  {
+    "course": "INFO 3606",
+    "n_chunks": 48,
+    "upper_split_half": 0.41513363652797286,
+    "upper_outcomes_vs_content": 0.24699300558723025,
+    "lower_mean": 0.019695175532336434,
+    "mid_mean": 0.01620124967273173,
+    "index_mid_mean": 0.026242871448510098,
+    "auc_target_vs_unrelated": 0.40557908478709515,
+    "top_jobs": [
+      "Technical Support Analyst - Remote",
+      "Technical Support Engineer (In Office) Kingston",
+      "Principal Data Engineer"
+    ]
+  },
+  {
+    "course": "INFO 3607",
+    "n_chunks": 34,
+    "upper_split_half": 0.1155788428706997,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.0092431759860501,
+    "mid_mean": 0.010472180162601062,
+    "index_mid_mean": 0.006507123724384624,
+    "auc_target_vs_unrelated": 0.5518593358868414,
+    "top_jobs": [
+      "Cybersecurity Analyst",
+      "Technical Support Engineer (In Office) Kingston",
+      "Security Coordinator"
+    ]
+  },
+  {
+    "course": "INFO 3608",
+    "n_chunks": 87,
+    "upper_split_half": 0.4464939942222756,
+    "upper_outcomes_vs_content": 0.4264501380889994,
+    "lower_mean": 0.019592718178218144,
+    "mid_mean": 0.01564073371164624,
+    "index_mid_mean": 0.025775623382436896,
+    "auc_target_vs_unrelated": 0.3939999741489623,
+    "top_jobs": [
+      "REGIONAL BUSINESS DEVELOPMENT MANAGER",
+      "SALES REPRESENTATIVE,",
+      "Marketing Executive"
+    ]
+  },
+  {
+    "course": "INFO 3609",
+    "n_chunks": 19,
+    "upper_split_half": 0.11270782955631412,
+    "upper_outcomes_vs_content": 0.13605238985291934,
+    "lower_mean": 0.01428850461796292,
+    "mid_mean": 0.012786314077367295,
+    "index_mid_mean": 0.015425633030571472,
+    "auc_target_vs_unrelated": 0.4363698249453897,
+    "top_jobs": [
+      "Snr. Civil Engineer",
+      "Retail and Commercial & Industrial Engineer",
+      "Senior Embedded Software Engineer"
+    ]
+  },
+  {
+    "course": "INFO 3610",
+    "n_chunks": 19,
+    "upper_split_half": 0.1124984593737107,
+    "upper_outcomes_vs_content": 0.13605238985291934,
+    "lower_mean": 0.01428850461796292,
+    "mid_mean": 0.012786314077367295,
+    "index_mid_mean": 0.015425633030571472,
+    "auc_target_vs_unrelated": 0.4363698249453897,
+    "top_jobs": [
+      "Snr. Civil Engineer",
+      "Retail and Commercial & Industrial Engineer",
+      "Senior Embedded Software Engineer"
+    ]
+  },
+  {
+    "course": "INFO 3611",
+    "n_chunks": 19,
+    "upper_split_half": 0.18830794852364877,
+    "upper_outcomes_vs_content": null,
+    "lower_mean": 0.01085976114592729,
+    "mid_mean": 0.01465358562670056,
+    "index_mid_mean": 0.016874584886422635,
+    "auc_target_vs_unrelated": 0.6201405434749827,
+    "top_jobs": [
+      "Data Engineer",
+      "Data Analyst",
+      "Technical Support Engineer (In Office) Kingston"
+    ]
+  }
+]
