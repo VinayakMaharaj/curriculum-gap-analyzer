@@ -60,6 +60,27 @@ BOILERPLATE = re.compile(
 )
 
 
+# Impact analysis only: keep job sentences that read like requirements, drop recruiter
+# and company copy so the "uncovered" share is about skills, not marketing text.
+REQ_CUE = re.compile(
+    r"\b(experience|proficien\w*|knowledge|skills?|ability|able to|familiar\w*|understanding|"
+    r"degree|must|required|requirements?|responsible|responsibilit\w*|develop\w*|build\w*|"
+    r"design\w*|implement\w*|maintain\w*|using|including|such as|working with|expertise|"
+    r"background in|qualification\w*|deploy\w*|analy[sz]\w*|manage\w*|test\w*)\b", re.I)
+NON_REQ = re.compile(
+    r"recruit\w*|course fees?|\bfees?\b|proud|salary|benefits?|about (us|the company|the role)|"
+    r"\bour (clients?|company|mission|values|culture)\b|visa|sponsor\w*|relocation|\bapply\b|"
+    r"vacanc\w*|candidates?\b|\bUK\b|agency|on behalf of|\bCV\b|interview process", re.I)
+GENERIC_TERMS = {"required", "requirements", "requirement", "experience", "role", "roles", "job",
+                 "people", "work", "working", "team", "teams", "support", "strong", "ability",
+                 "skills", "skill", "knowledge", "including", "ensure", "years", "year",
+                 "candidate", "company", "business", "using", "use", "new", "good", "excellent"}
+
+
+def is_requirement(chunk: str) -> bool:
+    return bool(REQ_CUE.search(chunk)) and not NON_REQ.search(chunk)
+
+
 # ── Text cleaning and chunking ───────────────────────────────────────────────
 def clean_line(s: str) -> str:
     s = re.sub(r"\(cross-?reference[^)]*\)?", " ", s or "", flags=re.I)
@@ -406,18 +427,26 @@ def main():
     cov_p95 = float(np.percentile(Pcov_u, 95))
     cov_auc = auc(Pcov_t, Pcov_u)
 
+    req_mask_u = np.array([is_requirement(c) for j in unrel for c in j["chunks"]])
+    n_req_chunks = []
+
     def uncovered(pct):
-        tau = float(np.percentile(rowmax_u, pct))
+        tau = float(np.percentile(rowmax_u[req_mask_u], pct))
         fracs, unc_docs, all_docs = [], [], []
+        n_req_chunks.clear()
         for j, job in enumerate(target):
             n = jb_t.counts[j]
             if n == 0:
                 continue
             rm = rowmax_t[jb_t.starts[j]:jb_t.starts[j] + n]
-            unc = [c for c, r in zip(job["chunks"], rm) if r <= tau]
-            fracs.append(len(unc) / n)
+            req = [(c, r) for c, r in zip(job["chunks"], rm) if is_requirement(c)]
+            if not req:
+                continue
+            unc = [c for c, r in req if r <= tau]
+            fracs.append(len(unc) / len(req))
             unc_docs.append(unc)
-            all_docs.append(job["chunks"])
+            all_docs.append([c for c, _ in req])
+            n_req_chunks.append(len(req))
         return tau, float(np.mean(fracs)), unc_docs, all_docs
 
     unc_by_pct = {}
@@ -449,6 +478,8 @@ def main():
             "coverage_unrelated_p95": cov_p95,
             "share_target_jobs_not_above_unrelated_p95": float((Pcov_t <= cov_p95).mean()),
             "uncovered_percentile_used": args.uncovered_pct,
+            "mean_requirement_chunks_per_job": float(np.mean(n_req_chunks)) if n_req_chunks else 0.0,
+            "jobs_with_requirement_chunks": len(n_req_chunks),
             "uncovered_chunk_threshold": chunk_tau,
             "mean_share_of_requirement_text_uncovered": unc_share,
             "uncovered_share_by_percentile": unc_by_pct,
@@ -479,8 +510,9 @@ def uncovered_terms(unc_docs, all_docs, top=25):
     """Terms over-represented in requirement chunks the curriculum does not cover.
     Lift = P(term | uncovered chunk) / P(term | any chunk). Each doc is a list of
     chunks, so n-grams never cross chunk boundaries."""
-    from sklearn.feature_extraction.text import CountVectorizer
-    cv = CountVectorizer(ngram_range=(1, 2), stop_words="english", binary=True, min_df=5,
+    from sklearn.feature_extraction.text import CountVectorizer, ENGLISH_STOP_WORDS
+    cv = CountVectorizer(ngram_range=(1, 2), stop_words=list(ENGLISH_STOP_WORDS | GENERIC_TERMS),
+                         binary=True, min_df=5,
                          token_pattern=r"(?u)\b[a-zA-Z][a-zA-Z+#.]{1,}\b")
     flat = [c for d in all_docs for c in d]
     flat_unc = [c for d in unc_docs for c in d]
@@ -547,6 +579,7 @@ def print_report(s, per_course):
     i = s["impact"]
     print(f" curriculum coverage     : target {i['curriculum_coverage_target_mean']:.3f} vs unrelated {i['curriculum_coverage_unrelated_mean']:.3f}  (AUC {i['curriculum_coverage_auc_target_vs_unrelated']:.3f})")
     print(f" target jobs not above unrelated p95 : {100 * i['share_target_jobs_not_above_unrelated_p95']:.1f}%")
+    print(f" requirement chunks per job (mean): {i['mean_requirement_chunks_per_job']:.1f} over {i['jobs_with_requirement_chunks']} jobs")
     print(" requirement text uncovered by threshold percentile:",
           {k: round(100 * v['mean_share_uncovered'], 1) for k, v in i["uncovered_share_by_percentile"].items()}, "(%)")
     print(f" terms below use p{i['uncovered_percentile_used']}:", [t["term"] for t in i["top_uncovered_terms"][:12]])
