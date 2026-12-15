@@ -1,0 +1,4 @@
+dataset,documents,tokens,unique_tokens
+Curriculum,44,1695,993
+Target-role jobs,500,8921,1777
+Unrelated (baseline),500,7433,1282

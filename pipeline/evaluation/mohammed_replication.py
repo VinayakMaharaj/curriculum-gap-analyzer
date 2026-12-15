@@ -68,6 +68,30 @@ def norm_skill(s: str) -> str:
     return " ".join(toks).strip()
 
 
+def stem_tok(t: str) -> str:
+    """Crude suffix stripper applied to BOTH skills and course text, so SkillNER's
+    stemmed output ("kubernete", "machine learn") still matches "kubernetes", "machine learning"."""
+    for suf in ("ing", "ed", "es", "s", "e"):
+        if t.endswith(suf) and len(t) - len(suf) >= 4:
+            return t[:-len(suf)]
+    return t
+
+
+def stem_phrase(p: str) -> str:
+    return " ".join(stem_tok(t) for t in p.split())
+
+
+def surface_names(cache: Path) -> dict:
+    """normalised skill -> most common raw SkillNER string, for readable tables."""
+    if not cache.exists():
+        return {}
+    counts = {}
+    for r in json.loads(cache.read_text()):
+        for sk in r["skills"]:
+            counts.setdefault(norm_skill(sk), Counter())[sk.lower()] += 1
+    return {k: v.most_common(1)[0][0] for k, v in counts.items() if k}
+
+
 def course_doc_text(rec: dict) -> str:
     parts = [rec.get("description", ""), rec.get("aims", "")]
     parts += [clean_line(o) for o in rec.get("learning_outcomes", [])]
@@ -203,7 +227,8 @@ def gap_test(course_docs, unrelated_docs, dic, phi, topics, resamples, baseline_
 
 
 # ── Skill-level gap list (impact analysis) ───────────────────────────────────
-def skill_gaps(target_docs, unrel_docs, courses, embed, min_share=0.02, min_specificity=2.0):
+def skill_gaps(target_docs, unrel_docs, courses, embed, min_share=0.02, min_specificity=2.0, surface=None):
+    surface = surface or {}
     n_t, n_u = len(target_docs), len(unrel_docs)
     df_t, df_u = Counter(), Counter()
     for d in target_docs:
@@ -221,14 +246,14 @@ def skill_gaps(target_docs, unrel_docs, courses, embed, min_share=0.02, min_spec
     backend = make_backend(embed, chunks + skills)
     s = sim(backend.encode(skills), backend.encode(chunks))
     best, arg = s.max(axis=1), s.argmax(axis=1)
-    cur_norm = " " + norm_skill(" ".join(course_doc_text(c) for c in courses)) + " "
+    cur_norm = " " + stem_phrase(norm_skill(" ".join(course_doc_text(c) for c in courses))) + " "
     rows = []
     for i, k in enumerate(skills):
         share_t = df_t[k] / n_t
         share_u = df_u.get(k, 0) / n_u
         spec = share_t / max(share_u, 1.0 / n_u)
-        rows.append({"skill": k, "share_target": round(share_t, 4), "share_unrelated": round(share_u, 4),
-                     "specificity": round(spec, 2), "named_in_curriculum": f" {k} " in cur_norm,
+        rows.append({"skill": surface.get(k, k), "skill_norm": k, "share_target": round(share_t, 4), "share_unrelated": round(share_u, 4),
+                     "specificity": round(spec, 2), "named_in_curriculum": f" {stem_phrase(k)} " in cur_norm,
                      "best_match": round(float(best[i]), 3), "best_course": owner[int(arg[i])],
                      "gap_score": round(share_t * (1 - float(best[i])), 4),
                      "specific": spec >= min_specificity})
@@ -262,6 +287,8 @@ def main():
     ap.add_argument("--baseline-docs", type=int, default=96)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--embed", choices=["auto", "sbert", "tfidf"], default="auto")
+    ap.add_argument("--skills-only", action="store_true",
+                    help="reuse cached skills, redo only the skill-gap list (skips LDA and gap test)")
     ap.add_argument("--wandb", action="store_true")
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -277,8 +304,24 @@ def main():
     unrel_docs = extract_all([{"id": j["id"], "text": j["text"]} for j in unrel],
                              OUT / "skills_unrelated.json", "unrelated")
 
+    surface = surface_names(OUT / "skills_target.json")
+    if args.skills_only:
+        gaps = skill_gaps(target_docs, unrel_docs, courses, args.embed, surface=surface)
+        summ = summarise_gaps(gaps)
+        if gaps:
+            with open(OUT / "skill_gaps.csv", "w", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, fieldnames=list(gaps[0]))
+                w.writeheader()
+                w.writerows(gaps)
+        rp = OUT / "results.json"
+        if rp.exists():
+            r0 = json.loads(rp.read_text())
+            r0["skill_gap_summary"] = summ
+            rp.write_text(json.dumps(r0, indent=2))
+        print_gaps(summ)
+        return
     results = run_analysis(course_docs, target_docs, unrel_docs, args)
-    gaps = skill_gaps(target_docs, unrel_docs, courses, args.embed)
+    gaps = skill_gaps(target_docs, unrel_docs, courses, args.embed, surface=surface)
     results["skill_gap_summary"] = summarise_gaps(gaps)
     if gaps:
         with open(OUT / "skill_gaps.csv", "w", newline="", encoding="utf-8") as f:
@@ -342,14 +385,17 @@ def print_report(res):
         n = {q: sum(r[f'gap_at_p{q}'] for r in rows) for q in (1, 5, 10)}
         nb = sum(r["gap_bh_0.05"] for r in rows)
         print(f" gaps [{variant}] k={len(rows)}: p1={n[1]}  p5={n[5]}  p10={n[10]}  BH<0.05={nb}")
-    g = res.get("skill_gap_summary") or {}
+    print_gaps(res.get("skill_gap_summary") or {})
+
+
+def print_gaps(g):
     if g:
         print(f"\n Skill gaps: {g['n_specific_skills']} job-specific skills (of {g['n_skills_considered']} at >=2% demand)")
         print(f"   not named anywhere in the curriculum : {100 * g['share_of_specific_skills_not_named']:.1f}% of skills")
         print(f"   demand-weighted share that is named   : {100 * g['demand_weighted_named_share']:.1f}%")
         print("   top unnamed skills (share of postings, best match):")
-        for r in g["top_gaps"][:15]:
-            print(f"     {r['skill']:<28} {100 * r['share_target']:5.1f}%   match {r['best_match']:.2f} ({r['best_course']})")
+        for r in g["top_gaps"][:20]:
+            print(f"     {r['skill']:<32} {100 * r['share_target']:5.1f}%   match {r['best_match']:.2f} ({r['best_course']})")
 
 
 if __name__ == "__main__":
