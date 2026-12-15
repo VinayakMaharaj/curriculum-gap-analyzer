@@ -18,15 +18,16 @@ Run from the repo root:
 """
 
 import argparse
-import ssl
-import certifi
 import json
 import os
+import ssl
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+import certifi
 
 try:
     from dotenv import load_dotenv
@@ -50,7 +51,11 @@ CTX = ssl.create_default_context(cafile=certifi.where())
 
 def get(path: str, params: dict | None, key: str):
     url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    req = urllib.request.Request(url, headers={"X-API-Key": key})
+    req = urllib.request.Request(url, headers={
+        "X-API-Key": key,
+        "User-Agent": "curriculum-gap-analyzer/1.0 (research)",
+        "Accept": "application/json",
+    })
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
@@ -62,7 +67,8 @@ def get(path: str, params: dict | None, key: str):
             if e.code == 402:
                 raise SystemExit("[STOP] JobDataLake credits exhausted (HTTP 402). "
                                  "Progress is saved; rerun later or buy credits.")
-            raise
+            body = e.read().decode("utf-8", "replace")[:500]
+            raise SystemExit(f"[HTTP {e.code}] {url}\n{body}")
     raise RuntimeError(f"Too many retries for {url}")
 
 
