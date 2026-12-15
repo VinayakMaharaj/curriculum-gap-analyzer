@@ -18,6 +18,8 @@ Run from the repo root:
 """
 
 import argparse
+import ssl
+import certifi
 import json
 import os
 import time
@@ -43,13 +45,15 @@ OCCUPATIONS = [
 ]
 DESC_KEYS = ("description", "job_description", "description_text", "content", "body")
 
+CTX = ssl.create_default_context(cafile=certifi.where())
+
 
 def get(path: str, params: dict | None, key: str):
     url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     req = urllib.request.Request(url, headers={"X-API-Key": key})
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             if e.code == 429:
