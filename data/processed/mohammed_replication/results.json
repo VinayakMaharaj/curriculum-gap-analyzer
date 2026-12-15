@@ -38,7 +38,28 @@
     "16": 0.6610854862284197,
     "17": 0.6904562249531048,
     "18": 0.6792661346016806,
-    "19": 0.7567495408274866
+    "19": 0.7567495408274866,
+    "20": 0.6063160726835761,
+    "21": 0.6919520770208228,
+    "22": 0.6412029993297121,
+    "23": 0.6873018715189316,
+    "24": 0.7286712923771645,
+    "25": 0.7577327547068365,
+    "26": 0.7848914829568177,
+    "27": 0.7097984473947643,
+    "28": 0.7371706347050472,
+    "29": 0.636414153947724,
+    "30": 0.7369719135365209,
+    "31": 0.7479765231432641,
+    "32": 0.671071836614407,
+    "33": 0.6893547892513243,
+    "34": 0.7724600120713356,
+    "35": 0.6987913403688597,
+    "36": 0.7875931902403229,
+    "37": 0.7473394738720017,
+    "38": 0.7571154794008745,
+    "39": 0.7648147451730034,
+    "40": 0.7565342311721073
   },
   "cv_jobs": {
     "1": 0.2869680110809082,
@@ -59,9 +80,30 @@
     "16": 0.5964982641559249,
     "17": 0.6015023460326604,
     "18": 0.5568299472248843,
-    "19": 0.5454256804640029
+    "19": 0.5454256804640029,
+    "20": 0.5324042478448497,
+    "21": 0.5587064970534973,
+    "22": 0.5098267758015371,
+    "23": 0.5606834241950869,
+    "24": 0.5355177159595791,
+    "25": 0.5717512656959906,
+    "26": 0.4977022204725321,
+    "27": 0.5276369291133185,
+    "28": 0.5431411881076724,
+    "29": 0.5420116053479677,
+    "30": 0.5195131663562046,
+    "31": 0.5277661661118588,
+    "32": 0.551106471014116,
+    "33": 0.5279279551229096,
+    "34": 0.5414264183310844,
+    "35": 0.5474711170576864,
+    "36": 0.5505953535250667,
+    "37": 0.5425888077552499,
+    "38": 0.5255426620125149,
+    "39": 0.47945194478631536,
+    "40": 0.5438608742468387
   },
-  "best_k_curriculum": 19,
+  "best_k_curriculum": 36,
   "best_k_jobs": 7,
   "k_fixed": {
     "k": 17,
@@ -1362,11 +1404,12 @@
   "skill_gap_summary": {
     "n_skills_considered": 176,
     "n_specific_skills": 145,
-    "share_of_specific_skills_not_named": 0.6620689655172414,
-    "demand_weighted_named_share": 0.43090507726269334,
+    "share_of_specific_skills_not_named": 0.6275862068965518,
+    "demand_weighted_named_share": 0.4699779249448124,
     "top_gaps": [
       {
         "skill": "tableau",
+        "skill_norm": "tableau",
         "share_target": 0.132,
         "share_unrelated": 0.0,
         "specificity": 66.0,
@@ -1378,6 +1421,7 @@
       },
       {
         "skill": "power bi",
+        "skill_norm": "power bi",
         "share_target": 0.128,
         "share_unrelated": 0.0,
         "specificity": 64.0,
@@ -1388,7 +1432,8 @@
         "specific": true
       },
       {
-        "skill": "kubernete",
+        "skill": "kubernetes",
+        "skill_norm": "kubernete",
         "share_target": 0.088,
         "share_unrelated": 0.0,
         "specificity": 44.0,
@@ -1400,6 +1445,7 @@
       },
       {
         "skill": "numpy",
+        "skill_norm": "numpy",
         "share_target": 0.078,
         "share_unrelated": 0.0,
         "specificity": 39.0,
@@ -1410,18 +1456,8 @@
         "specific": true
       },
       {
-        "skill": "machine learn",
-        "share_target": 0.194,
-        "share_unrelated": 0.0,
-        "specificity": 97.0,
-        "named_in_curriculum": false,
-        "best_match": 0.754,
-        "best_course": "COMP 3608",
-        "gap_score": 0.0478,
-        "specific": true
-      },
-      {
         "skill": "data quality",
+        "skill_norm": "data quality",
         "share_target": 0.126,
         "share_unrelated": 0.0,
         "specificity": 63.0,
@@ -1433,6 +1469,7 @@
       },
       {
         "skill": "jupyter notebook",
+        "skill_norm": "jupyter notebook",
         "share_target": 0.064,
         "share_unrelated": 0.0,
         "specificity": 32.0,
@@ -1444,6 +1481,7 @@
       },
       {
         "skill": "docker",
+        "skill_norm": "docker",
         "share_target": 0.08,
         "share_unrelated": 0.0,
         "specificity": 40.0,
@@ -1454,7 +1492,8 @@
         "specific": true
       },
       {
-        "skill": "databrick",
+        "skill": "databricks",
+        "skill_norm": "databrick",
         "share_target": 0.082,
         "share_unrelated": 0.0,
         "specificity": 41.0,
@@ -1466,6 +1505,7 @@
       },
       {
         "skill": "business analysis",
+        "skill_norm": "business analysis",
         "share_target": 0.122,
         "share_unrelated": 0.0,
         "specificity": 61.0,
@@ -1476,7 +1516,8 @@
         "specific": true
       },
       {
-        "skill": "devop",
+        "skill": "devops",
+        "skill_norm": "devop",
         "share_target": 0.066,
         "share_unrelated": 0.016,
         "specificity": 4.12,
@@ -1488,6 +1529,7 @@
       },
       {
         "skill": "decision make",
+        "skill_norm": "decision make",
         "share_target": 0.116,
         "share_unrelated": 0.002,
         "specificity": 58.0,
@@ -1499,6 +1541,7 @@
       },
       {
         "skill": "terraform",
+        "skill_norm": "terraform",
         "share_target": 0.07,
         "share_unrelated": 0.012,
         "specificity": 5.83,
@@ -1510,6 +1553,7 @@
       },
       {
         "skill": "data engineer",
+        "skill_norm": "data engineer",
         "share_target": 0.114,
         "share_unrelated": 0.0,
         "specificity": 57.0,
@@ -1521,6 +1565,7 @@
       },
       {
         "skill": "aws certify cloud practitioner",
+        "skill_norm": "aws certify cloud practitioner",
         "share_target": 0.082,
         "share_unrelated": 0.0,
         "specificity": 41.0,
@@ -1532,6 +1577,7 @@
       },
       {
         "skill": "gcp",
+        "skill_norm": "gcp",
         "share_target": 0.072,
         "share_unrelated": 0.002,
         "specificity": 36.0,
@@ -1543,6 +1589,7 @@
       },
       {
         "skill": "governance",
+        "skill_norm": "governance",
         "share_target": 0.118,
         "share_unrelated": 0.0,
         "specificity": 59.0,
@@ -1554,6 +1601,7 @@
       },
       {
         "skill": "snowflake",
+        "skill_norm": "snowflake",
         "share_target": 0.056,
         "share_unrelated": 0.002,
         "specificity": 28.0,
@@ -1565,6 +1613,7 @@
       },
       {
         "skill": "investment",
+        "skill_norm": "investment",
         "share_target": 0.07,
         "share_unrelated": 0.01,
         "specificity": 7.0,
@@ -1576,6 +1625,7 @@
       },
       {
         "skill": "language model",
+        "skill_norm": "language model",
         "share_target": 0.086,
         "share_unrelated": 0.0,
         "specificity": 43.0,
@@ -1587,6 +1637,7 @@
       },
       {
         "skill": "chatbot",
+        "skill_norm": "chatbot",
         "share_target": 0.064,
         "share_unrelated": 0.0,
         "specificity": 32.0,
@@ -1598,6 +1649,7 @@
       },
       {
         "skill": "matplotlib",
+        "skill_norm": "matplotlib",
         "share_target": 0.064,
         "share_unrelated": 0.0,
         "specificity": 32.0,
@@ -1609,6 +1661,7 @@
       },
       {
         "skill": "business intelligence",
+        "skill_norm": "business intelligence",
         "share_target": 0.086,
         "share_unrelated": 0.0,
         "specificity": 43.0,
@@ -1620,6 +1673,7 @@
       },
       {
         "skill": "stakeholder management",
+        "skill_norm": "stakeholder management",
         "share_target": 0.076,
         "share_unrelated": 0.0,
         "specificity": 38.0,
@@ -1631,6 +1685,7 @@
       },
       {
         "skill": "investing",
+        "skill_norm": "investing",
         "share_target": 0.062,
         "share_unrelated": 0.008,
         "specificity": 7.75,
@@ -1638,6 +1693,18 @@
         "best_match": 0.445,
         "best_course": "COMP 2606",
         "gap_score": 0.0344,
+        "specific": true
+      },
+      {
+        "skill": "data science",
+        "skill_norm": "data science",
+        "share_target": 0.118,
+        "share_unrelated": 0.008,
+        "specificity": 14.75,
+        "named_in_curriculum": false,
+        "best_match": 0.715,
+        "best_course": "INFO 1600",
+        "gap_score": 0.0336,
         "specific": true
       }
     ]

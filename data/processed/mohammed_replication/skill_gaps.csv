@@ -1,177 +1,177 @@
-skill,share_target,share_unrelated,specificity,named_in_curriculum,best_match,best_course,gap_score,specific
-ul,0.488,0.46,1.06,False,0.346,INFO 3602,0.3191,False
-python,0.526,0.002,263.0,True,0.505,COMP 3607,0.2601,True
-analytic,0.22,0.09,2.44,True,0.512,COMP 1600,0.1074,True
-sql,0.364,0.0,182.0,True,0.734,COMP 2605,0.0969,True
-scale,0.154,0.116,1.33,True,0.488,COMP 3610,0.0788,False
-tableau,0.132,0.0,66.0,False,0.454,INFO 1601,0.072,True
-power bi,0.128,0.0,64.0,False,0.489,COMP 1604,0.0654,True
-workflow,0.136,0.01,13.6,True,0.544,INFO 1600,0.062,True
-kubernete,0.088,0.0,44.0,False,0.319,COMP 3610,0.06,True
-panda,0.086,0.0,43.0,True,0.313,INFO 1600,0.0591,True
-scikit learn,0.088,0.0,44.0,True,0.434,COMP 2603,0.0498,True
-numpy,0.078,0.0,39.0,False,0.37,COMP 1602,0.0491,True
-machine learn,0.194,0.0,97.0,False,0.754,COMP 3608,0.0478,True
-data quality,0.126,0.0,63.0,False,0.621,COMP 3610,0.0478,True
-finance,0.106,0.004,26.5,True,0.557,INFO 3608,0.0469,True
-jupyter notebook,0.064,0.0,32.0,False,0.272,INFO 1601,0.0466,True
-docker,0.08,0.0,40.0,False,0.432,INFO 3601,0.0455,True
-operation,0.094,0.26,0.36,True,0.516,COMP3604,0.0455,False
-databrick,0.082,0.0,41.0,False,0.462,INFO 3602,0.0441,True
-business analysis,0.122,0.0,61.0,False,0.639,COMP 1600,0.044,True
-customer service,0.104,0.218,0.48,False,0.58,INFO 2602,0.0437,False
-backend,0.082,0.0,41.0,True,0.472,INFO 1601,0.0433,True
-devop,0.066,0.016,4.12,False,0.352,COMP 3609,0.0428,True
-decision make,0.116,0.002,58.0,False,0.633,COMP 3608,0.0426,True
-artificial intelligence,0.124,0.006,20.67,True,0.658,COMP 3608,0.0424,True
-collaborative,0.124,0.04,3.1,True,0.659,INFO 1600,0.0422,True
-terraform,0.07,0.012,5.83,False,0.403,COMP 3610,0.0418,True
-data engineer,0.114,0.0,57.0,False,0.637,INFO 1600,0.0414,True
-aws certify cloud practitioner,0.082,0.0,41.0,False,0.498,INFO 3606,0.0412,True
-gcp,0.072,0.002,36.0,False,0.433,COMP 3610,0.0408,True
-governance,0.118,0.0,59.0,False,0.656,INFO 1601,0.0406,True
-etl,0.08,0.0,40.0,True,0.494,COMP 3610,0.0404,True
-snowflake,0.056,0.002,28.0,False,0.283,INFO 2605,0.0402,True
-investment,0.07,0.01,7.0,False,0.427,INFO 2605,0.0401,True
-language model,0.086,0.0,43.0,False,0.535,COMP 3611,0.04,True
-leadership,0.094,0.056,1.68,False,0.585,COMP 2606,0.039,False
-chatbot,0.064,0.0,32.0,False,0.392,INFO 1601,0.0389,True
-matplotlib,0.064,0.0,32.0,False,0.396,COMP 3610,0.0386,True
-r,0.056,0.004,14.0,True,0.323,COMP3604,0.0379,True
-problem solve,0.108,0.07,1.54,False,0.65,COMP3604,0.0378,False
-business intelligence,0.086,0.0,43.0,False,0.574,INFO 3600,0.0366,True
-stakeholder management,0.076,0.0,38.0,False,0.533,INFO 1601,0.0355,True
-automation,0.084,0.018,4.67,True,0.581,INFO 3601,0.0352,True
-investing,0.062,0.008,7.75,False,0.445,COMP 2606,0.0344,True
-git,0.074,0.0,37.0,True,0.536,COMP 3610,0.0343,True
-data science,0.118,0.008,14.75,False,0.715,INFO 1600,0.0336,True
-adding,0.05,0.002,25.0,True,0.351,INFO 3605,0.0325,True
-prediction,0.066,0.0,33.0,False,0.512,COMP 3610,0.0322,True
-infrastructure,0.096,0.088,1.09,True,0.666,INFO 3606,0.0321,False
-typescript,0.066,0.002,33.0,False,0.518,COMP 1602,0.0318,True
-oop,0.064,0.0,32.0,False,0.509,COMP 2603,0.0314,True
-writing,0.056,0.04,1.4,True,0.446,COMP 3613,0.031,False
-data engineering,0.098,0.0,49.0,False,0.685,COMP 3610,0.0309,True
-react,0.048,0.016,3.0,False,0.376,COMP 3609,0.0299,True
-detail orientated,0.05,0.0,25.0,False,0.42,COMP 2603,0.029,True
-research,0.064,0.028,2.29,True,0.557,COMP 3612,0.0284,True
-dataset,0.1,0.0,50.0,True,0.718,COMP 3611,0.0282,True
-comprehend,0.05,0.0,25.0,False,0.439,COMP 3607,0.0281,True
-innovation,0.064,0.094,0.68,False,0.565,INFO 2605,0.0279,False
-consultancy,0.048,0.0,24.0,False,0.428,INFO 3600,0.0275,True
-scheme,0.044,0.034,1.29,True,0.399,INFO 2605,0.0265,False
-programming,0.09,0.006,15.0,True,0.706,COMP 1601,0.0265,True
-study time,0.05,0.0,25.0,False,0.47,COMP 3612,0.0265,True
-transformation,0.082,0.004,20.5,True,0.683,COMP 3605,0.026,True
-airflow,0.04,0.0,20.0,False,0.354,INFO 3605,0.0259,True
-github,0.052,0.012,4.33,False,0.511,COMP 3610,0.0254,True
-experience design,0.06,0.002,30.0,False,0.577,COMP 2603,0.0254,True
-experimentation,0.046,0.0,23.0,False,0.451,COMP 2606,0.0253,True
-object orient programming,0.066,0.0,33.0,False,0.618,COMP 2603,0.0252,True
-forecasting,0.06,0.0,30.0,True,0.582,COMP 3611,0.0251,True
-postgresql,0.046,0.0,23.0,False,0.458,INFO 1600,0.025,True
-e,0.038,0.098,0.39,True,0.342,INFO 3605,0.025,False
-microsoft excel,0.058,0.002,29.0,False,0.578,INFO 3600,0.0245,True
-recruitment consultant,0.046,0.0,23.0,False,0.47,INFO 3608,0.0244,True
-stakeholder engagement,0.042,0.0,21.0,False,0.43,INFO 1600,0.0239,True
-track,0.048,0.016,3.0,True,0.503,INFO 3604,0.0238,True
-sentiment analysis,0.064,0.0,32.0,False,0.638,COMP 3610,0.0232,True
-dashboard,0.038,0.0,19.0,False,0.394,COMP 3610,0.023,True
-customer experience,0.044,0.044,1.0,False,0.48,INFO 3608,0.0229,False
-recruitment,0.046,0.0,23.0,False,0.514,INFO 2602,0.0224,True
-data ethic,0.066,0.0,33.0,True,0.664,INFO 1600,0.0222,True
-pytorch,0.034,0.0,17.0,False,0.347,COMP 3610,0.0222,True
-knowledge base,0.068,0.0,34.0,False,0.68,COMP 3608,0.0218,True
-source,0.03,0.014,2.14,True,0.295,COMP 1604,0.0212,True
-data manipulation,0.07,0.0,35.0,True,0.697,COMP 3605,0.0212,True
-azure devop,0.034,0.002,17.0,False,0.376,COMP 3610,0.0212,True
-decision making,0.064,0.0,32.0,True,0.681,COMP 3608,0.0204,True
-data governance,0.044,0.0,22.0,False,0.539,INFO 2602,0.0203,True
-analysis business,0.052,0.0,26.0,False,0.611,COMP 1600,0.0202,True
-nice,0.028,0.0,14.0,False,0.292,INFO 3605,0.0198,True
-collection,0.072,0.046,1.57,True,0.726,COMP 3611,0.0197,False
-consulting,0.036,0.006,6.0,False,0.454,INFO 3604,0.0197,True
-act,0.032,0.11,0.29,False,0.391,INFO 3601,0.0195,False
-tensorflow,0.038,0.0,19.0,False,0.502,COMP 3610,0.0189,True
-target,0.028,0.108,0.26,False,0.349,COMP 3609,0.0182,False
-management,0.064,0.154,0.42,True,0.72,COMP 2606,0.0179,False
-business requirement,0.046,0.0,23.0,False,0.613,INFO 3600,0.0178,True
-data administration,0.05,0.0,25.0,False,0.646,COMP 3611,0.0177,True
-c,0.028,0.03,0.93,True,0.386,COMP 1602,0.0172,False
-tooling,0.044,0.006,7.33,False,0.609,COMP 3607,0.0172,True
-data,0.066,0.002,33.0,True,0.747,INFO 1600,0.0167,True
-statistic,0.03,0.004,7.5,True,0.447,COMP 3608,0.0166,True
-professional service,0.04,0.016,2.5,False,0.591,INFO 2602,0.0163,True
-infrastructure as code,0.042,0.0,21.0,False,0.621,INFO 3606,0.0159,True
-manipulating data,0.05,0.0,25.0,False,0.689,COMP 3605,0.0155,True
-data pipeline,0.038,0.0,19.0,False,0.596,COMP 3610,0.0154,True
-jenkin,0.022,0.012,1.83,False,0.311,COMP 3608,0.0152,False
-sale,0.032,0.076,0.42,True,0.537,COMP 2606,0.0148,False
-extracting data,0.05,0.0,25.0,False,0.703,COMP 3610,0.0148,True
-pyspark,0.022,0.0,11.0,False,0.354,COMP 3610,0.0142,True
-investigating,0.028,0.0,14.0,False,0.494,COMP 2606,0.0142,True
-erp,0.02,0.04,0.5,False,0.297,INFO 3600,0.0141,False
-algorithm,0.07,0.0,35.0,True,0.801,COMP 2603,0.0139,True
-clean datum,0.026,0.0,13.0,False,0.469,COMP 3610,0.0138,True
-reliability,0.056,0.042,1.33,True,0.755,COMP 3613,0.0137,False
-troubleshooting,0.04,0.166,0.24,True,0.667,INFO 3601,0.0133,False
-english,0.024,0.13,0.18,False,0.446,COMP 1600,0.0133,False
-curiosity,0.02,0.004,5.0,False,0.333,INFO 1600,0.0133,True
-communication,0.074,0.188,0.39,True,0.822,COMP 2604,0.0132,False
-product engineering,0.036,0.0,18.0,False,0.634,INFO 1600,0.0132,True
-detail orient,0.022,0.012,1.83,False,0.404,COMP 3609,0.0131,False
-predictive analytic,0.022,0.0,11.0,False,0.417,COMP 3611,0.0128,True
-creative,0.022,0.01,2.2,False,0.424,COMP 3609,0.0127,True
-logistic,0.024,0.052,0.46,True,0.492,COMP 3608,0.0122,False
-integration,0.064,0.01,6.4,True,0.811,COMP 3609,0.0121,True
-azure databrick,0.02,0.0,10.0,False,0.398,COMP 3610,0.012,True
-reconciliation,0.024,0.004,6.0,False,0.505,INFO 3604,0.0119,True
-java,0.036,0.0,18.0,True,0.672,COMP 2603,0.0118,True
-product manager,0.028,0.0,14.0,False,0.578,INFO 2603,0.0118,True
-microservice,0.026,0.0,13.0,False,0.549,INFO 3601,0.0117,True
-financial service,0.048,0.002,24.0,False,0.76,INFO 3608,0.0115,True
-safe,0.02,0.218,0.09,True,0.423,COMP 1600,0.0115,False
-metadata,0.026,0.0,13.0,True,0.56,INFO 2603,0.0115,True
-design build,0.042,0.0,21.0,False,0.728,COMP 3603,0.0114,True
-api,0.056,0.0,28.0,True,0.798,INFO 1601,0.0113,True
-bigquery,0.024,0.0,12.0,False,0.536,INFO 3606,0.0111,True
-c #,0.02,0.0,10.0,False,0.467,INFO 3600,0.0107,True
-node js,0.028,0.0,14.0,False,0.625,INFO 2602,0.0105,True
-linux,0.034,0.0,17.0,True,0.698,INFO 3601,0.0103,True
-safely,0.02,0.06,0.33,False,0.49,COMP 1600,0.0102,False
-product strategy,0.022,0.0,11.0,False,0.537,COMP 2606,0.0102,True
-planning,0.036,0.056,0.64,True,0.725,INFO 3609,0.0099,False
-willingness to learn,0.02,0.01,2.0,False,0.527,COMP 3608,0.0095,True
-emerge technology,0.02,0.0,10.0,False,0.54,INFO 1600,0.0092,True
-software development,0.052,0.0,26.0,True,0.824,INFO 1600,0.0091,True
-computer vision,0.02,0.0,10.0,False,0.544,INFO 1600,0.0091,True
-data source,0.022,0.0,11.0,False,0.604,COMP 3611,0.0087,True
-operational efficiency,0.02,0.002,10.0,False,0.583,COMP 1601,0.0083,True
-presentation,0.024,0.036,0.67,True,0.654,INFO 2605,0.0083,False
-data infrastructure,0.022,0.0,11.0,False,0.637,INFO 1600,0.008,True
-javascript,0.032,0.002,16.0,True,0.754,INFO 2602,0.0079,True
-business process,0.026,0.0,13.0,False,0.703,INFO 3606,0.0077,True
-system integration,0.02,0.0,10.0,False,0.632,INFO 2600,0.0074,True
-tracking,0.022,0.002,11.0,False,0.662,INFO 3604,0.0074,True
-code review,0.022,0.0,11.0,True,0.673,COMP 1603,0.0072,True
-access control,0.03,0.0,15.0,True,0.759,INFO 1600,0.0072,True
-statistical model,0.022,0.0,11.0,True,0.676,INFO 1600,0.0071,True
-deep learning,0.028,0.0,14.0,True,0.755,COMP 3610,0.0069,True
-data architecture,0.038,0.0,19.0,False,0.842,INFO 3611,0.006,True
-leadership team,0.02,0.0,10.0,False,0.715,COMP 2606,0.0057,True
-business system,0.028,0.0,14.0,True,0.798,INFO 3600,0.0056,True
-cloud technology,0.034,0.0,17.0,True,0.848,COMP 3610,0.0052,True
-software engineer,0.032,0.002,16.0,True,0.857,INFO 1600,0.0046,True
-scalability,0.038,0.0,19.0,True,0.88,COMP 3610,0.0046,True
-cloud infrastructure,0.026,0.0,13.0,False,0.829,COMP 3610,0.0044,True
-data warehousing,0.02,0.0,10.0,False,0.783,INFO 3602,0.0043,True
-collaboration,0.024,0.224,0.11,True,0.841,COMP 3603,0.0038,False
-data modeling,0.08,0.0,40.0,False,0.966,COMP 3607,0.0027,True
-data model,0.03,0.0,15.0,False,0.909,COMP 3607,0.0027,True
-computer science,0.028,0.0,14.0,True,1.0,INFO 1600,0.0,True
-software engineering,0.07,0.0,35.0,True,1.0,INFO 1600,0.0,True
-data transformation,0.04,0.0,20.0,False,1.0,COMP 3605,0.0,True
-cloud computing,0.068,0.0,34.0,True,1.0,COMP 3610,0.0,True
-project management,0.06,0.002,30.0,True,1.0,COMP 2606,0.0,True
-data mining,0.076,0.0,38.0,True,1.0,COMP 3610,0.0,True
-data cleaning,0.028,0.0,14.0,True,1.0,COMP 3610,0.0,True
+skill,skill_norm,share_target,share_unrelated,specificity,named_in_curriculum,best_match,best_course,gap_score,specific
+ul,ul,0.488,0.46,1.06,False,0.346,INFO 3602,0.3191,False
+python,python,0.526,0.002,263.0,True,0.505,COMP 3607,0.2601,True
+analytics,analytic,0.22,0.09,2.44,True,0.512,COMP 1600,0.1074,True
+sql,sql,0.364,0.0,182.0,True,0.734,COMP 2605,0.0969,True
+scale,scale,0.154,0.116,1.33,True,0.488,COMP 3610,0.0788,False
+tableau,tableau,0.132,0.0,66.0,False,0.454,INFO 1601,0.072,True
+power bi,power bi,0.128,0.0,64.0,False,0.489,COMP 1604,0.0654,True
+workflow,workflow,0.136,0.01,13.6,True,0.544,INFO 1600,0.062,True
+kubernetes,kubernete,0.088,0.0,44.0,False,0.319,COMP 3610,0.06,True
+pandas,panda,0.086,0.0,43.0,True,0.313,INFO 1600,0.0591,True
+scikit learn,scikit learn,0.088,0.0,44.0,True,0.434,COMP 2603,0.0498,True
+numpy,numpy,0.078,0.0,39.0,False,0.37,COMP 1602,0.0491,True
+machine learn,machine learn,0.194,0.0,97.0,True,0.754,COMP 3608,0.0478,True
+data quality,data quality,0.126,0.0,63.0,False,0.621,COMP 3610,0.0478,True
+finance,finance,0.106,0.004,26.5,True,0.557,INFO 3608,0.0469,True
+jupyter notebook,jupyter notebook,0.064,0.0,32.0,False,0.272,INFO 1601,0.0466,True
+docker,docker,0.08,0.0,40.0,False,0.432,INFO 3601,0.0455,True
+operations,operation,0.094,0.26,0.36,True,0.516,COMP3604,0.0455,False
+databricks,databrick,0.082,0.0,41.0,False,0.462,INFO 3602,0.0441,True
+business analysis,business analysis,0.122,0.0,61.0,False,0.639,COMP 1600,0.044,True
+customer service,customer service,0.104,0.218,0.48,False,0.58,INFO 2602,0.0437,False
+backend,backend,0.082,0.0,41.0,True,0.472,INFO 1601,0.0433,True
+devops,devop,0.066,0.016,4.12,False,0.352,COMP 3609,0.0428,True
+decision make,decision make,0.116,0.002,58.0,False,0.633,COMP 3608,0.0426,True
+artificial intelligence,artificial intelligence,0.124,0.006,20.67,True,0.658,COMP 3608,0.0424,True
+collaborative,collaborative,0.124,0.04,3.1,True,0.659,INFO 1600,0.0422,True
+terraform,terraform,0.07,0.012,5.83,False,0.403,COMP 3610,0.0418,True
+data engineer,data engineer,0.114,0.0,57.0,False,0.637,INFO 1600,0.0414,True
+aws certify cloud practitioner,aws certify cloud practitioner,0.082,0.0,41.0,False,0.498,INFO 3606,0.0412,True
+gcp,gcp,0.072,0.002,36.0,False,0.433,COMP 3610,0.0408,True
+governance,governance,0.118,0.0,59.0,False,0.656,INFO 1601,0.0406,True
+etl,etl,0.08,0.0,40.0,True,0.494,COMP 3610,0.0404,True
+snowflake,snowflake,0.056,0.002,28.0,False,0.283,INFO 2605,0.0402,True
+investment,investment,0.07,0.01,7.0,False,0.427,INFO 2605,0.0401,True
+language model,language model,0.086,0.0,43.0,False,0.535,COMP 3611,0.04,True
+leadership,leadership,0.094,0.056,1.68,False,0.585,COMP 2606,0.039,False
+chatbot,chatbot,0.064,0.0,32.0,False,0.392,INFO 1601,0.0389,True
+matplotlib,matplotlib,0.064,0.0,32.0,False,0.396,COMP 3610,0.0386,True
+r,r,0.056,0.004,14.0,True,0.323,COMP3604,0.0379,True
+problem solve,problem solve,0.108,0.07,1.54,True,0.65,COMP3604,0.0378,False
+business intelligence,business intelligence,0.086,0.0,43.0,False,0.574,INFO 3600,0.0366,True
+stakeholder management,stakeholder management,0.076,0.0,38.0,False,0.533,INFO 1601,0.0355,True
+automation,automation,0.084,0.018,4.67,True,0.581,INFO 3601,0.0352,True
+investing,investing,0.062,0.008,7.75,False,0.445,COMP 2606,0.0344,True
+git,git,0.074,0.0,37.0,True,0.536,COMP 3610,0.0343,True
+data science,data science,0.118,0.008,14.75,False,0.715,INFO 1600,0.0336,True
+adding,adding,0.05,0.002,25.0,True,0.351,INFO 3605,0.0325,True
+prediction,prediction,0.066,0.0,33.0,False,0.512,COMP 3610,0.0322,True
+infrastructure,infrastructure,0.096,0.088,1.09,True,0.666,INFO 3606,0.0321,False
+typescript,typescript,0.066,0.002,33.0,False,0.518,COMP 1602,0.0318,True
+oop,oop,0.064,0.0,32.0,False,0.509,COMP 2603,0.0314,True
+writing,writing,0.056,0.04,1.4,True,0.446,COMP 3613,0.031,False
+data engineering,data engineering,0.098,0.0,49.0,False,0.685,COMP 3610,0.0309,True
+react,react,0.048,0.016,3.0,False,0.376,COMP 3609,0.0299,True
+detail orientated,detail orientated,0.05,0.0,25.0,False,0.42,COMP 2603,0.029,True
+research,research,0.064,0.028,2.29,True,0.557,COMP 3612,0.0284,True
+datasets,dataset,0.1,0.0,50.0,True,0.718,COMP 3611,0.0282,True
+comprehend,comprehend,0.05,0.0,25.0,False,0.439,COMP 3607,0.0281,True
+innovation,innovation,0.064,0.094,0.68,False,0.565,INFO 2605,0.0279,False
+consultancy,consultancy,0.048,0.0,24.0,False,0.428,INFO 3600,0.0275,True
+scheme,scheme,0.044,0.034,1.29,True,0.399,INFO 2605,0.0265,False
+programming,programming,0.09,0.006,15.0,True,0.706,COMP 1601,0.0265,True
+study time,study time,0.05,0.0,25.0,False,0.47,COMP 3612,0.0265,True
+transformation,transformation,0.082,0.004,20.5,True,0.683,COMP 3605,0.026,True
+airflow,airflow,0.04,0.0,20.0,False,0.354,INFO 3605,0.0259,True
+github,github,0.052,0.012,4.33,False,0.511,COMP 3610,0.0254,True
+experience design,experience design,0.06,0.002,30.0,False,0.577,COMP 2603,0.0254,True
+experimentation,experimentation,0.046,0.0,23.0,False,0.451,COMP 2606,0.0253,True
+object orient programming,object orient programming,0.066,0.0,33.0,True,0.618,COMP 2603,0.0252,True
+forecasting,forecasting,0.06,0.0,30.0,True,0.582,COMP 3611,0.0251,True
+postgresql,postgresql,0.046,0.0,23.0,False,0.458,INFO 1600,0.025,True
+e,e,0.038,0.098,0.39,True,0.342,INFO 3605,0.025,False
+microsoft excel,microsoft excel,0.058,0.002,29.0,False,0.578,INFO 3600,0.0245,True
+recruitment consultants,recruitment consultant,0.046,0.0,23.0,False,0.47,INFO 3608,0.0244,True
+stakeholder engagement,stakeholder engagement,0.042,0.0,21.0,False,0.43,INFO 1600,0.0239,True
+track,track,0.048,0.016,3.0,True,0.503,INFO 3604,0.0238,True
+sentiment analysis,sentiment analysis,0.064,0.0,32.0,False,0.638,COMP 3610,0.0232,True
+dashboard,dashboard,0.038,0.0,19.0,False,0.394,COMP 3610,0.023,True
+customer experience,customer experience,0.044,0.044,1.0,False,0.48,INFO 3608,0.0229,False
+recruitment,recruitment,0.046,0.0,23.0,False,0.514,INFO 2602,0.0224,True
+data ethics,data ethic,0.066,0.0,33.0,True,0.664,INFO 1600,0.0222,True
+pytorch,pytorch,0.034,0.0,17.0,False,0.347,COMP 3610,0.0222,True
+knowledge bases,knowledge base,0.068,0.0,34.0,False,0.68,COMP 3608,0.0218,True
+source,source,0.03,0.014,2.14,True,0.295,COMP 1604,0.0212,True
+data manipulation,data manipulation,0.07,0.0,35.0,True,0.697,COMP 3605,0.0212,True
+azure devops,azure devop,0.034,0.002,17.0,False,0.376,COMP 3610,0.0212,True
+decision making,decision making,0.064,0.0,32.0,True,0.681,COMP 3608,0.0204,True
+data governance,data governance,0.044,0.0,22.0,False,0.539,INFO 2602,0.0203,True
+analysis business,analysis business,0.052,0.0,26.0,False,0.611,COMP 1600,0.0202,True
+nice,nice,0.028,0.0,14.0,False,0.292,INFO 3605,0.0198,True
+collection,collection,0.072,0.046,1.57,True,0.726,COMP 3611,0.0197,False
+consulting,consulting,0.036,0.006,6.0,False,0.454,INFO 3604,0.0197,True
+act,act,0.032,0.11,0.29,False,0.391,INFO 3601,0.0195,False
+tensorflow,tensorflow,0.038,0.0,19.0,False,0.502,COMP 3610,0.0189,True
+target,target,0.028,0.108,0.26,False,0.349,COMP 3609,0.0182,False
+management,management,0.064,0.154,0.42,True,0.72,COMP 2606,0.0179,False
+business requirement,business requirement,0.046,0.0,23.0,False,0.613,INFO 3600,0.0178,True
+data administration,data administration,0.05,0.0,25.0,False,0.646,COMP 3611,0.0177,True
+c,c,0.028,0.03,0.93,True,0.386,COMP 1602,0.0172,False
+tooling,tooling,0.044,0.006,7.33,True,0.609,COMP 3607,0.0172,True
+data,data,0.066,0.002,33.0,True,0.747,INFO 1600,0.0167,True
+statistics,statistic,0.03,0.004,7.5,True,0.447,COMP 3608,0.0166,True
+professional service,professional service,0.04,0.016,2.5,False,0.591,INFO 2602,0.0163,True
+infrastructure as code,infrastructure as code,0.042,0.0,21.0,False,0.621,INFO 3606,0.0159,True
+manipulating data,manipulating data,0.05,0.0,25.0,False,0.689,COMP 3605,0.0155,True
+data pipeline,data pipeline,0.038,0.0,19.0,False,0.596,COMP 3610,0.0154,True
+jenkins,jenkin,0.022,0.012,1.83,False,0.311,COMP 3608,0.0152,False
+sales,sale,0.032,0.076,0.42,True,0.537,COMP 2606,0.0148,False
+extracting data,extracting data,0.05,0.0,25.0,False,0.703,COMP 3610,0.0148,True
+pyspark,pyspark,0.022,0.0,11.0,False,0.354,COMP 3610,0.0142,True
+investigating,investigating,0.028,0.0,14.0,True,0.494,COMP 2606,0.0142,True
+erp,erp,0.02,0.04,0.5,False,0.297,INFO 3600,0.0141,False
+algorithms,algorithm,0.07,0.0,35.0,True,0.801,COMP 2603,0.0139,True
+clean datum,clean datum,0.026,0.0,13.0,False,0.469,COMP 3610,0.0138,True
+reliability,reliability,0.056,0.042,1.33,True,0.755,COMP 3613,0.0137,False
+troubleshooting,troubleshooting,0.04,0.166,0.24,True,0.667,INFO 3601,0.0133,False
+english,english,0.024,0.13,0.18,False,0.446,COMP 1600,0.0133,False
+curiosity,curiosity,0.02,0.004,5.0,False,0.333,INFO 1600,0.0133,True
+communication,communication,0.074,0.188,0.39,True,0.822,COMP 2604,0.0132,False
+product engineering,product engineering,0.036,0.0,18.0,False,0.634,INFO 1600,0.0132,True
+detail orient,detail orient,0.022,0.012,1.83,False,0.404,COMP 3609,0.0131,False
+predictive analytic,predictive analytic,0.022,0.0,11.0,False,0.417,COMP 3611,0.0128,True
+creative,creative,0.022,0.01,2.2,False,0.424,COMP 3609,0.0127,True
+logistics,logistic,0.024,0.052,0.46,True,0.492,COMP 3608,0.0122,False
+integration,integration,0.064,0.01,6.4,True,0.811,COMP 3609,0.0121,True
+azure databrick,azure databrick,0.02,0.0,10.0,False,0.398,COMP 3610,0.012,True
+reconciliation,reconciliation,0.024,0.004,6.0,False,0.505,INFO 3604,0.0119,True
+java,java,0.036,0.0,18.0,True,0.672,COMP 2603,0.0118,True
+product manager,product manager,0.028,0.0,14.0,False,0.578,INFO 2603,0.0118,True
+microservices,microservice,0.026,0.0,13.0,False,0.549,INFO 3601,0.0117,True
+financial service,financial service,0.048,0.002,24.0,False,0.76,INFO 3608,0.0115,True
+safe,safe,0.02,0.218,0.09,True,0.423,COMP 1600,0.0115,False
+metadata,metadata,0.026,0.0,13.0,True,0.56,INFO 2603,0.0115,True
+design build,design build,0.042,0.0,21.0,False,0.728,COMP 3603,0.0114,True
+api,api,0.056,0.0,28.0,True,0.798,INFO 1601,0.0113,True
+bigquery,bigquery,0.024,0.0,12.0,False,0.536,INFO 3606,0.0111,True
+c #,c #,0.02,0.0,10.0,False,0.467,INFO 3600,0.0107,True
+node js,node js,0.028,0.0,14.0,False,0.625,INFO 2602,0.0105,True
+linux,linux,0.034,0.0,17.0,True,0.698,INFO 3601,0.0103,True
+safely,safely,0.02,0.06,0.33,False,0.49,COMP 1600,0.0102,False
+product strategy,product strategy,0.022,0.0,11.0,False,0.537,COMP 2606,0.0102,True
+planning,planning,0.036,0.056,0.64,True,0.725,INFO 3609,0.0099,False
+willingness to learn,willingness to learn,0.02,0.01,2.0,False,0.527,COMP 3608,0.0095,True
+emerge technology,emerge technology,0.02,0.0,10.0,False,0.54,INFO 1600,0.0092,True
+software development,software development,0.052,0.0,26.0,True,0.824,INFO 1600,0.0091,True
+computer vision,computer vision,0.02,0.0,10.0,False,0.544,INFO 1600,0.0091,True
+data sources,data source,0.022,0.0,11.0,False,0.604,COMP 3611,0.0087,True
+operational efficiency,operational efficiency,0.02,0.002,10.0,False,0.583,COMP 1601,0.0083,True
+presentation,presentation,0.024,0.036,0.67,True,0.654,INFO 2605,0.0083,False
+data infrastructure,data infrastructure,0.022,0.0,11.0,False,0.637,INFO 1600,0.008,True
+javascript,javascript,0.032,0.002,16.0,True,0.754,INFO 2602,0.0079,True
+business process,business process,0.026,0.0,13.0,False,0.703,INFO 3606,0.0077,True
+system integration,system integration,0.02,0.0,10.0,False,0.632,INFO 2600,0.0074,True
+tracking,tracking,0.022,0.002,11.0,True,0.662,INFO 3604,0.0074,True
+code review,code review,0.022,0.0,11.0,True,0.673,COMP 1603,0.0072,True
+access control,access control,0.03,0.0,15.0,True,0.759,INFO 1600,0.0072,True
+statistical models,statistical model,0.022,0.0,11.0,True,0.676,INFO 1600,0.0071,True
+deep learning,deep learning,0.028,0.0,14.0,True,0.755,COMP 3610,0.0069,True
+data architecture,data architecture,0.038,0.0,19.0,False,0.842,INFO 3611,0.006,True
+leadership teams,leadership team,0.02,0.0,10.0,False,0.715,COMP 2606,0.0057,True
+business system,business system,0.028,0.0,14.0,True,0.798,INFO 3600,0.0056,True
+cloud technology,cloud technology,0.034,0.0,17.0,True,0.848,COMP 3610,0.0052,True
+software engineer,software engineer,0.032,0.002,16.0,True,0.857,INFO 1600,0.0046,True
+scalability,scalability,0.038,0.0,19.0,True,0.88,COMP 3610,0.0046,True
+cloud infrastructure,cloud infrastructure,0.026,0.0,13.0,False,0.829,COMP 3610,0.0044,True
+data warehousing,data warehousing,0.02,0.0,10.0,False,0.783,INFO 3602,0.0043,True
+collaboration,collaboration,0.024,0.224,0.11,True,0.841,COMP 3603,0.0038,False
+data modelling,data modeling,0.08,0.0,40.0,False,0.966,COMP 3607,0.0027,True
+data models,data model,0.03,0.0,15.0,False,0.909,COMP 3607,0.0027,True
+computer science,computer science,0.028,0.0,14.0,True,1.0,INFO 1600,0.0,True
+software engineering,software engineering,0.07,0.0,35.0,True,1.0,INFO 1600,0.0,True
+data transformation,data transformation,0.04,0.0,20.0,False,1.0,COMP 3605,0.0,True
+cloud computing,cloud computing,0.068,0.0,34.0,True,1.0,COMP 3610,0.0,True
+data mining,data mining,0.076,0.0,38.0,True,1.0,COMP 3610,0.0,True
+project management,project management,0.06,0.002,30.0,True,1.0,COMP 2606,0.0,True
+data cleaning,data cleaning,0.028,0.0,14.0,True,1.0,COMP 3610,0.0,True
