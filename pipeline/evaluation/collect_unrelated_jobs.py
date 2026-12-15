@@ -43,6 +43,7 @@ OCCUPATIONS = [
     "registered nurse", "chef", "retail sales assistant", "waiter",
     "warehouse operative", "primary school teacher", "electrician",
     "delivery driver", "hotel housekeeper", "receptionist",
+    "cleaner",
 ]
 DESC_KEYS = ("description", "job_description", "description_text", "content", "body")
 
